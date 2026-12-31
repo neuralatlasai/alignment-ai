@@ -9,6 +9,7 @@
     "pages": "node pages.mjs",
     "check": "tsc --noEmit && node --test tests/*.test.ts",
     "look": "node tests/look.mjs",
+    "smoke": "node tests/smoke.mjs",
     "speed": "node tests/speed.mjs"
   },
   "devDependencies": {

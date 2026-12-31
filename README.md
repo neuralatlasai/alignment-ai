@@ -27,6 +27,7 @@ npm ci
 npm run build
 npm run pages
 npm run check
+npm run smoke
 npm run look
 ```
 

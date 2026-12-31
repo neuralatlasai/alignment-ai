@@ -51,6 +51,7 @@ Run them in `ui/`. Once: `npm install`.
 | `npm run build` | Makes `index.html` |
 | `npm run pages` | Stages `_site/` for GitHub Pages (`index.html`, `.nojekyll`, `alignment/`, `ui/`) |
 | `npm run check` | Types and 29 rules, about 6 seconds |
+| `npm run smoke` | End-to-end HTTP + browser smoke check of `_site/` (used in CI) |
 | `npm run look` | Uses the page like a reader, in Chrome without a window. Add part names to run only those, for example `npm run look -- hasty` |
 | `npm run look -- --in=webkit` | The same in Safari's engine, or `firefox`. Their test copies must be installed for Playwright |
 | `npm run speed` | Frame times. Run it alone |
