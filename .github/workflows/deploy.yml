@@ -1,0 +1,103 @@
+name: Verify and Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify alignment collection gate
+        run: python pipeline/gate.py
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: ui/package-lock.json
+
+      - name: Install UI dependencies
+        working-directory: ui
+        run: npm ci
+
+      - name: Build single-file UI and Pages bundle
+        working-directory: ui
+        run: |
+          npm run build
+          npm run pages
+
+      - name: Run typecheck and unit/artifact checks on built and Pages outputs
+        working-directory: ui
+        run: |
+          npm run check
+          PAGE=../_site/index.html node --test tests/*.test.ts
+
+      - name: Ensure Playwright Chromium dependencies for headless browser suite
+        working-directory: ui
+        run: |
+          if ! command -v google-chrome >/dev/null 2>&1; then
+            npx playwright-core install chromium --with-deps
+          else
+            npx playwright-core install-deps chromium || true
+          fi
+
+      - name: Run browser verification on Pages artifact
+        working-directory: ui
+        run: npm run look -- --page=../_site/index.html
+
+      - name: Verify Pages artifact structure
+        run: |
+          test -f _site/.nojekyll
+          test -f _site/index.html
+          test -f _site/alignment/index.html
+          test -f _site/alignment/1-research-papers-2026.md
+          test -f _site/alignment/2-company-and-lab-links.md
+          test -f _site/alignment/3-blogs.md
+          test -f _site/ui/index.html
+          ! grep -q 'href="../alignment/"' _site/index.html
+          grep -q 'href="alignment/"' _site/index.html
+
+      - name: Configure GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: verify
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

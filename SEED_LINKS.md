@@ -1,0 +1,3 @@
+- https://www.anthropic.com/research/team/alignment
+- https://openai.com/safety-alignment/
+- https://deepmind.google/responsibility-and-safety/

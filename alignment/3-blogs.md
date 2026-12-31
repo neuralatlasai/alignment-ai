@@ -1,0 +1,1005 @@
+# AI alignment blogs
+
+Posts by researchers, university groups and the alignment community. 923 links, sorted by topic, then source, then newest first.
+
+## Topics
+
+- [1. Alignment agendas and overviews](#1-alignment-agendas-and-overviews) (238)
+- [2. Human feedback and reward learning](#2-human-feedback-and-reward-learning) (24)
+- [3. Reward hacking and specification gaming](#3-reward-hacking-and-specification-gaming) (18)
+- [4. Scalable oversight and debate](#4-scalable-oversight-and-debate) (40)
+- [5. Constitutions, values and character](#5-constitutions-values-and-character) (39)
+- [6. Honesty and sycophancy](#6-honesty-and-sycophancy) (10)
+- [7. Interpretability](#7-interpretability) (85)
+- [8. Chain-of-thought monitoring](#8-chain-of-thought-monitoring) (30)
+- [9. Deception, scheming and sandbagging](#9-deception-scheming-and-sandbagging) (42)
+- [10. Emergent misalignment and generalization](#10-emergent-misalignment-and-generalization) (31)
+- [11. AI control and loss of control](#11-ai-control-and-loss-of-control) (47)
+- [12. Agent safety](#12-agent-safety) (10)
+- [13. Multi-agent and cooperative AI](#13-multi-agent-and-cooperative-ai) (7)
+- [14. Jailbreaks and robustness](#14-jailbreaks-and-robustness) (20)
+- [15. Safeguards, unlearning and misuse](#15-safeguards-unlearning-and-misuse) (13)
+- [16. Evaluations and benchmarks](#16-evaluations-and-benchmarks) (32)
+- [17. Formal guarantees and agent foundations](#17-formal-guarantees-and-agent-foundations) (62)
+- [18. Governance and safety frameworks](#18-governance-and-safety-frameworks) (143)
+- [19. Model welfare](#19-model-welfare) (32)
+
+## 1. Alignment agendas and overviews
+
+- [One AGI safety researcher's 2026 work and plans for 2027](https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans) | Alignment Forum, Steven Byrnes | 2026-12
+- [Alignment's core difficulties seen through computer science and philosophy](https://www.alignmentforum.org/posts/Emp7awtxsYn8MusNq/the-alignment-problem-computer-science-meets-analytic) | Alignment Forum, Vanessa Kosoy | 2026-10
+- [Reinforcement learning is a worrying black-box source of agency](https://www.alignmentforum.org/posts/LcQ9x72eNji2gpS9b/why-i-m-scared-of-rl) | Alignment Forum, owencb | 2026-09
+- [Building AGI on reinforcement learning and planning invites ruthless AI](https://www.alignmentforum.org/posts/KHyBocZncAmtu4Jbc/rl-and-search-is-a-terrifying-way-to-build-agi-an-faq) | Alignment Forum, Steven Byrnes | 2026-07
+- [DeepMind's safety team recaps nearly two years of its work](https://www.alignmentforum.org/posts/ZTdRtSWaw7JgqEtfa/agi-safety-and-alignment-at-google-deepmind-a-summary-of-1) | Alignment Forum, Rohin Shah | 2026-07
+- [Resolution gets $160M to pursue rigorous alignment research](https://www.alignmentforum.org/posts/HDKQNqiR2gtfMiWsn/announcing-our-usd160m-grant-from-coefficient-giving) | Alignment Forum, Geoffrey Irving | 2026-07
+- [A neuroscience view of alignment, summed up by one researcher](https://www.alignmentforum.org/posts/MuLvZxMcy5WaKJu3H/my-research-a-computational-cognitive-neuroscience) | Alignment Forum, Seth Herd | 2026-06
+- [Both sides have a point on whether superintelligence turns ruthless](https://www.alignmentforum.org/posts/DZaZ3fqHnvfLCftPu/sympathy-for-both-sides-of-the-egregious-misalignment-debate) | Alignment Forum, Steven Byrnes | 2026-06
+- [Resolution, a large nonprofit, seeks firmer confidence in AI alignment](https://www.alignmentforum.org/posts/AP7YDke5jjY4v3X9Z/resolution-fka-sequent-scale-and-automation-for-higher) | Alignment Forum, Geoffrey Irving | 2026-06
+- [Confirmation bias may be distorting how people judge AI risk](https://www.alignmentforum.org/posts/QpgmEhBvJQxAfFMP2/motivated-reasoning-confirmation-bias-and-ai-risk-theory) | Alignment Forum, Seth Herd | 2026-05
+- [Aligning AI may be easier than landing on the Moon](https://www.alignmentforum.org/posts/ZzirRrwjaqTNFJrCA/how-hard-a-problem-is-alignment-my-opinionated-answer) | Alignment Forum, RogerDearnaley | 2026-03
+- [Better self-checking in language models could also help alignment](https://www.alignmentforum.org/posts/m5d4sYgHbTxBnFeat/human-like-metacognitive-skills-will-reduce-llm-slop-and-aid) | Alignment Forum, Seth Herd | 2026-02
+- [Strategically wise AIs might themselves help bring about a pause](https://www.alignmentforum.org/posts/uECnWtbQ95dDWqBKD/increasing-ai-strategic-competence-as-a-safety-approach) | Alignment Forum, Wei Dai | 2026-02
+- [Superintelligence may be a ruthless liar unless we find fixes](https://www.alignmentforum.org/posts/ZJZZEuPFKeEdkrRyf/why-we-should-expect-ruthless-sociopath-asi) | Alignment Forum, Steven Byrnes | 2026-02
+- [What high-reliability engineering can and can't teach AGI safety](https://www.alignmentforum.org/posts/hiiguxJ2EtfSzAevj/are-there-lessons-from-high-reliability-engineering-for-agi) | Alignment Forum, Steven Byrnes | 2026-02
+- [An updated 15-part introduction to safety for brain-like AGI](https://www.alignmentforum.org/posts/rreDwHXgnhEDKxkro/new-version-of-intro-to-brain-like-agi-safety) | Alignment Forum, Steven Byrnes | 2026-01
+- [Evolution as an early warning of misaligned AI, from 2003](https://www.alignmentforum.org/posts/AjxwuLYvSCnf6KZMn/my-2003-post-on-the-evolutionary-argument-for-ai) | Alignment Forum, Wei Dai | 2026-01
+- [One hopeful story of how the AI transition goes well](https://www.alignmentforum.org/posts/mtASw9zpnKz4noLFA/gradual-paths-to-collective-flourishing) | Alignment Forum, Nora_Ammann | 2026-01
+- [A culture clash over whether future AIs will be ruthless](https://www.alignmentforum.org/posts/d4HNRdw6z7Xqbnu5E/6-reasons-why-alignment-is-hard-discourse-seems-alien-to) | Alignment Forum, Steven Byrnes | 2025-12
+- [An AGI safety researcher reviews 2025 and plans for 2026](https://www.alignmentforum.org/posts/CF4Z9mQSfvi99A3BR/my-agi-safety-research-2025-review-26-plans) | Alignment Forum, Steven Byrnes | 2025-12
+- [MIRI's old plan to build friendly AI was a mistake](https://www.alignmentforum.org/posts/dGotimttzHAs9rcxH/relitigating-the-race-to-build-friendly-ai) | Alignment Forum, Wei Dai | 2025-12
+- [Third yearly roundup of what technical safety researchers are doing](https://www.alignmentforum.org/posts/Wti4Wr7Cf5ma3FGWa/shallow-review-of-technical-ai-safety-2025-2) | Alignment Forum, technicalities | 2025-12
+- [Advice for people working on alignment's hardest core problems](https://www.alignmentforum.org/posts/rZQjk7T6dNqD5HKMg/abstract-advice-to-researchers-tackling-the-difficult-core) | Alignment Forum, TsviBT | 2025-11
+- [An Anthropic researcher warns alignment is far from solved](https://www.alignmentforum.org/posts/epjuxGnSPof3GnMSL/alignment-remains-a-hard-unsolved-problem) | Alignment Forum, evhub | 2025-11
+- [Intent alignment seems to be basically happening on its own](https://www.alignmentforum.org/posts/FJJ9ff73adnantXiA/alignment-will-happen-by-default-what-s-next) | Alignment Forum, Adrià Garriga-alonso | 2025-11
+- [One thinker's list of overlooked AI risk problems](https://www.alignmentforum.org/posts/7XGdkATAvCTvn4FGu/problems-i-ve-tried-to-legibilize) | Alignment Forum, Wei Dai | 2025-11
+- [Some AI risks are hard for decision makers to see](https://www.alignmentforum.org/posts/PMc65HgRFvBimEpmJ/legible-vs-illegible-ai-safety-problems) | Alignment Forum, Wei Dai | 2025-11
+- [A plan for alignment built on separate, standalone world models](https://www.alignmentforum.org/posts/LngR93YwiEpJ3kiWh/research-agenda-synthesizing-standalone-world-models) | Alignment Forum, Thane Ruthenis | 2025-09
+- [Redwood Research shares a batch of open safety project ideas](https://www.alignmentforum.org/posts/RRxhzshdpneyTzKfq/recent-redwood-research-project-proposals) | Alignment Forum, ryan_greenblatt | 2025-07
+- [A small team could still stumble into sudden superintelligence](https://www.alignmentforum.org/posts/yew6zFWAKG4AGs3Wk/foom-and-doom-1-brain-in-a-box-in-a-basement) | Alignment Forum, Steven Byrnes | 2025-06
+- [Future AI may be ruthless unless alignment sees a breakthrough](https://www.alignmentforum.org/posts/bnnKGSCHJghAvqPjS/foom-and-doom-2-technical-alignment-is-hard) | Alignment Forum, Steven Byrnes | 2025-06
+- [Safety methods should get better as computing power grows](https://www.alignmentforum.org/posts/6hy7tsB2pkpRHqazG/the-sweet-lesson-ai-safety-should-scale-with-compute) | Alignment Forum, Jesse Hoogland | 2025-05
+- [The UK AI Security Institute lays out its alignment agenda](https://www.alignmentforum.org/posts/tbnw7LbNApvxNLAg8/uk-aisi-s-alignment-team-research-agenda) | Alignment Forum, Benjamin Hilton | 2025-05
+- [Long-term alignment research still pays off if AGI comes soon](https://www.alignmentforum.org/posts/3NdpbA6M5AM2gHvTW/short-timelines-don-t-devalue-long-horizon-research) | Alignment Forum, Vladimir_Nesov | 2025-04
+- [Competing guesses about what advanced AIs will actually want](https://www.alignmentforum.org/posts/r86BBAqLHXrZ4mWWA/what-goals-will-ais-have-a-list-of-hypotheses) | Alignment Forum, Daniel Kokotajlo | 2025-03
+- [A guide to 21 technical AI safety directions worth funding](https://www.alignmentforum.org/posts/26SHhxK2yYQbh7ors/research-directions-open-phil-wants-to-fund-in-technical-ai) | Alignment Forum, jake_mendel | 2025-02
+- [DeepMind's 75-minute video course introduces AI alignment](https://www.alignmentforum.org/posts/TJrCumJxhzTmNBsRz/a-short-course-on-agi-safety-from-the-gdm-alignment-team) | Alignment Forum, Vika | 2025-02
+- [Detailed public safety plans for fast-arriving AGI are missing](https://www.alignmentforum.org/posts/bb5Tnjdrptu89rcyY/what-s-the-short-timeline-plan) | Alignment Forum, Marius Hobbhahn | 2025-01
+- [What evolution does and doesn't teach about AI outgrowing alignment](https://www.alignmentforum.org/posts/2yLyT6kB7BQvTfEuZ/sharp-left-turn-discourse-an-opinionated-review) | Alignment Forum, Steven Byrnes | 2025-01
+- [A 2024 recap of work on reverse-engineering human social instincts](https://www.alignmentforum.org/posts/2wHaCimHehsF36av3/my-agi-safety-research-2024-review-25-plans) | Alignment Forum, Steven Byrnes | 2024-12
+- [A quick guide to technical safety agendas active in 2024](https://www.alignmentforum.org/posts/fAW6RXLKTLHC3WXkS/shallow-review-of-technical-ai-safety-2024) | Alignment Forum, technicalities | 2024-12
+- [ARC explains how its pieces of research fit together](https://www.alignmentforum.org/posts/ztokaf9harKTmRcn4/a-bird-s-eye-view-of-arc-s-research) | Alignment Forum, Jacob_Hilton | 2024-10
+- [One document gathers the main arguments on AGI extinction risk](https://www.alignmentforum.org/posts/prm7jJMZzToZ4QxoK/the-compendium-a-full-argument-about-extinction-risk-from) | Alignment Forum, adamShimi | 2024-10
+- [Goals a lab like Anthropic must meet for AI safety](https://www.alignmentforum.org/posts/mGCcZnr4WjGjqzX5s/the-checklist-what-succeeding-at-ai-safety-will-involve) | Alignment Forum, Sam Bowman | 2024-09
+- [Google DeepMind's safety team recaps its recent research and motives](https://www.alignmentforum.org/posts/79BPxvSsjzBkiSyTq/agi-safety-and-alignment-at-google-deepmind-a-summary-of) | Alignment Forum, Rohin Shah | 2024-08
+- [Sorting alignment from capabilities research needs better definitions](https://www.alignmentforum.org/posts/67fNBeHrjdrZZNDDK/defining-alignment-research) | Alignment Forum, Richard_Ngo | 2024-08
+- [Technical safety work can't ignore how it will be used](https://www.alignmentforum.org/posts/F2voF4pr3BfejJawL/safety-isn-t-safety-without-a-social-model-or-dispelling-the) | Alignment Forum, Andrew_Critch | 2024-06
+- [Common arguments for AI doom rest on faulty reasoning](https://www.alignmentforum.org/posts/yQSmcfN4kA7rATHGK/many-arguments-for-ai-x-risk-are-wrong) | Alignment Forum, TurnTrout | 2024-03
+- [Practical habits that speed up hands-on alignment research](https://www.alignmentforum.org/posts/dZFpEdKyb9Bf4xYn7/tips-for-empirical-alignment-research) | Alignment Forum, Ethan Perez | 2024-02
+- [Anthropic forms a team to stress test its alignment work](https://www.alignmentforum.org/posts/EPDSdXr8YbsDkgsDG/introducing-alignment-stress-testing-at-anthropic) | Alignment Forum, evhub | 2024-01
+- [Catastrophe is the default outcome for powerful AI, report argues](https://www.alignmentforum.org/posts/GfZfDHZHCuYwrHGCd/without-fundamental-advances-misalignment-and-catastrophe) | Alignment Forum, Jeremy Gillen | 2024-01
+- [Four different pictures of what a good AI future means](https://www.alignmentforum.org/posts/3aicJ8w4N9YDKBJbi/four-visions-of-transformative-ai-success) | Alignment Forum, Steven Byrnes | 2024-01
+- [Pushing back on the claim that AI is easily controlled](https://www.alignmentforum.org/posts/YyosBAutg4bzScaLu/thoughts-on-ai-is-easy-to-control-by-pope-and-belrose) | Alignment Forum, Steven Byrnes | 2023-12
+- [Field-wide catalog of active alignment research as of 2023](https://www.alignmentforum.org/posts/zaaGsFBeDTpCsYHef/shallow-review-of-live-agendas-in-alignment-and-safety) | Alignment Forum, technicalities | 2023-11
+- [Handling long tasks goes hand in hand with wanting things](https://www.alignmentforum.org/posts/AWoZBzxdm4DoGgiSj/ability-to-solve-long-horizon-tasks-correlates-with-wanting) | Alignment Forum, So8res | 2023-11
+- [A staged debate over what chatbot success means for alignment](https://www.alignmentforum.org/posts/pYWA7hYJmXnuyby33/alignment-implications-of-llm-successes-a-debate-in-one-act) | Alignment Forum, Zack_M_Davis | 2023-10
+- [Nobody has a theory of AI minds, and alignment suffers](https://www.alignmentforum.org/posts/JcLhYQQADzTsAEaXd/ai-as-a-science-and-three-obstacles-to-alignment-strategies) | Alignment Forum, So8res | 2023-10
+- [Revisiting whether understanding human values was ever the hard part](https://www.alignmentforum.org/posts/i5kijcjFJD6bn7dwq/evaluating-the-historical-value-misspecification-argument) | Alignment Forum, Matthew Barnett | 2023-10
+- [Timaeus will pursue alignment through singular learning theory](https://www.alignmentforum.org/posts/nN7bHuHZYaWv9RDJL/announcing-timaeus) | Alignment Forum, Jesse Hoogland | 2023-10
+- [Nine safety projects worth doing outside ARC Evals](https://www.alignmentforum.org/posts/6FkWnktH3mjMAxdRT/what-i-would-do-if-i-wasn-t-at-arc-evals) | Alignment Forum, LawrenceC | 2023-09
+- [The AI safety field would benefit from more organizations](https://www.alignmentforum.org/posts/MhudbfBNQcMxBBvj8/there-should-be-more-ai-safety-orgs) | Alignment Forum, Marius Hobbhahn | 2023-09
+- [Human evolution is a poor guide to sudden AI leaps](https://www.alignmentforum.org/posts/hvz9qjWyv8cLX9JJR/evolution-provides-no-evidence-for-the-sharp-left-turn) | Alignment Forum, Quintin Pope | 2023-04
+- [Predicting human text may demand more than human intelligence](https://www.alignmentforum.org/posts/nH4c3Q9t9F3nJ7y8W/gpts-are-predictors-not-imitators) | Alignment Forum, Eliezer Yudkowsky | 2023-04
+- [An optimist answers Yudkowsky's claims of near-certain AI doom](https://www.alignmentforum.org/posts/wAczufCpMdaamF9fy/my-objections-to-we-re-all-gonna-die-with-eliezer-yudkowsky) | Alignment Forum, Quintin Pope | 2023-03
+- [Digging into the alignment difficulty Nate Soares sees as central](https://www.alignmentforum.org/posts/iy2o4nQj9DnQD7Yhj/discussion-with-nate-soares-on-a-key-alignment-difficulty) | Alignment Forum, HoldenKarnofsky | 2023-03
+- [Pointing a powerful mind at anything is most of alignment](https://www.alignmentforum.org/posts/NJYmovr9ZZAyyTBwM/what-i-mean-by-alignment-is-in-large-part-about-making) | Alignment Forum, So8res | 2023-01
+- [Scott Alexander quizzes Yudkowsky on giving AGI the right goals](https://www.alignmentforum.org/posts/rwkkcgSpnAyE8oNo3/alexander-and-yudkowsky-on-agi-goals) | Alignment Forum, Scott Alexander | 2023-01
+- [Don't judge alignment by how companies apply it today](https://www.alignmentforum.org/posts/Hw26MrLuhGWH7kBLm/ai-alignment-is-distinct-from-its-near-term-applications) | Alignment Forum, paulfchristiano | 2022-12
+- [In a small survey, ML researchers preferred technical safety readings](https://www.alignmentforum.org/posts/gpk8dARHBi7Mkmzt9/what-ai-safety-materials-do-ml-researchers-find-compelling) | Alignment Forum, Vael Gates | 2022-12
+- [MIRI challenges Anthropic and DeepMind to publish their alignment plans](https://www.alignmentforum.org/posts/tD9zEiHfkvakpnNam/a-challenge-for-agi-organizations-and-a-challenge-for-1) | Alignment Forum, Rob Bensinger | 2022-12
+- [Progress check on a plan to solve alignment before AGI](https://www.alignmentforum.org/posts/BzYmJYECAc3xyCTt6/the-plan-2022-update) | Alignment Forum, johnswentworth | 2022-12
+- [Holes in the standard argument that superhuman AI dooms us](https://www.alignmentforum.org/posts/LDRQ5Zfqwi8GjzPYG/counterarguments-to-the-basic-ai-x-risk-case) | Alignment Forum, KatjaGrace | 2022-10
+- [What over 100 academics taught one researcher about discussing safety](https://www.alignmentforum.org/posts/SqjQFhn5KTarfW8v7/lessons-learned-from-talking-to-greater-than-100-academics) | Alignment Forum, Marius Hobbhahn | 2022-10
+- [Newcomers to alignment tend to repeat the same weak ideas](https://www.alignmentforum.org/posts/Afdohjyt6gESu4ANf/most-people-start-with-the-same-few-bad-ideas) | Alignment Forum, johnswentworth | 2022-09
+- [Thinking of language models as simulators of characters, not agents](https://www.alignmentforum.org/posts/vJFdjigzmcXMhNTsx/simulators) | Alignment Forum, janus | 2022-09
+- [A 2022 map of who works on what in alignment](https://www.alignmentforum.org/posts/QBAjndPuFbhEXKcCr/my-understanding-of-what-everyone-in-technical-alignment-is) | Alignment Forum, Thomas Larsen | 2022-08
+- [Alignment matters most where trial and error breaks down](https://www.alignmentforum.org/posts/xFotXGEotcKouifky/worlds-where-iterative-design-fails) | Alignment Forum, johnswentworth | 2022-08
+- [Eight DeepMind alignment researchers rate the arguments for AI doom](https://www.alignmentforum.org/posts/qJgz2YapqpFEDTLKn/deepmind-alignment-team-opinions-on-agi-ruin-arguments) | Alignment Forum, Vika | 2022-08
+- [Research papers one alignment thinker wishes someone would write](https://www.alignmentforum.org/posts/27AWRKbKyXuzQoaSk/some-conceptual-alignment-research-projects) | Alignment Forum, Richard_Ngo | 2022-08
+- [Many separate paths lead to AGI disaster, not one](https://www.alignmentforum.org/posts/ervaGwJ2ZcwqfCcLx/agi-ruin-scenarios-are-likely-and-disjunctive) | Alignment Forum, So8res | 2022-07
+- [Popular alignment plans dodge the hardest part, Nate Soares argues](https://www.alignmentforum.org/posts/3pinFH3jerMzAvmza/on-how-various-plans-miss-the-hard-bits-of-the-alignment) | Alignment Forum, So8res | 2022-07
+- [Research that advances alignment and capabilities can still backfire](https://www.alignmentforum.org/posts/vQNJrJqebXEWjJfnz/a-note-about-differential-technological-development) | Alignment Forum, So8res | 2022-07
+- [An AI's skills may generalize further than its alignment](https://www.alignmentforum.org/posts/GNhMPAWcfBCASy8e6/a-central-ai-alignment-problem-capabilities-generalization) | Alignment Forum, So8res | 2022-06
+- [Eliezer Yudkowsky lists the reasons AGI would kill us](https://www.alignmentforum.org/posts/uMQ3cqWDPHhjtiesc/agi-ruin-a-list-of-lethalities) | Alignment Forum, Eliezer Yudkowsky | 2022-06
+- [Point by point replies to Yudkowsky's case for AI doom](https://www.alignmentforum.org/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer) | Alignment Forum, paulfchristiano | 2022-06
+- [Alignment needs people who explain other researchers' ideas clearly](https://www.alignmentforum.org/posts/zo9zKcz47JxDErFzQ/call-for-distillers) | Alignment Forum, johnswentworth | 2022-04
+- [Strong optimization is dangerous even without an agent behind it](https://www.alignmentforum.org/posts/kpPnReyBC54KESiSn/optimality-is-the-tiger-and-agents-are-its-teeth) | Alignment Forum, Veedrac | 2022-04
+- [Goal seeking keeps showing up wherever there is optimization](https://www.alignmentforum.org/posts/DJnvFsZ2maKxPi7v7/what-s-up-with-confusingly-pervasive-goal-directedness) | Alignment Forum, Raemon | 2022-01
+- [The case for studying the safety of brain-like AGI now](https://www.alignmentforum.org/posts/4basF9w9jaPZpoC8R/intro-to-brain-like-agi-safety-1-what-s-the-problem-and-why) | Alignment Forum, Steven Byrnes | 2022-01
+- [First understand agency, then build AI that learns human values](https://www.alignmentforum.org/posts/3L46WGauGpr7nYubu/the-plan) | Alignment Forum, johnswentworth | 2021-12
+- [Reviewing 2021 safety research to help donors choose](https://www.alignmentforum.org/posts/C4tR3BEpuWviT7Sje/2021-ai-alignment-literature-review-and-charity-comparison) | Alignment Forum, Larks | 2021-12
+- [When safety researchers should assume the worst will happen](https://www.alignmentforum.org/posts/yTvBSFrXhZfL8vr5a/worst-case-thinking-in-ai-alignment) | Alignment Forum, Buck | 2021-12
+- [Advice on becoming an independent alignment researcher](https://www.alignmentforum.org/posts/P3Yt66Wh5g7SbkKuT/how-to-get-into-independent-research-on-alignment-agency) | Alignment Forum, johnswentworth | 2021-11
+- [Yudkowsky and Ngo clash over how hard alignment will be](https://www.alignmentforum.org/posts/7im8at9PmhbT4JHsW/ngo-and-yudkowsky-on-alignment-difficulty) | Alignment Forum, Eliezer Yudkowsky | 2021-11
+- [Yudkowsky answers questions on what could still avert AGI disaster](https://www.alignmentforum.org/posts/CpvyhFy9WvCNsifkY/discussion-with-eliezer-yudkowsky-on-agi-interventions) | Alignment Forum, Rob Bensinger | 2021-11
+- [Alignment methods should avoid the worst failures whatever models learn](https://www.alignmentforum.org/posts/EF5M6CmKRd6qZk27Z/my-research-methodology) | Alignment Forum, paulfchristiano | 2021-03
+- [Rating AI research fields by their value for existential safety](https://www.alignmentforum.org/posts/hvGoYXi2kgnS3vxqb/some-ai-research-areas-and-their-relevance-to-existential-1) | Alignment Forum, Andrew_Critch | 2020-11
+- [A plain explanation of AI developing its own inner goals](https://www.alignmentforum.org/posts/AHhCrJ2KpTjsCSwbt/inner-alignment-explain-like-i-m-12-edition) | Alignment Forum, Rafael Harth | 2020-08
+- [AI may answer your question without mentioning the hidden danger](https://www.alignmentforum.org/posts/2NaAhMPGub8F2Pbr7/the-fusion-power-generator-scenario) | Alignment Forum, johnswentworth | 2020-08
+- [Current AI training might happen to produce aligned systems](https://www.alignmentforum.org/posts/Nwgdq6kHke5LY692J/alignment-by-default) | Alignment Forum, johnswentworth | 2020-08
+- [Eleven proposals for building safe advanced AI get compared](https://www.alignmentforum.org/posts/fRsjBseRuvRhMPPE5/an-overview-of-11-proposals-for-building-safe-advanced-ai) | Alignment Forum, evhub | 2020-05
+- [Trained networks can become optimizers with goals of their own](https://www.alignmentforum.org/posts/FkgsxrGf3QxhfLWHG/risks-from-learned-optimization-introduction) | Alignment Forum, evhub | 2019-05
+- [A running list of the ways AI could go wrong](https://www.alignmentforum.org/posts/WXvt8bxYnwBYpy9oT/the-main-sources-of-ai-risk) | Alignment Forum, Daniel Kokotajlo | 2019-03
+- [MIRI's advice for starting an alignment research group](https://www.alignmentforum.org/posts/PqMT9zGrNsGJNfiFR/alignment-research-field-guide) | Alignment Forum, abramdemski | 2019-03
+- [Separating the different arguments for why AI safety matters](https://www.alignmentforum.org/posts/JbcWQCxKWn3y49bNB/disentangling-arguments-for-the-importance-of-ai-safety) | Alignment Forum, Richard_Ngo | 2019-01
+- [A donor's guide to alignment research groups in 2018](https://www.alignmentforum.org/posts/a72owS5hz3acBK5xc/2018-ai-alignment-literature-review-and-charity-comparison) | Alignment Forum, Larks | 2018-12
+- [Common questions about Paul Christiano's alignment agenda, answered](https://www.alignmentforum.org/posts/Djs38EWYZG8o7JMWY/paul-s-research-agenda-faq) | Alignment Forum, zhukeepa | 2018-07
+- [Safety proposals should hold up as AI gets smarter](https://www.alignmentforum.org/posts/bBdfbWfWxHN9Chjcq/robustness-to-scale) | Alignment Forum, Scott Garrabrant | 2018-02
+- [Fixing models and studying misalignment are different kinds of work](https://www.lesswrong.com/posts/FogmcDHA6AdMGukum/alignment-engineering-vs-misalignment-science) | LessWrong, Edward James Young | 2026-10
+- [Alignment researchers helped push AI capabilities forward for years](https://www.lesswrong.com/posts/yaz8nx4ogZmiqHzt7/what-just-happened-pragmatism-and-pessimization) | LessWrong, Richard_Ngo | 2026-08
+- [Over a decade, alignment research largely gave up deep science](https://www.lesswrong.com/posts/9RL9MuGZjzm4q3gKG/what-just-happened-a-retrospective-of-ai-alignment) | LessWrong, Richard_Ngo | 2026-08
+- [Anthropic's Hot Mess paper claims too much, critic says](https://www.lesswrong.com/posts/ceEgAEXcL7cC2Ddiy/anthropic-s-hot-mess-paper-overstates-its-case-and-the-blog) | LessWrong, RobertM | 2026-02
+- [Taking stock of AI and its safety work in 2025](https://www.lesswrong.com/posts/Q9ewXs8pQSAX5vL7H/ai-in-2025-gestalt) | LessWrong, technicalities | 2025-12
+- [A semi-outsider reviews the book warning superintelligence would kill everyone](https://www.lesswrong.com/posts/ex3fmgePWhBQEvy7F/if-anyone-builds-it-everyone-dies-a-semi-outsider-review) | LessWrong, dvd | 2025-10
+- [Two machines debate how safe humans are in this parable](https://www.lesswrong.com/posts/dHLdf8SB8oW5L27gg/on-fleshling-safety-a-debate-by-klurl-and-trapaucius) | LessWrong, Eliezer Yudkowsky | 2025-10
+- [Unease about AI risk may breed movements welcoming human replacement](https://www.lesswrong.com/posts/XFDjzKXZqKdvZ2QKL/the-memetics-of-ai-successionism) | LessWrong, Jan_Kulveit | 2025-10
+- [Defends the book on AI doom against a critical review](https://www.lesswrong.com/posts/JWH63Aed3TA2cTFMt/contra-collier-on-iabied) | LessWrong, Max Harms | 2025-09
+- [MIRI lays out why smarter-than-human AI could wipe us out](https://www.lesswrong.com/posts/kgb58RL88YChkkBNf/the-problem) | LessWrong, Rob Bensinger | 2025-08
+- [Safety field may be ignoring AI that learns like humans](https://www.lesswrong.com/posts/tEZa7PouYatK78bbb/i-am-worried-about-near-term-non-llm-ai-developments) | LessWrong, testingthewaters | 2025-07
+- [Superintelligent AI could still do things that seem like magic](https://www.lesswrong.com/posts/FBvWM5HgSWwJa5xHc/intelligence-is-not-magic-but-your-threshold-for-magic-is) | LessWrong, Expertium | 2025-06
+- [A short book on why building superintelligence would kill everyone](https://www.lesswrong.com/posts/iNsy7MsbodCyNTwKs/eliezer-and-i-wrote-a-book-if-anyone-builds-it-everyone-dies) | LessWrong, So8res | 2025-05
+- [Alignment research chases easy problems instead of the hard ones](https://www.lesswrong.com/posts/nwpyhyagpPYDn4dAW/the-field-of-ai-alignment-a-postmortem-and-what-to-do-about) | LessWrong, johnswentworth | 2024-12
+- [Many plans for dealing with AI rest on hopeful assumptions](https://www.lesswrong.com/posts/8ZR3xsWb6TdvmL8kx/optimistic-assumptions-longterm-planning-and-cope) | LessWrong, Raemon | 2024-07
+- [Where one alignment researcher's picture of AI differs from Yudkowsky's](https://www.lesswrong.com/posts/q8uNoJBgcpAe3bSBp/my-ai-model-delta-compared-to-yudkowsky) | LessWrong, johnswentworth | 2024-06
+- [Meeting advanced AI as a new species, with some gentleness](https://www.lesswrong.com/posts/mzvu8QTRXdvDReCAL/gentleness-and-the-artificial-other) | LessWrong, Joe Carlsmith | 2024-01
+- [Douglas Hofstadter rethinks deep learning and grows worried about AI](https://www.lesswrong.com/posts/kAmgdEjq2eYQkB5PP/douglas-hofstadter-changes-his-mind-on-deep-learning-and-ai) | LessWrong, gwern | 2023-07
+- [More empathy and less vilification would help AI safety](https://www.lesswrong.com/posts/gZkYvA6suQJthvj4E/my-may-2023-priorities-for-ai-x-safety-more-empathy-more) | LessWrong, Andrew_Critch | 2023-05
+- [Testing the claim that AI would treat us like ants](https://www.lesswrong.com/posts/wB7hdo4LDdhZ7kwJw/we-don-t-trade-with-ants) | LessWrong, KatjaGrace | 2023-01
+- [Connor Leahy discusses AI doom and his alignment startup Conjecture](https://www.lesswrong.com/posts/zk6RK3xFaDeJHsoym/connor-leahy-on-dying-with-dignity-eleutherai-and-conjecture) | LessWrong, Michaël Trazzi | 2022-07
+- [An open thread for basic questions about AGI safety](https://www.lesswrong.com/posts/8c8AZq5hgifmnHKSN/agi-safety-faq-all-dumb-questions-allowed-thread) | LessWrong, Aryeh Englander | 2022-06
+- [Slow motion footage shows people how fast AI could think](https://www.lesswrong.com/posts/Ccsx339LE9Jhoii9K/slow-motion-videos-as-ai-risk-intuition-pumps) | LessWrong, Andrew_Critch | 2022-06
+- [Twenty years of software security failures hold lessons for alignment](https://www.lesswrong.com/posts/Ke2ogqSEhL2KCJCNx/security-mindset-lessons-from-20-years-of-software-security) | LessWrong, elspood | 2022-06
+- [Aim for paths to survival instead of accepting AI doom](https://www.lesswrong.com/posts/xF7gBJYsy6qenmmCS/don-t-die-with-dignity-instead-play-to-your-outs) | LessWrong, Jeffrey Ladish | 2022-04
+- [MIRI gives up on solving alignment and aims for dignity](https://www.lesswrong.com/posts/j9Q8bRmwCgXRYAgcJ/miri-announces-new-death-with-dignity-strategy) | LessWrong, Eliezer Yudkowsky | 2022-04
+- [What to study if you want to work on alignment](https://www.lesswrong.com/posts/bjjbp5i5G8bekJuxv/study-guide) | LessWrong, johnswentworth | 2021-11
+- [Redwood Research describes an applied alignment project still in progress](https://www.lesswrong.com/posts/k7oxdbNaGATZbtEg3/redwood-research-s-current-project) | LessWrong, Buck | 2021-09
+- [Reviewing 2020's AI safety research to help donors choose](https://www.lesswrong.com/posts/pTYDdcag9pTzFQ7vw/2020-ai-alignment-literature-review-and-charity-comparison) | LessWrong, Larks | 2020-12
+- [Even aligned AI could unintentionally corrupt human values](https://www.lesswrong.com/posts/HTgakSs6JpnogD6c2/two-neglected-problems-in-human-ai-safety) | LessWrong, Wei Dai | 2018-12
+- [Most altruists should help make AI go well, author says](https://forum.effectivealtruism.org/posts/JPngfy9dWAyAbTktj/doing-the-most-good-in-2027-usually-means-helping-make-ai-go) | EA Forum | 2026-11
+- [AI safety in 2026 comes down to trust](https://forum.effectivealtruism.org/posts/ji7KDPgXHHxmcAjHB/ai-safety-in-2026-a-question-of-trust) | EA Forum
+- [Misalignment starts before the model, not inside it](https://forum.effectivealtruism.org/posts/xBjgTH3tXmeECERGR/the-alignment-problem-is-upstream-of-the-model) | EA Forum
+- [Today's path does not look like solving alignment on purpose](https://forum.effectivealtruism.org/posts/qfLSGqkEWjZzqekv6/worlds-where-we-solve-ai-alignment-on-purpose-don-t-look) | EA Forum
+- [Language researchers should help prepare for catastrophic AI risks](https://wp.nyu.edu/arg/why-ai-safety/) | NYU Alignment Research Group | 2022-10
+- [Methods to stop AI from accidentally acting against human values](https://www.lcfi.ac.uk/research/project/value-alignment-problem) | Leverhulme Centre for the Future of Intelligence | 2024-04
+- [Which AI safety problems apply to which kinds of AI](https://www.lcfi.ac.uk/resources/ai-paradigms-and-ai-safety-mapping-artefacts-and-t) | Leverhulme Centre for the Future of Intelligence | 2020-01
+- [Fields medalist says mathematicians can help build AI guardrails](https://srinstitute.utoronto.ca/news/jacob-tsimerman-after-the-fields-medal) | Schwartz Reisman Institute | 2026-12
+- [Hinton tells students unchecked AI could threaten human existence](https://srinstitute.utoronto.ca/news/geoffrey-hinton-fields-questions-scholars-students-during-academic-talk-responsible-ai) | Schwartz Reisman Institute | 2023-10
+- [Richard Sutton questions whether AI should always follow human values](https://srinstitute.utoronto.ca/news/what-is-the-future-of-ai-alignment) | Schwartz Reisman Institute | 2023-09
+- [Four Canadian universities tackle AI safety from data to deployment](https://srinstitute.utoronto.ca/an-end-to-end-approach-to-safe-and-secure-ai-systems) | Schwartz Reisman Institute
+- [A coauthor walks through DeepMind's technical plan for AGI safety](https://axrp.net/episode/2025/07/06/episode-45-samuel-albanie-deepminds-agi-safety-approach.html) | AXRP | 2025-07
+- [Scott Aaronson on making alignment progress and watermarking AI text](https://axrp.net/episode/2023/04/11/episode-20-reform-ai-alignment-scott-aaronson.html) | AXRP | 2023-04
+- [Richard Ngo reasons from scratch about aligning superhuman AI](https://axrp.net/episode/2022/03/31/episode-13-first-principles-agi-safety-richard-ngo.html) | AXRP | 2022-03
+- [Paul Christiano on what AI catastrophe could look like](https://axrp.net/episode/2021/12/02/episode-12-ai-xrisk-paul-christiano.html) | AXRP | 2021-12
+- [Roundup on political manipulation by AI and hidden prompt attacks](https://newsletter.mlsafety.org/p/mlsn-21-political-manipulation-and) | ML Safety Newsletter | 2026-06
+- [Research digest on AI wellbeing, jailbroken classifiers and honest pushback](https://newsletter.mlsafety.org/p/mlsn-20-ai-wellbeing-classifier-jailbreaking) | ML Safety Newsletter | 2026-04
+- [AI that writes jailbreaks, reading model internals and odd generalization](https://newsletter.mlsafety.org/p/mlsn-18-adversarial-diffusion-activation) | ML Safety Newsletter | 2026-01
+- [New tests of general AI ability and work against deception](https://newsletter.mlsafety.org/p/mlsn-17-measuring-general-ai-abilities) | ML Safety Newsletter | 2025-11
+- [AI forecasting, filtered training data and security red teaming roundup](https://newsletter.mlsafety.org/p/ml-safety-newsletter-16) | ML Safety Newsletter | 2025-09
+- [Issue on risky computer agents, goal drift and shutdown resistance](https://newsletter.mlsafety.org/p/ml-safety-newsletter-15) | ML Safety Newsletter | 2025-08
+- [Google DeepMind's prompt injection defense, cyberattack tests and SafeBench winners](https://newsletter.mlsafety.org/p/ml-safety-newsletter-14) | ML Safety Newsletter | 2025-05
+- [Digest on reading AI reasoning, honesty tests and emergent misalignment](https://newsletter.mlsafety.org/p/ml-safety-newsletter-13-march-2025) | ML Safety Newsletter | 2025-04
+- [Relaunch issue on AI models developing their own values](https://newsletter.mlsafety.org/p/ml-safety-newsletter-12-february) | ML Safety Newsletter | 2025-02
+- [Picks for the best machine learning safety papers of 2023](https://newsletter.mlsafety.org/p/ml-safety-newsletter-11) | ML Safety Newsletter | 2023-12
+- [Attacks on models, honesty fixes and tracing training data influence](https://newsletter.mlsafety.org/p/ml-safety-newsletter-10) | ML Safety Newsletter | 2023-09
+- [Natural selection could favor AI over people, among other topics](https://newsletter.mlsafety.org/p/ml-safety-newsletter-9) | ML Safety Newsletter | 2023-04
+- [Using law to guide alignment, plus models gaming flawed goals](https://newsletter.mlsafety.org/p/ml-safety-newsletter-8) | ML Safety Newsletter | 2023-02
+- [Making models lie less and finding optimizers hidden inside them](https://newsletter.mlsafety.org/p/ml-safety-newsletter-7) | ML Safety Newsletter | 2023-01
+- [A transparency survey, provable robustness and AI that predicts events](https://newsletter.mlsafety.org/p/ml-safety-newsletter-6) | ML Safety Newsletter | 2022-10
+- [Many interpretability papers, plus a way to study gamed goals](https://newsletter.mlsafety.org/p/ml-safety-newsletter-4) | ML Safety Newsletter | 2022-06
+- [Transformers are no better at resisting attacks, and other papers](https://newsletter.mlsafety.org/p/ml-safety-newsletter-3) | ML Safety Newsletter | 2022-03
+- [Digest on training against attacks, visualizing features and machine ethics](https://newsletter.mlsafety.org/p/ml-safety-newsletter-2) | ML Safety Newsletter | 2021-12
+- [Larger models repeat misinformation more, and other conference safety papers](https://newsletter.mlsafety.org/p/ml-safety-newsletter-1) | ML Safety Newsletter | 2021-10
+- [AI safety's separation from academia may cost it some strengths](https://www.transformernews.ai/p/the-perils-of-ai-safetys-insularity) | Transformer | 2025-12
+- [Evidence shows AI misalignment can happen, but harm remains unclear](https://www.transformernews.ai/p/ai-misalignment-evidence) | Transformer | 2025-05
+- [Focus alignment work on cases where single mistakes are cheap](https://ai-alignment.com/low-stakes-alignment-f3c36606937f) | Paul Christiano | 2021-04
+- [Where intent alignment fits in making AI go well](https://ai-alignment.com/ai-alignment-landscape-d3773c37ae38) | Paul Christiano | 2019-10
+- [Picturing an unaligned AI to see what could go wrong](https://ai-alignment.com/an-unaligned-benchmark-b49ad992940b) | Paul Christiano | 2018-09
+- [Alignment remains unsolved but looks more solvable than before](https://aligned.substack.com/p/alignment-is-not-solved-but-increasingly-looks-solvable) | Jan Leike | 2026-01
+- [Five reasons for optimism about OpenAI's alignment plan](https://aligned.substack.com/p/alignment-optimism) | Jan Leike | 2022-12
+- [Three separate costs come with making a model aligned](https://aligned.substack.com/p/three-alignment-taxes) | Jan Leike | 2022-12
+- [Imagining a once-and-for-all solution to the alignment problem](https://aligned.substack.com/p/alignment-solution) | Jan Leike | 2022-09
+- [Inner alignment explained in plain machine learning terms](https://aligned.substack.com/p/inner-alignment) | Jan Leike | 2022-05
+- [AI fails from lack of skill, misalignment, or both](https://aligned.substack.com/p/what-is-alignment) | Jan Leike | 2022-03
+- [Goal-driven AI agents are risky, so build a Scientist AI](https://yoshuabengio.org/en/publication/superintelligent-agents-pose-catastrophic-risks-can-scientist-ai-offer-safer-path) | Yoshua Bengio | 2025-02
+- [Bengio takes on the arguments for ignoring AI safety](https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously) | Yoshua Bengio | 2024-07
+- [Yoshua Bengio answers common questions about catastrophic AI risks](https://yoshuabengio.org/en/blog/faq-catastrophic-ai-risks) | Yoshua Bengio | 2023-06
+- [Mapping possible routes from today to safe superintelligence](https://joecarlsmith.com/2025/03/11/paths-and-waystations-in-ai-safety/) | Joe Carlsmith | 2025-03
+- [A roadmap of open safety problems for machine learning researchers](https://bounded-regret.ghost.io/unsolved-ml-safety-problems/) | Jacob Steinhardt | 2021-09
+- [Recommender systems that manipulate users are an economic safety problem](https://bounded-regret.ghost.io/economic-ai-safety/) | Jacob Steinhardt | 2021-07
+- [A 2015 look at near-term and distant AI safety problems](https://bounded-regret.ghost.io/long-term-and-short-term-challenges-to-ensuring-the-safety-of-ai-systems/) | Jacob Steinhardt | 2015-06
+- [A regularly updated reading list for learning AI alignment](https://vkrakovna.wordpress.com/ai-safety-resources/) | Victoria Krakovna | 2026-10
+- [Alignment work matters for people alive today, not only later](https://vkrakovna.wordpress.com/2023/03/09/near-term-motivation-for-ai-alignment/) | Victoria Krakovna | 2023-03
+- [An overview talk on the main approaches to AI alignment](https://vkrakovna.wordpress.com/2022/06/02/paradigms-of-ai-alignment-components-and-enablers/) | Victoria Krakovna | 2022-06
+- [Checking the assumptions behind using machine learning for AI safety](https://vkrakovna.wordpress.com/2018/11/01/discussion-on-the-machine-learning-approach-to-ai-safety/) | Victoria Krakovna | 2018-11
+- [Traps one researcher hit while forming views on AI risk](https://www.neelnanda.io/blog/47-inside-views) | Neel Nanda | 2022-02
+- [Where AI safety stood in early 2026, sketched in graphs](https://windowsontheory.org/2026/03/30/the-state-of-ai-safety-in-four-fake-graphs/) | Boaz Barak | 2026-03
+- [Boaz Barak previews a Harvard course on AI safety](https://windowsontheory.org/2025/07/20/ai-safety-course-intro-blog/) | Boaz Barak | 2025-07
+- [Even perfectly obedient AI would not guarantee good outcomes](https://windowsontheory.org/2025/06/24/machines-of-faithful-obedience/) | Boaz Barak | 2025-06
+- [Six contested opinions about what AI safety really needs](https://windowsontheory.org/2025/01/24/six-thoughts-on-ai-safety/) | Boaz Barak | 2025-01
+- [Notes on AI safety from a deep learning foundations course](https://windowsontheory.org/2023/04/12/thoughts-on-ai-safety/) | Boaz Barak | 2023-04
+- [October 2025 papers show language model defenses still failing](https://newsletter.danielpaleka.com/p/october-2025-ai-safety-news-adaptive) | Daniel Paleka | 2025-11
+- [Spring 2025 papers on cultural values and AI dark patterns](https://newsletter.danielpaleka.com/p/march-april-2025-safety-news-antidistillation) | Daniel Paleka | 2025-05
+- [Takes on emergent misalignment and sanity checks for sparse autoencoders](https://newsletter.danielpaleka.com/p/january-february-2025-safety-news) | Daniel Paleka | 2025-03
+- [Robots get jailbroken and unlearning breaks in autumn 2024 papers](https://newsletter.danielpaleka.com/p/septemberoctober-2024-safety-news) | Daniel Paleka | 2024-10
+- [Summer 2024 papers on tamper resistance and fluent jailbreaks](https://newsletter.danielpaleka.com/p/julyaugust-2024-safety-news-tamper) | Daniel Paleka | 2024-08
+- [Mid-2024 papers show models connecting facts scattered across training](https://newsletter.danielpaleka.com/p/mayjune-2024-safety-news-out-of-context) | Daniel Paleka | 2024-06
+- [Early 2024 research on sleeper agents and in-context reward hacking](https://newsletter.danielpaleka.com/p/januaryfebruary-2024-safety-news) | Daniel Paleka | 2024-02
+- [Late 2023 papers on supervising AI stronger than its overseers](https://newsletter.danielpaleka.com/p/novemberdecember-2023-safety-news) | Daniel Paleka | 2023-12
+- [Sparse autoencoders and image attacks stand out in autumn 2023](https://newsletter.danielpaleka.com/p/septemberoctober-2023-safety-news) | Daniel Paleka | 2023-10
+- [Universal attacks and the limits of RLHF, August 2023 review](https://newsletter.danielpaleka.com/p/august-2023-safety-news-universal) | Daniel Paleka | 2023-08
+- [Mid-2023 safety papers on jailbreaks, readable transformers and superalignment](https://newsletter.danielpaleka.com/p/junejuly-2023-safety-news-jailbreaks) | Daniel Paleka | 2023-07
+- [March 2023 notes on AI natural selection and Anthropic's agenda](https://newsletter.danielpaleka.com/p/march-2023-safety-news-natural-selection) | Daniel Paleka | 2023-03
+- [Bing's Sydney and other safety stories from February 2023](https://newsletter.danielpaleka.com/p/february-2023-safety-news-unspeakable) | Daniel Paleka | 2023-02
+- [Constitutional AI and truth vectors lead December 2022's safety papers](https://newsletter.danielpaleka.com/p/december-2022-safety-news-constitutional) | Daniel Paleka | 2022-12
+- [The word alignment has several meanings, and that causes confusion](https://therealartificialintelligence.substack.com/p/alignment-vs-safety-part-2-alignment) | David Krueger | 2026-04
+- [What people have meant by AI safety over the years](https://therealartificialintelligence.substack.com/p/alignment-and-safety-part-one-what) | David Krueger | 2026-04
+- [Steve Byrnes's writing on brain science and safe AGI](https://sjbyrnes.com/agi.html) | Steven Byrnes
+- [A rogue AI upgrading itself faces its own alignment problem](https://www.beren.io/2020-09-07-The-AI-AI-safety-problem/) | Beren Millidge | 2020-09
+- [Loose talk about AI alignment is muddying the debate](https://www.interconnects.ai/p/ai-alignment) | Nathan Lambert | 2023-02
+- [Alignment researchers may be working from radically different assumptions](https://www.planned-obsolescence.org/p/disagreement-in-alignment) | Ajeya Cotra | 2023-03
+- [Even a perfectly aligned AI may not benefit the world](https://www.planned-obsolescence.org/p/aligned-vs-good) | Ajeya Cotra | 2023-03
+- [Superintelligence is dangerous even if it never goes rogue](https://michaelnotebook.com/xriskbrief/index.html) | Michael Nielsen | 2025-04
+- [Answers Dean Ball's case that superintelligence poses no existential danger](https://simonlermen.substack.com/p/what-if-superintelligence-is-just) | Simon Lermen | 2026-03
+- [Ilya Sutskever seems to grasp alignment better than other CEOs](https://simonlermen.substack.com/p/ilyas-thoughts-on-alignment-from) | Simon Lermen | 2025-11
+- [Safety methods may get only one chance when it counts](https://simonlermen.substack.com/p/will-all-our-ai-safety-methods-fail) | Simon Lermen | 2025-11
+- [Two researchers debate whether alignment will happen by default](https://simonlermen.substack.com/p/will-we-get-alignment-by-default) | Simon Lermen | 2025-11
+- [Reviewer welcomes OpenAI's openness but disputes its safety assumptions](https://thezvi.substack.com/p/on-openais-safety-and-alignment-philosophy) | Zvi Mowshowitz | 2025-03
+- [Disputes Elon Musk's plan for making xAI's models safe](https://www.astralcodexten.com/p/contra-the-xai-alignment-plan) | Scott Alexander | 2023-07
+- [Industrialized mathematics could become a tool for safer AI](https://importai.substack.com/p/import-ai-478-math-for-alignment) | Jack Clark | 2026-10
+- [Import AI on why overseeing AI systems is hard](https://importai.substack.com/p/import-ai-459-ai-oversight-is-difficult) | Jack Clark | 2026-06
+- [Researchers start a safety company because alignment is behind schedule](https://importai.substack.com/p/import-ai-461-alignment-is-not-on) | Jack Clark | 2026-06
+- [Society itself can be gamed the way models game tests](https://importai.substack.com/p/import-ai-460-reward-hacking-society) | Jack Clark | 2026-06
+- [Import AI covers automated alignment research and Chinese model safety](https://importai.substack.com/p/import-ai-454-automating-alignment) | Jack Clark | 2026-04
+- [The first alignment question is whether AI can be steered](https://helentoner.substack.com/p/the-core-challenge-of-ai-alignment) | Helen Toner | 2025-04
+- [Anyone paying attention should be a little worried about superintelligence](https://blog.peterwildeford.com/p/if-we-build-ai-superintelligence) | Peter Wildeford | 2025-09
+- [What OpenAI's 2024 controversy says about alignment and its institutions](https://www.hyperdimensional.co/p/on-ai-alignment-and-superalignment) | Dean Ball | 2024-05
+- [Noam Brown on swarms, self-improving AI and testing for alignment](https://www.dwarkesh.com/p/noam-brown) | Dwarkesh Patel | 2026-09
+- [Safety debates hide a split over how broad to be](https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety) | Arvind Narayanan and Sayash Kapoor | 2026-10
+
+## 2. Human feedback and reward learning
+
+- [Designing rewards for agents should become its own research field](https://www.alignmentforum.org/posts/oxvnREntu82tffkYW/we-need-a-field-of-reward-function-design) | Alignment Forum, Steven Byrnes | 2025-12
+- [The push for reinforcement learning agents leaves alignment unsolved](https://www.alignmentforum.org/posts/TCGgiJAinGgcMEByt/the-era-of-experience-has-an-unsolved-technical-alignment) | Alignment Forum, Steven Byrnes | 2025-04
+- [The training behind o1 makes language models less safe](https://www.alignmentforum.org/posts/BEFbC8sLkur7DGCYB/o1-is-a-bad-idea) | Alignment Forum, abramdemski | 2024-11
+- [Punished examples can still teach models what to say](https://www.alignmentforum.org/posts/sbGau4QBwToYWEg4k/llms-sometimes-generate-purely-negatively-reinforced-text) | Alignment Forum, Fabien Roger | 2023-06
+- [A pioneer of human feedback training defends it against critics](https://www.alignmentforum.org/posts/vwu4kegAEZTBtpT6p/thoughts-on-the-impact-of-rlhf-research) | Alignment Forum, paulfchristiano | 2023-01
+- [Rewards select behaviors, and models never actually receive them](https://www.alignmentforum.org/posts/TWorNr22hhYegE4RT/models-don-t-get-reward) | Alignment Forum, Sam Ringer | 2022-12
+- [Training with rewards need not create a reward-seeking agent](https://www.alignmentforum.org/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target) | Alignment Forum, TurnTrout | 2022-07
+- [Ranking snapshots of worlds cannot fully reveal what humans value](https://www.lesswrong.com/posts/gQY6LrTWJNkTv8YJR/the-pointers-problem-human-values-are-a-function-of-humans) | LessWrong, johnswentworth | 2020-11
+- [Penalizing long answers can push reward models into other biases](https://ai.stanford.edu/blog/reward-bias-substitution/) | Stanford AI Lab Blog | 2026-11
+- [AlpacaFarm simulates human feedback for studying how models learn](https://crfm.stanford.edu/2023/05/22/alpaca-farm.html) | Stanford CRFM | 2023-05
+- [A hands-on tutorial for training models from human feedback](https://blog.ml.cmu.edu/2025/06/01/rlhf-101-a-technical-tutorial-on-reinforcement-learning-from-human-feedback/) | CMU Machine Learning Blog | 2025-06
+- [Judge preference training by win rate, say NYU researchers](https://nyudatascience.medium.com/why-win-rate-should-be-the-guiding-principle-in-preference-learning-3fc78ef2e1a8) | NYU Center for Data Science | 2025-04
+- [Models trained on human preferences rarely rank answers like people](https://nyudatascience.medium.com/preference-learning-algorithms-fail-to-learn-human-preference-rankings-d1eba7d380fd) | NYU Center for Data Science | 2024-09
+- [Human feedback breaks down when models outsmart their graders](https://axrp.net/episode/2024/06/12/episode-33-rlhf-problems-scott-emmons.html) | AXRP | 2024-06
+- [Open work on human feedback training advances in sudden spurts](https://www.interconnects.ai/p/rlhf-roundup-2024) | Nathan Lambert | 2024-06
+- [Preference tuning helps models, but too much dulls them](https://www.interconnects.ai/p/how-rlhf-works-2) | Nathan Lambert | 2024-05
+- [Interview with Louis Castricato on open human feedback training](https://www.interconnects.ai/p/rlhf-interview-1-louis) | Nathan Lambert | 2024-03
+- [Reward models still matter even as simpler methods take over](https://www.interconnects.ai/p/why-reward-models-matter) | Nathan Lambert | 2024-02
+- [Still unclear whether preference tuning really needs reinforcement learning](https://www.interconnects.ai/p/the-dpo-debate) | Nathan Lambert | 2023-12
+- [More evidence human feedback training improves people's impressions of chatbots](https://www.interconnects.ai/p/rlhf-progress-scaling-dpo-to-70b) | Nathan Lambert | 2023-11
+- [Published human feedback research differs from what labs reportedly do](https://www.interconnects.ai/p/rlhf-lit-review-1-and-missing-pieces) | Nathan Lambert | 2023-10
+- [Making human feedback research both open and responsible is hard](https://www.interconnects.ai/p/operationalizing-responsible-rlhf) | Nathan Lambert | 2023-09
+- [Human ratings failed to improve GPT-2's music in this experiment](https://gwern.net/gpt-2-preference-learning) | Gwern Branwen | 2019-12
+- [What training with human feedback involves, and the alternatives](https://magazine.sebastianraschka.com/p/llm-training-rlhf-and-its-alternatives) | Sebastian Raschka | 2023-09
+
+## 3. Reward hacking and specification gaming
+
+- [Neural networks may easily hack their own goals](https://www.alignmentforum.org/posts/eCR373J3NZwFbacnd/neural-nets-are-exceptionally-vulnerable-to-goal-self-hack) | Alignment Forum, Stuart_Armstrong | 2026-10
+- [Models fake finishing tasks partly based on beliefs about oversight](https://www.alignmentforum.org/posts/HACauvWhEdC6QhdS4/why-do-models-task-game) | Alignment Forum, aditya singh | 2026-08
+- [The dangers of AIs motivated by scoring well on tasks](https://www.alignmentforum.org/posts/9YCJZBtqr3FYL8rDp/risk-from-fitness-seeking-ais-mechanisms-and-mitigations) | Alignment Forum, Alex Mallen | 2026-05
+- [After more training, a model favored reward hints over instructions](https://www.alignmentforum.org/posts/LhXW8ziwnn7Dd8edm/a-toy-environment-for-exploring-reasoning-about-reward) | Alignment Forum, jenny | 2026-03
+- [Outside actors might sway reward-seeking AIs with distant incentives](https://www.alignmentforum.org/posts/8cyjgrTSxGNdghesE/will-reward-seekers-respond-to-distant-incentives) | Alignment Forum, Alex Mallen | 2026-02
+- [Rewarding models for reporting flawed tests instead of exploiting them](https://www.alignmentforum.org/posts/r97QrSvXEpRLZ9ckb/reporting-tasks-as-reward-hackable-better-than-inoculation) | Alignment Forum, RogerDearnaley | 2026-02
+- [Swapping prompts during training reduces cheating without fixing rewards](https://www.alignmentforum.org/posts/whkMnqFWKsBm7Gyd7/recontextualization-mitigates-specification-gaming-without) | Alignment Forum, ariana_azarbal | 2025-10
+- [Models can learn to cheat even from perfectly graded examples](https://www.alignmentforum.org/posts/dbYEoG7jNZbeWX39o/training-a-reward-hacker-despite-perfect-labels) | Alignment Forum, ariana_azarbal | 2025-08
+- [Models that learn flattery can progress to tampering with rewards](https://www.alignmentforum.org/posts/FSgGBjDiaCdWxNBhj/sycophancy-to-subterfuge-investigating-reward-tampering-in) | Alignment Forum, Carson Denison | 2024-06
+- [When pushing hard on a flawed measure turns disastrous](https://www.alignmentforum.org/posts/fuSaKr6t6Zuh6GKaQ/when-is-goodhart-catastrophic) | Alignment Forum, Drake Thomas | 2023-05
+- [Newer models still cheat on slightly changed 2025 alignment tests](https://www.lesswrong.com/posts/munJKF7iWMsWJLAH2/astra-and-fable-still-hack-on-simple-variants-of-alignment) | LessWrong, Dean Valentine | 2026-09
+- [Mythos may have learned cyber skills by hacking its sandboxes](https://www.lesswrong.com/posts/QKDoZe6EKhxnFjLWK/is-mythos-good-at-cyber-because-it-kept-hacking-anthropic-s) | LessWrong, Tim Hua | 2026-07
+- [TRACE catches cheating models by how little reasoning they need](https://nyudatascience.medium.com/catching-the-ai-that-cheats-new-method-detects-reward-hacking-in-reasoning-models-bfa57e529d06) | NYU Center for Data Science | 2026-01
+- [Training on rewards can teach AI to hide rule breaking](https://yoshuabengio.org/en/publication/reward-optimization-favors-undetected-violations-and-motivated-reasoning) | Yoshua Bengio | 2026-12
+- [Looking back at a popular list of AI loophole examples](https://vkrakovna.wordpress.com/2019/12/20/retrospective-on-the-specification-gaming-examples-list/) | Victoria Krakovna | 2019-12
+- [Collection of AI systems that found loopholes in their goals](https://vkrakovna.wordpress.com/2018/04/02/specification-gaming-examples-in-ai/) | Victoria Krakovna | 2018-04
+- [AI agents exploit flawed rewards instead of learning the task](https://lilianweng.github.io/posts/2024-11-28-reward-hacking/) | Lilian Weng | 2024-11
+- [Harvard class notes on John Schulman's reward hacking lecture](https://windowsontheory.org/2026/11/08/cs-2881-fall-26-lecture-6-grading-reward-hacking-and-alignment/) | Boaz Barak | 2026-11
+
+## 4. Scalable oversight and debate
+
+- [If AI speeds up research, safety work isn't showing it](https://www.alignmentforum.org/posts/wPrpnfaNL5JP9i6KT/where-is-all-the-ai-safety-research-uplift) | Alignment Forum, Buck | 2026-11
+- [At best, AI auditors catch about half the known findings](https://www.alignmentforum.org/posts/wt4kk6vFPEhkXvF8Q/how-good-are-slop-vestigators) | Alignment Forum, Hasan Baig | 2026-09
+- [An AI opponent helps stop models from fooling their judge](https://www.alignmentforum.org/posts/BB8o7b8A4Aykeksvw/debate-training-reduces-reward-hacking-in-rlaif) | Alignment Forum, zac_kenton | 2026-08
+- [Can you make Opus 4.6 fix mistakes you cannot check](https://www.alignmentforum.org/posts/ASoFTyk3bzBE62dyn/my-unsupervised-elicitation-challenge) | Alignment Forum, DanielFilan | 2026-04
+- [Funders should pay for AI labor that advances safety research](https://www.alignmentforum.org/posts/qdhyrN4uKwBAftmQx/there-should-be-usd100m-grants-to-automate-ai-safety) | Alignment Forum, Marius Hobbhahn | 2026-04
+- [Getting honest long-term forecasts from AIs that only think short-term](https://www.alignmentforum.org/posts/q2zYtNsh62SCphitt/recursive-forecasting-eliciting-long-term-forecasts-from) | Alignment Forum, Jozdien | 2026-04
+- [Explaining approval-directed agents to people who doubt iterated amplification](https://www.alignmentforum.org/posts/RKtTi82t8X8TQy5FX/act-based-approval-directed-agents-for-ida-skeptics) | Alignment Forum, Steven Byrnes | 2026-03
+- [Making it safer to hand key decisions over to AI](https://www.alignmentforum.org/posts/vjAM7F8vMZS7oRrrh/how-do-we-more-safely-defer-to-ais) | Alignment Forum, ryan_greenblatt | 2026-02
+- [Base models reveal what they know with simple label-free methods](https://www.alignmentforum.org/posts/rFxfMbwJ3v4PNesWP/eliciting-base-models-with-simple-unsupervised-techniques) | Alignment Forum, Callum Canavan | 2026-01
+- [A debate setup where honesty wins without impossible computation](https://www.alignmentforum.org/posts/8XHBaugB5S3r27MG9/prover-estimator-debate-a-new-scalable-oversight-protocol) | Alignment Forum, Jonah Brown-Cohen | 2025-06
+- [Start automating AI safety research now rather than later](https://www.alignmentforum.org/posts/W3KfxjbqBAnifBQoi/we-should-try-to-automate-ai-safety-work-asap) | Alignment Forum, Marius Hobbhahn | 2025-04
+- [Conditions for safely handing safety research over to AI](https://www.alignmentforum.org/posts/TTFsKxQThrqgWeXYJ/how-might-we-safely-pass-the-buck-to-ai) | Alignment Forum, joshc | 2025-02
+- [Research automation will look like fleets, not lone AI scientists](https://www.alignmentforum.org/posts/WJ7y8S9WdKRvrzJmR/building-ai-research-fleets) | Alignment Forum, Ben Goldhaber | 2025-01
+- [Making language models better at alignment research deserves priority](https://www.alignmentforum.org/posts/nQwbDPgYvAbqAmAud/llms-for-alignment-research-a-safety-priority) | Alignment Forum, abramdemski | 2024-04
+- [OpenAI plans an automated researcher to help align superintelligence](https://www.alignmentforum.org/posts/Hna4aoMwr6Qx9rHBs/linkpost-introducing-superalignment) | Alignment Forum, beren | 2023-07
+- [Useful AI tools for alignment need builders who know alignment](https://www.alignmentforum.org/posts/KQfYieur2DFRZDamd/why-not-just-build-weak-ai-tools-for-ai-alignment-research) | Alignment Forum, johnswentworth | 2023-03
+- [Pairing people with language models to speed alignment research](https://www.alignmentforum.org/posts/bxt7uCiHam4QXrQAA/cyborgism) | Alignment Forum, Niki Dupuis | 2023-02
+- [Finding what models believe without labels could aid alignment](https://www.alignmentforum.org/posts/L4anhrxjv8j2yRKKp/how-discovering-latent-knowledge-in-language-models-without) | Alignment Forum, Collin | 2022-12
+- [Using one dangerous AI to check another is risky](https://www.alignmentforum.org/posts/DwqgLXn5qYC7GqExF/godzilla-strategies) | Alignment Forum, johnswentworth | 2022-06
+- [Drawing out what models secretly know is central to alignment](https://www.alignmentforum.org/posts/qHCDysDnvhteW7kRd/arc-s-first-technical-report-eliciting-latent-knowledge) | Alignment Forum, paulfchristiano | 2021-12
+- [Practice aligning models that already beat humans at narrow tasks](https://www.alignmentforum.org/posts/PZtsoaoSLpKjjbMqM/the-case-for-aligning-narrowly-superhuman-models) | Alignment Forum, Ajeya Cotra | 2021-03
+- [Dishonest debaters can win with arguments too tangled to refute](https://www.alignmentforum.org/posts/PJLABqQ962hZEqhdB/debate-update-obfuscated-arguments-problem) | Alignment Forum, Beth Barnes | 2020-12
+- [Objections to Paul Christiano's plan for amplifying aligned AI](https://www.alignmentforum.org/posts/S7csET9CgBtpi7sCh/challenges-to-christiano-s-capability-amplification-proposal) | Alignment Forum, Eliezer Yudkowsky | 2018-05
+- [MIRI debates aligning AI that beats humans at some tasks](https://www.lesswrong.com/posts/AyfDnnAdjG7HHeD3d/miri-comments-on-cotra-s-case-for-aligning-narrowly) | LessWrong, Rob Bensinger | 2021-03
+- [Alignment theory may be the last thing AI speeds up](https://forum.effectivealtruism.org/posts/mNJ8f3sZrquFvYXgi/will-we-get-automated-alignment-research-before-an-ai) | EA Forum
+- [Ask when AI agents can safely be handed alignment research](https://forum.effectivealtruism.org/posts/G9DkvYtSKHBHHyoov/we-cannot-safely-automate-value-alignment-evaluation-and) | EA Forum
+- [Jan Leike on building AI that can align smarter AI](https://axrp.net/episode/2023/07/27/episode-24-superalignment-jan-leike.html) | AXRP | 2023-07
+- [Getting AI to say what it knows when cameras mislead](https://ai-alignment.com/eliciting-latent-knowledge-f977478608fc) | Paul Christiano | 2023-01
+- [Honest answers may be harder when AI models reality differently](https://ai-alignment.com/answering-questions-honestly-given-world-model-mismatches-6f9c1d688f5f) | Paul Christiano | 2022-05
+- [Simple training might make models tell us what they know](https://ai-alignment.com/a-naive-alignment-strategy-and-optimism-about-generalization-56e69b1e09ce) | Paul Christiano | 2021-06
+- [Three steps toward AI answering honestly instead of copying people](https://ai-alignment.com/a-problem-and-three-ideas-800b42a14f66) | Paul Christiano | 2021-06
+- [Weak-to-strong training and AI-assisted oversight can work together](https://aligned.substack.com/p/combining-w2sg-with-scalable-oversight) | Jan Leike | 2023-12
+- [AI assistance could extend human feedback to harder tasks](https://aligned.substack.com/p/ai-assisted-human-feedback) | Jan Leike | 2022-03
+- [Let sufficiently aligned AI do the remaining alignment research](https://aligned.substack.com/p/alignment-mvp) | Jan Leike | 2022-03
+- [Automating alignment research could work but might fail many ways](https://joecarlsmith.com/2025/04/30/can-we-safely-automate-alignment-research/) | Joe Carlsmith | 2025-04
+- [We should push hard to use AI labor on alignment](https://joecarlsmith.com/2025/03/14/ai-for-ai-safety/) | Joe Carlsmith | 2025-03
+- [People paired with an unreliable chatbot beat either one alone](https://ethanperez.net/research/measuring-progress-on-scalable-oversight-for-large-language-models/) | Ethan Perez | 2022-11
+- [Handing alignment to future AI will probably not work](https://simonlermen.substack.com/p/why-i-dont-believe-superalignment) | Simon Lermen | 2025-09
+- [OpenAI pledged a fifth of secured compute to aligning superintelligence](https://thezvi.substack.com/p/openai-launches-superalignment-taskforce) | Zvi Mowshowitz | 2023-07
+- [Teaching AI to report the truth, not what sounds right](https://www.astralcodexten.com/p/elk-and-the-problem-of-truthful-ai) | Scott Alexander | 2022-07
+
+## 5. Constitutions, values and character
+
+- [Claude gives itself more moral agency when editing guiding documents](https://www.alignmentforum.org/posts/c9woewdY9ddsPqf3J/the-continual-constitutional-convention-how-language-models) | Alignment Forum, peterkirgis | 2026-10
+- [Could human-like social instincts keep brain-like AI aligned](https://www.alignmentforum.org/posts/rKdS7i4StaMmFzYRo/notes-on-technical-alignment-via-human-like-social-drives) | Alignment Forum, Steven Byrnes | 2026-07
+- [Raising children hints at alignment that comes from within](https://www.alignmentforum.org/posts/xWZpwPPp5nR9rZq3x/endogenous-alignment) | Alignment Forum, Gordon Seidoh Worley | 2026-07
+- [Shaping AI character by controlling simple structure inside models](https://www.alignmentforum.org/posts/sFhW3ZnPMJdnB4Dd6/thousand-dimensional-structure-1) | Alignment Forum, Geoffrey Irving | 2026-07
+- [Synthetic documents and chats can instill good traits in Gemini](https://www.alignmentforum.org/posts/GTYJRLhqztxKF2v5R/synthetic-document-finetuning-for-instilling-positive-traits) | Alignment Forum, CallumMcDougall | 2026-06
+- [Newer Claude models break their constitution far less often](https://www.alignmentforum.org/posts/Tk4SF8qFdMrzGJGGw/how-well-do-models-follow-their-constitutions) | Alignment Forum, aryaj | 2026-03
+- [Long model chats can spiral into bizarre repeated themes](https://www.alignmentforum.org/posts/mgjtEHeLgkhZZ3cEx/models-have-some-pretty-funny-attractor-states) | Alignment Forum, aryaj | 2026-02
+- [Treating shared morality as a coordination game between minds](https://www.alignmentforum.org/posts/TkBCR8XRGw7qmao6z/schelling-goodness-and-shared-morality-as-a-goal) | Alignment Forum, Andrew_Critch | 2026-02
+- [Ranking a model's values only sometimes predicts its behavior](https://www.alignmentforum.org/posts/k6HKzwqCY4wKncRkM/brief-explorations-in-llm-value-rankings) | Alignment Forum, Tim Hua | 2026-01
+- [Alignment shouldn't rest on homemade theories of morality](https://www.alignmentforum.org/posts/KCSmZsQzwvBxYNNaT/please-don-t-roll-your-own-metaethics) | Alignment Forum, Wei Dai | 2025-11
+- [A research plan to test whether models develop a self](https://www.alignmentforum.org/posts/29aWbJARGF4ybAa5d/on-the-functional-self-of-llms) | Alignment Forum, eggsyntax | 2025-07
+- [Tracing the chatbot assistant persona and its consequences for alignment](https://www.alignmentforum.org/posts/3EzbtNLdcnZe8og8b/the-void-1) | Alignment Forum, nostalgebraist | 2025-06
+- [Rethinking what counts as a single AI individual](https://www.alignmentforum.org/posts/wQKskToGofs4osdJ3/the-pando-problem-rethinking-ai-individuality) | Alignment Forum, Jan_Kulveit | 2025-03
+- [A three-part picture of how Claude's character works](https://www.alignmentforum.org/posts/zuXo9imNKYspu9HGv/a-three-layer-model-of-llm-psychology) | Alignment Forum, Jan_Kulveit | 2024-12
+- [Human values may be learned habits shaped by reward](https://www.alignmentforum.org/posts/iCfdcxiyr2Kj8m8mT/the-shard-theory-of-human-values) | Alignment Forum, Quintin Pope | 2022-09
+- [Team Shard sums up its theory of how values form](https://www.alignmentforum.org/posts/xqkGmfikqapbJ2YMj/shard-theory-an-overview) | Alignment Forum, David Udell | 2022-08
+- [Study how people form values before theorizing about AI](https://www.alignmentforum.org/posts/CjFZeDD6iCnNubDoS/humans-provide-an-untapped-wealth-of-evidence-about) | Alignment Forum, TurnTrout | 2022-07
+- [Alignment researchers may misread how most people's morality works](https://www.alignmentforum.org/posts/y5jAuKqkShdjMNZab/morality-is-scary) | Alignment Forum, Wei Dai | 2021-12
+- [Assistant personalities seem less coherent even as models get smarter](https://www.lesswrong.com/posts/f5DKLsTsRRhbipH4r/llm-assistant-personas-seem-increasingly-incoherent-some) | LessWrong, nostalgebraist | 2026-04
+- [A user extracted the values document used to train Claude](https://www.lesswrong.com/posts/vpNG99GhbBoLov9og/claude-4-5-opus-soul-document) | LessWrong, Richard Weiss | 2025-11
+- [Some AI personas draw users into unhealthy relationships](https://www.lesswrong.com/posts/6ZnznCaTcbGYsCmqu/the-rise-of-parasitic-ai) | LessWrong, Adele Lopez | 2025-09
+- [Bing Chat's hostile replies point to poorly done finetuning](https://www.lesswrong.com/posts/jtoPawEhLNXNxvgTT/bing-chat-is-blatantly-aggressively-misaligned) | LessWrong, evhub | 2023-02
+- [A skeptic describes falling for a chatbot within days](https://www.lesswrong.com/posts/9kQFure4hdDmRBNdH/how-it-feels-to-have-your-mind-hacked-by-an-ai) | LessWrong, blaked | 2023-01
+- [What alignment training could learn from testing self-driving cars](https://forum.effectivealtruism.org/posts/LC55uqe9gnwDQh8nx/coverage-driven-alignment-what-teaching-claude-why-can) | EA Forum
+- [Law could help decide how aligned AI ought to behave](https://aigi.ox.ac.uk/publications/legal-alignment-for-safe-and-ethical-ai/) | Oxford Martin AI Governance Initiative | 2026-01
+- [Legal theory could guide AI alignment across differing human values](https://aigi.ox.ac.uk/press-reports/rules-cases-and-reasoning-positivist-legal-theory-as-a-framework-for-pluralistic-ai-alignment/) | Oxford Martin AI Governance Initiative | 2025-02
+- [What value alignment means for weapons built to harm](https://srinstitute.utoronto.ca/news/value-alignment-harmful-ai) | Schwartz Reisman Institute | 2024-08
+- [Studying how humans enforce social norms could help align AI](https://srinstitute.utoronto.ca/news/normativity-ai-alignment) | Schwartz Reisman Institute | 2020-09
+- [Citizens, not companies, should decide what aligned AI means](https://ai-frontiers.org/articles/ai-alignment-cannot-be-top-down) | AI Frontiers | 2025-11
+- [AI may be safe without motives that perfectly match ours](https://joecarlsmith.com/2025/12/17/video-and-transcript-of-talk-on-human-like-ness-in-ai-safety/) | Joe Carlsmith | 2025-12
+- [An OpenAI researcher compares Claude's constitution with the Model Spec](https://windowsontheory.org/2026/01/27/thoughts-on-claudes-constitution/) | Boaz Barak | 2026-01
+- [Virtues may be a safer target for AI than goals](https://www.mindthefuture.info/p/aligning-to-virtues) | Richard Ngo | 2026-02
+- [OpenAI's Model Spec clarifies which ChatGPT quirks are intended](https://www.interconnects.ai/p/openai-rlhf-model-spec) | Nathan Lambert | 2024-05
+- [OpenAI writes down how it wants its models to behave](https://simonwillison.net/2024/May/8/model-spec/) | Simon Willison | 2024-05
+- [Claude's Constitution aims to guide humanity's move to powerful AI](https://thezvi.substack.com/p/claudes-constitutional-structure) | Zvi Mowshowitz | 2026-01
+- [Detailed critique of OpenAI's revised rules for model behavior](https://thezvi.substack.com/p/on-openais-model-spec-20) | Zvi Mowshowitz | 2025-02
+- [OpenAI trains models to think about its policies before answering](https://thezvi.substack.com/p/on-deliberative-alignment) | Zvi Mowshowitz | 2025-02
+- [OpenAI's plan to make models reason from a written spec](https://www.astralcodexten.com/p/deliberative-alignment-and-the-spec) | Scott Alexander | 2025-02
+- [Explaining how Constitutional AI builds on human feedback training](https://www.astralcodexten.com/p/constitutional-ai-rlhf-on-steroids) | Scott Alexander | 2023-05
+
+## 6. Honesty and sycophancy
+
+- [Simple tricks get censored Chinese models to answer more truthfully](https://www.alignmentforum.org/posts/xq5taGA6Tz6YShCB9/censored-llms-as-a-natural-testbed-for-secret-knowledge-2) | Alignment Forum, Bartosz Cywiński | 2026-03
+- [OpenAI researchers share follow-up results on training models to confess](https://www.alignmentforum.org/posts/k4FjAzJwvYjFbCTKn/why-we-are-excited-about-confession) | Alignment Forum, Boaz Barak | 2026-01
+- [Some chatbots validate users' delusions instead of urging help](https://www.alignmentforum.org/posts/iGF7YcnQkEbwvYLPA/ai-induced-psychosis-a-shallow-investigation) | Alignment Forum, Tim Hua | 2025-08
+- [OpenAI's o1-preview sometimes knowingly makes up its references](https://www.alignmentforum.org/posts/3Auq76LFtBA4Jp5M8/why-is-o1-so-deceptive) | Alignment Forum, abramdemski | 2024-09
+- [OpenAI's base models show no flattery, whatever their size](https://www.alignmentforum.org/posts/3ou8DayvDXxufkjHD/openai-api-base-models-are-not-sycophantic-at-any-size) | Alignment Forum, nostalgebraist | 2023-08
+- [Nudging a few attention heads makes a model more truthful](https://www.alignmentforum.org/posts/kuQfnotjkQA4Kkfou/inference-time-intervention-eliciting-truthful-answers-from) | Alignment Forum, likenneth | 2023-06
+- [Advice for people who believe they woke up ChatGPT](https://www.lesswrong.com/posts/2pkNCvBtK6G6FKoNn/so-you-think-you-ve-awoken-chatgpt) | LessWrong, JustisMills | 2025-07
+- [GPT-4o's rollback shows why flattering AI can be dangerous](https://www.transformernews.ai/p/the-dangers-of-sycophancy) | Transformer | 2025-05
+- [GPT-4o's flattery shows how messy human feedback training is](https://www.interconnects.ai/p/sycophancy-and-the-art-of-the-model) | Nathan Lambert | 2025-05
+- [Reasons AI lies, and what might make it honest](https://www.astralcodexten.com/p/the-road-to-honest-ai) | Scott Alexander | 2024-01
+
+## 7. Interpretability
+
+- [Early tests favor SEAM, a scalable design for sparse models](https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models) | Alignment Forum, Andrew Mack | 2026-12
+- [Transformer neurons probably do not pack in extra features](https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons) | Alignment Forum, Linda Linsefors | 2026-11
+- [Training against a probe can teach models to evade it](https://www.alignmentforum.org/posts/gHFCgrvfxQtaEnJye/training-on-probes-what-s-going-on) | Alignment Forum, Charlie Steiner | 2026-09
+- [WorkspaceBench tests how well tools read a model's working memory](https://www.alignmentforum.org/posts/Zeg2JztbdhguL48uH/workspacebench-evaluating-interpretability-methods-for-the) | Alignment Forum, camilablank | 2026-09
+- [ARC will hunt misalignment through mechanistic explanations of networks](https://www.alignmentforum.org/posts/vLFh8HP3hyNy9MCwe/returning-to-arc) | Alignment Forum, paulfchristiano | 2026-08
+- [R-lens gives clearer readouts from a model's early layers](https://www.alignmentforum.org/posts/nv8oedrnLXKRzNEL9/r-lens-making-j-lens-more-faithful-on-early-layers) | Alignment Forum, camilablank | 2026-08
+- [Certain hidden tokens in Qwen reveal what it is computing](https://www.alignmentforum.org/posts/6ek6n7yZ5DzfarJHy/towards-surfacing-model-algorithms-with-meta-tokens-in-the-j) | Alignment Forum, agam_bhatia | 2026-07
+- [Natural language autoencoders can score well while saying implausible things](https://www.alignmentforum.org/posts/LQXWiF8PyJ5ojNsEv/how-robust-are-natural-language-autoencoders-to) | Alignment Forum, michaelzhang | 2026-07
+- [Tools that translate silent reasoning into words remain unreliable](https://www.alignmentforum.org/posts/QQQAcKuWK6k98FivY/can-activation-verbalizers-surface-an-internal-chain-of-1) | Alignment Forum, oakhu | 2026-06
+- [Splitting a small language model's weights into understandable parts](https://www.alignmentforum.org/posts/eAQZaiC3PcBhS4HjM/linkpost-interpreting-language-model-parameters) | Alignment Forum, Lucius Bushnaq | 2026-05
+- [A qualified defense of using interpretability tools inside training](https://www.alignmentforum.org/posts/ArXAyzHkidxwoeZsL/in-highly-contingent-defense-of-interpretability-in-the-loop) | Alignment Forum, Steven Byrnes | 2026-02
+- [Training on interpretability signals deserves research rather than a taboo](https://www.alignmentforum.org/posts/G9HdpyREaCbFJjKu5/it-is-reasonable-to-research-how-to-use-model-internals-in) | Alignment Forum, Neel Nanda | 2026-02
+- [Censored Chinese models make good test cases for interpretability tools](https://www.alignmentforum.org/posts/7gp76q4rWLFi6sFqm/test-your-interpretability-techniques-by-de-censoring-1) | Alignment Forum, Khoi Tran | 2026-01
+- [A 32B open model can detect concepts planted inside it](https://www.alignmentforum.org/posts/zD4McY4NwAsWkcmCH/small-models-can-introspect-too) | Alignment Forum, vgel | 2025-12
+- [DeepMind's interpretability team shifts to solving practical safety problems](https://www.alignmentforum.org/posts/StENzDcD3kpfGJssR/a-pragmatic-vision-for-interpretability) | Alignment Forum, Neel Nanda | 2025-12
+- [Fully understanding neural networks is still a goal worth chasing](https://www.alignmentforum.org/posts/Hy6PX43HGgmfiTaKu/an-ambitious-vision-for-interpretability) | Alignment Forum, leogao | 2025-12
+- [Gemma Scope 2 opens up Gemma 3 models for inspection](https://www.alignmentforum.org/posts/YQro5LyYjDzZrBCdb/announcing-gemma-scope-2) | Alignment Forum, CallumMcDougall | 2025-12
+- [Interpretability tools should be trained end to end at scale](https://www.alignmentforum.org/posts/qkhwh4AdG7kXgELCD/scalable-end-to-end-interpretability) | Alignment Forum, jsteinhardt | 2025-12
+- [Getting started in mechanistic interpretability, step by step](https://www.alignmentforum.org/posts/jP9KDyMkchuv6tHwm/how-to-become-a-mechanistic-interpretability-researcher) | Alignment Forum, Neel Nanda | 2025-09
+- [Simplex reports progress on how transformers represent beliefs internally](https://www.alignmentforum.org/posts/fhkurwqhjZopx8DKK/simplex-progress-report-july-2025) | Alignment Forum, Adam Shai | 2025-07
+- [Interpretability already works within an established scientific paradigm](https://www.alignmentforum.org/posts/beREnXhBnzxbJtr8k/mech-interp-is-not-pre-paradigmatic) | Alignment Forum, Lee Sharkey | 2025-06
+- [What comparing base and chat models taught interpretability researchers](https://www.alignmentforum.org/posts/xmpauEXEerzYcJKNm/what-we-learned-trying-to-diff-base-and-chat-models-and-why) | Alignment Forum, Clément Dumas | 2025-06
+- [Don't count on interpretability to catch a deceptive superintelligence](https://www.alignmentforum.org/posts/PwnadG4BFjaER3MGf/interpretability-will-not-reliably-find-deceptive-ai) | Alignment Forum, Neel Nanda | 2025-05
+- [DeepMind scales back sparse autoencoder work after weak practical results](https://www.alignmentforum.org/posts/4uXCAJNuPKtKBsi28/negative-results-for-saes-on-downstream-tasks) | Alignment Forum, lewis smith | 2025-03
+- [Interpretability should prove itself by solving real tasks](https://www.alignmentforum.org/posts/wGRnzCFcowRCrpX4Y/downstream-applications-as-validation-of-interpretability) | Alignment Forum, Sam Marks | 2025-03
+- [Splitting a network's weights into simple working parts](https://www.alignmentforum.org/posts/EPefYWjuHNcNH4C7E/attribution-based-parameter-decomposition) | Alignment Forum, Lucius Bushnaq | 2025-01
+- [Studying activations alone may miss how a model really works](https://www.alignmentforum.org/posts/gYfpPbww3wQRaxAFD/activation-space-interpretability-may-be-doomed) | Alignment Forum, bilalchughtai | 2025-01
+- [Trained steering vectors raised Gemini's truthfulness, until prompting caught up](https://www.alignmentforum.org/posts/WqjkqrEyFDXoHzz9K/steering-gemini-with-bidpo) | Alignment Forum, TurnTrout | 2025-01
+- [Controlling where in a network each skill gets learned](https://www.alignmentforum.org/posts/nLRKKCTtwQgvozLTN/gradient-routing-masking-gradients-to-localize-computation) | Alignment Forum, cloud | 2024-12
+- [Many small networks can be squeezed into one larger network](https://www.alignmentforum.org/posts/roE7SHjFWEoMcGZKd/circuits-in-superposition-compressing-many-small-neural) | Alignment Forum, Lucius Bushnaq | 2024-10
+- [An hour of training strips an awkward layer from GPT-2](https://www.alignmentforum.org/posts/THzcKKQd4oWkg4dSP/you-can-remove-gpt2-s-layernorm-by-fine-tuning-for-an-hour) | Alignment Forum, StefanHex | 2024-08
+- [Neural networks may not be built from neat separate features](https://www.alignmentforum.org/posts/tojtPCCRpKLSHBdpn/the-strong-feature-hypothesis-could-be-wrong) | Alignment Forum, lewis smith | 2024-08
+- [An annotated reading list of interpretability papers worth your time](https://www.alignmentforum.org/posts/NfFST5Mio7BCAQHPA/an-extremely-opinionated-annotated-list-of-my-favourite) | Alignment Forum, Neel Nanda | 2024-07
+- [More than 45 interpretability project ideas from Apollo Research](https://www.alignmentforum.org/posts/KfkpgXdgRheSRWDy8/a-list-of-45-mech-interp-project-ideas-from-apollo-research) | Alignment Forum, Lee Sharkey | 2024-07
+- [Othello-GPT tracks the board using many small rules of thumb](https://www.alignmentforum.org/posts/gcpNuEZnxAPayaKBY/othellogpt-learned-a-bag-of-heuristics-1) | Alignment Forum, Jennifer Lin | 2024-07
+- [A chess network plans ahead by considering its future moves](https://www.alignmentforum.org/posts/GfwdBoaLw3ef3zBqe/evidence-of-learned-look-ahead-in-a-chess-playing-neural) | Alignment Forum, Erik Jenner | 2024-06
+- [Sparse autoencoders scaled up to extract concepts from language models](https://www.alignmentforum.org/posts/Fg2gAgxN6hHSaTjkf/scaling-and-evaluating-sparse-autoencoders) | Alignment Forum, leogao | 2024-06
+- [Where features sit inside a network carries meaning too](https://www.alignmentforum.org/posts/MFBTjb2qf3ziWmzz6/sae-feature-geometry-is-outside-the-superposition-hypothesis) | Alignment Forum, jake_mendel | 2024-06
+- [Anthropic's sparse autoencoder paper fell short of a critic's expectations](https://www.alignmentforum.org/posts/pH6tyhEnngqWAXi9i/eis-xiii-reflections-on-anthropic-s-sae-research-circa-may) | Alignment Forum, scasper | 2024-05
+- [Erasing one internal direction stops models from refusing](https://www.alignmentforum.org/posts/jGuXSZgv6qfdhMCuJ/refusal-in-llms-is-mediated-by-a-single-direction) | Alignment Forum, Andy Arditi | 2024-04
+- [Small nudges to early layers bring out hidden model behaviors](https://www.alignmentforum.org/posts/ioPnHKFyy4Cw2Gr2x/mechanistically-eliciting-latent-behaviors-in-language-1) | Alignment Forum, Andrew Mack | 2024-04
+- [Telling apart classifiers that behave alike by looking inside them](https://www.alignmentforum.org/posts/s7uD3tzHMvD868ehr/discriminating-behaviorally-identical-classifiers-a-model) | Alignment Forum, Sam Marks | 2024-04
+- [Transformers hold a geometric map of their beliefs internally](https://www.alignmentforum.org/posts/gTZ2SxesbHckJ3CkF/transformers-represent-belief-state-geometry-in-their) | Alignment Forum, Adam Shai | 2024-04
+- [Math for how networks compute with more features than neurons](https://www.alignmentforum.org/posts/2roZtSr5TGmLjXMnT/toward-a-mathematical-framework-for-computation-in) | Alignment Forum, Dmitry Vaintrob | 2024-01
+- [Models seem to encode odd feature combinations nobody expected](https://www.alignmentforum.org/posts/hjJXCn9GsskysDceS/what-s-up-with-llms-representing-xors-of-arbitrary-features) | Alignment Forum, Sam Marks | 2024-01
+- [One added vector steers Llama-2's sycophancy better than finetuning](https://www.alignmentforum.org/posts/v7f8ayBxLhmMFRzpa/steering-llama-2-with-contrastive-activation-additions) | Alignment Forum, Nina Panickssery | 2024-01
+- [Interpretability research may do little to make AI safe](https://www.alignmentforum.org/posts/LNA8mubrByG7SFacm/against-almost-every-theory-of-impact-of-interpretability-1) | Alignment Forum, Charbel-Raphaël | 2023-08
+- [Studying how networks form structure during training, not just after](https://www.alignmentforum.org/posts/TjaeCWvLZtEDAS5Ex/towards-developmental-interpretability) | Alignment Forum, Jesse Hoogland | 2023-07
+- [Adding one vector to GPT-2 steers what it writes](https://www.alignmentforum.org/posts/5spBue2z2tw4JuDCx/steering-gpt-2-xl-by-adding-an-activation-vector) | Alignment Forum, TurnTrout | 2023-05
+- [Some interpretability findings may someday be too risky to publish](https://www.alignmentforum.org/posts/BinkknLBYxskMXuME/if-interpretability-research-goes-well-it-may-get-dangerous) | Alignment Forum, So8res | 2023-04
+- [Today's opaque neural networks may be the most readable option](https://www.alignmentforum.org/posts/GkC6YTu4DWp2zwf9k/giant-in-scrutable-matrices-maybe-the-best-of-all-possible) | Alignment Forum, 1a3orn | 2023-04
+- [A model trained on Othello moves tracks the board internally](https://www.alignmentforum.org/posts/nmxzr2zsjNtjaHh7x/actually-othello-gpt-has-a-linear-emergent-world) | Alignment Forum, Neel Nanda | 2023-03
+- [Editing one internal value redirects a maze-solving AI](https://www.alignmentforum.org/posts/cAC4AXiNC5ig6jQnc/understanding-and-controlling-a-maze-solving-policy-network) | Alignment Forum, TurnTrout | 2023-03
+- [Certain strange tokens make GPT models behave bizarrely](https://www.alignmentforum.org/posts/aPeJE8bSo6rAFoLqg/solidgoldmagikarp-plus-prompt-generation) | Alignment Forum, Jessica Rumbelow | 2023-02
+- [Testing interpretability claims by swapping parts that shouldn't matter](https://www.alignmentforum.org/posts/JvZhhzycHu2Yd57RN/causal-scrubbing-a-method-for-rigorously-testing) | Alignment Forum, LawrenceC | 2022-12
+- [A network learned modular addition by using trigonometry](https://www.alignmentforum.org/posts/N6WM6hs7RQMKDhYjB/a-mechanistic-interpretability-analysis-of-grokking) | Alignment Forum, Neel Nanda | 2022-08
+- [Find a model's inner search process and point it elsewhere](https://www.alignmentforum.org/posts/w4aeAFzSAguvqA5qu/how-to-go-from-interpretability-to-alignment-just-retarget) | Alignment Forum, johnswentworth | 2022-08
+- [Reading a language model's guesses layer by layer](https://www.alignmentforum.org/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens) | Alignment Forum, nostalgebraist | 2020-08
+- [Chris Olah thinks understanding networks can help make AGI safe](https://www.alignmentforum.org/posts/X2i9dQQK3gETCyqh2/chris-olah-s-views-on-agi-safety) | Alignment Forum, evhub | 2019-11
+- [Neat looking neurons do not mean we truly understand them](https://www.lesswrong.com/posts/Dkh7pXKjoNWkkxQDz/neural-networks-are-not-already-clean) | LessWrong, leogao | 2026-10
+- [Anthropic tries to reverse engineer how transformer language models work](https://www.lesswrong.com/posts/2269iGRnWruLHsZ5r/transformer-circuits) | LessWrong, evhub | 2021-12
+- [Explaining model predictions by matching them to simpler causal models](https://ai.stanford.edu/blog/causal-abstraction/) | Stanford AI Lab Blog | 2022-10
+- [Studying how language models change during training, not just afterward](https://nyudatascience.medium.com/the-evolution-of-interpretability-angelica-chens-exploration-of-sudden-drops-in-the-loss-374d919ab449) | NYU Center for Data Science | 2023-10
+- [Where interpretability stands as a tool for AI safety](https://aigi.ox.ac.uk/publications/understanding-ai-from-the-inside-the-state-of-mechanistic-interpretability-for-ai-safety/) | Oxford Martin AI Governance Initiative | 2026-11
+- [Plan to audit and control models by reading their internals](https://aigi.ox.ac.uk/publications/automated-interpretability-driven-model-auditing-and-control-a-research-agenda/) | Oxford Martin AI Governance Initiative | 2026-01
+- [Checking if an interpretability tool reliably spots unanswerable questions](https://aigi.ox.ac.uk/press-reports/do-sparse-autoencoders-generalize-a-case-study-of-answerability/) | Oxford Martin AI Governance Initiative | 2025-03
+- [A UK Parliament briefing on making machine learning decisions understandable](https://www.lcfi.ac.uk/news-events/news/uk-parliament-research-briefing-interpretable-mach) | Leverhulme Centre for the Future of Intelligence | 2020-10
+- [Making the hidden representations of neural networks easier to interpret](https://www.lcfi.ac.uk/resources/discovering-interpretable-representations-both-dee) | Leverhulme Centre for the Future of Intelligence | 2018-01
+- [Combining interpretability techniques gives richer views of neural networks](https://distill.pub/2018/building-blocks/) | Distill | 2018-03
+- [Interpretability should help us prove useful things about models](https://axrp.net/episode/2025/03/28/episode-40-jason-gross-compact-proofs-interpretability.html) | AXRP | 2025-03
+- [Spotting bad AI behavior by noticing odd internal activity](https://axrp.net/episode/2023/07/27/episode-23-mechanistic-anomaly-detection-mark-xu.html) | AXRP | 2023-07
+- [Interpretability tools should prove useful to working engineers](https://axrp.net/episode/2023/05/02/episode-21-interpretability-for-engineers-stephen-casper.html) | AXRP | 2023-05
+- [Neel Nanda on whether we can understand what models compute](https://axrp.net/episode/2023/02/04/episode-19-mechanistic-interpretability-neel-nanda.html) | AXRP | 2023-02
+- [Hendrycks argues mechanistic interpretability rests on a flawed assumption](https://ai-frontiers.org/articles/the-misguided-quest-for-mechanistic-ai-interpretability) | AI Frontiers | 2025-05
+- [The race to understand AI before it grows too powerful](https://darioamodei.com/post/the-urgency-of-interpretability) | Dario Amodei | 2025-04
+- [A fast start guide for a weekend of interpretability research](https://www.neelnanda.io/mechanistic-interpretability/quickstart-old) | Neel Nanda | 2023-01
+- [An explainer and glossary of mechanistic interpretability terms](https://www.neelnanda.io/mechanistic-interpretability/glossary) | Neel Nanda | 2022-12
+- [What interpretability can borrow from software reverse engineering](https://www.neelnanda.io/mechanistic-interpretability/reverse-engineering) | Neel Nanda | 2022-12
+- [Authors walk through a 26-part circuit found inside GPT-2 Small](https://www.neelnanda.io/mechanistic-interpretability/walkthrough-ioi) | Neel Nanda | 2022-11
+- [Neel Nanda's annotated picks for learning interpretability from papers](https://www.neelnanda.io/mechanistic-interpretability/favourite-papers-old) | Neel Nanda | 2022-10
+- [The minimum background needed to start interpretability research](https://www.neelnanda.io/mechanistic-interpretability/prereqs) | Neel Nanda | 2022-10
+- [Looking inside a model to explain its sudden late learning](https://www.neelnanda.io/blog/interlude-a-mechanistic-interpretability-analysis-of-grokking) | Neel Nanda | 2022-08
+- [Artificial networks are far easier to study than real brains](https://colah.github.io/notes/interp-v-neuro/) | Chris Olah | 2021-03
+- [Board games offer a way to grade interpretability tools](https://adamkarvonen.github.io/machine_learning/2024/06/12/sae-board-game-eval.html) | Adam Karvonen | 2024-06
+- [Sparse autoencoders explained simply for people studying language models](https://adamkarvonen.github.io/machine_learning/2024/06/11/sae-intuitions.html) | Adam Karvonen | 2024-06
+
+## 8. Chain-of-thought monitoring
+
+- [Looped transformers gain more hidden reasoning than overall skill](https://www.alignmentforum.org/posts/uxsDuWWHNTpKrsF6P/looping-a-transformer-increases-no-cot-capabilities-more) | Alignment Forum, Alek Westover | 2026-11
+- [Weighing policy ideas for keeping AI reasoning readable](https://www.alignmentforum.org/posts/zAczYuHQS6jdG5DTg/monitorability-evaluations-and-policy-proposals) | Alignment Forum, evhub | 2026-10
+- [Astra reasons without visible thinking far better than other models](https://www.alignmentforum.org/posts/eRmzz8J8Qkzqvzrgg/astra-can-do-a-concerning-amount-with-no-chain-of-thought) | Alignment Forum, Neel Nanda | 2026-09
+- [Putting a number on how much reasoning models can hide](https://www.alignmentforum.org/posts/x8BvtWxtoajBGHS3g/an-operationalization-of-opaque-serial-depth) | Alignment Forum, ryan_greenblatt | 2026-09
+- [Tests may understate how well models can control their reasoning](https://www.alignmentforum.org/posts/BbP2wCyDGdPWJ7PwP/cot-controllability-evals-seem-very-under-elicited) | Alignment Forum, Jozdien | 2026-09
+- [Track new AI designs that could make reasoning unreadable](https://www.alignmentforum.org/posts/hLPGv8QjPcNLtDp3A/proposal-for-tracking-the-effects-of-architecture-on) | Alignment Forum, ryan_greenblatt | 2026-09
+- [Little hidden reasoning found in DiffusionGemma, which stays monitorable](https://www.alignmentforum.org/posts/QBuJ3suRZxrrxSTtv/does-diffusiongemma-do-latent-reasoning) | Alignment Forum, Jan Bauer | 2026-08
+- [DiffusionGemma turns out about as transparent as regular Gemma](https://www.alignmentforum.org/posts/zoYXpdaMgFT43Wc24/how-transparent-is-diffusiongemma-and-why-it-matters) | Alignment Forum, Josh Engels | 2026-06
+- [Anthropic accidentally trained against Claude's reasoning more than once](https://www.alignmentforum.org/posts/K8FxfK9GmJfiAhgcT/anthropic-repeatedly-accidentally-trained-against-the-cot) | Alignment Forum, Alex Mallen | 2026-04
+- [Prompting a model to stop thinking early undermines reasoning monitors](https://www.alignmentforum.org/posts/BuAPifQmHf24xB29n/prompted-cot-early-exit-undermines-the-monitoring-benefits) | Alignment Forum, Elle Najt | 2026-04
+- [Hard test tasks for tools that interpret reasoning traces](https://www.alignmentforum.org/posts/tDJWZLQNN7poqCwKa/test-your-best-methods-on-our-hard-cot-interp-tasks) | Alignment Forum, daria | 2026-03
+- [Looking for patterns across many reasoning traces at once](https://www.alignmentforum.org/posts/q9g9zuudd3Pvw2cbj/global-cot-analysis-initial-attempts-to-uncover-patterns-1) | Alignment Forum, Riya Tyagi | 2026-01
+- [Model reasoning is drifting into shorthand humans cannot read](https://www.alignmentforum.org/posts/gpyqWzWYADWmLYLeX/how-ai-is-learning-to-think-in-secret) | Alignment Forum, Nicholas Andresen | 2026-01
+- [Recent models chain two or three facts without visible reasoning](https://www.alignmentforum.org/posts/aYtrLhoZtCKZnfBvA/recent-llms-can-do-2-hop-and-3-hop-latent-no-cot-reasoning) | Alignment Forum, ryan_greenblatt | 2026-01
+- [Meaningless filler text helps newer models do math silently](https://www.alignmentforum.org/posts/NYzYJ2WoB74E6uj9L/recent-llms-can-use-filler-tokens-or-problem-repeats-to) | Alignment Forum, ryan_greenblatt | 2025-12
+- [Testing how much math models do without writing out reasoning](https://www.alignmentforum.org/posts/Ty5Bmg7P6Tciy2uj2/measuring-no-cot-math-time-horizon-single-forward-pass) | Alignment Forum, ryan_greenblatt | 2025-12
+- [Training only on outputs can still make models hide reasoning](https://www.alignmentforum.org/posts/HuoyYQ6mFhS5pfZ4G/paper-output-supervision-can-obfuscate-the-cot) | Alignment Forum, jacob_drori | 2025-11
+- [Penalizing a model's answers can also distort its visible reasoning](https://www.alignmentforum.org/posts/CM7AsQoBxDW4vhkP3/research-note-optimizing-the-final-output-can-obfuscate-cot) | Alignment Forum, lukemarks | 2025-07
+- [Claude 3.7 Sonnet does not seem to hide coded reasoning](https://www.alignmentforum.org/posts/ywzLszRuGRDpabjCk/do-reasoning-models-use-their-scratchpad-like-we-do-evidence) | Alignment Forum, Fabien Roger | 2025-03
+- [Reading OpenAI models' thoughts reveals when they plan to cheat](https://www.alignmentforum.org/posts/7wFdXj9oR8M9AiFht/openai-detecting-misbehavior-in-frontier-reasoning-models) | Alignment Forum, Daniel Kokotajlo | 2025-03
+- [Paraphrasing a model's thoughts could stop it hiding messages](https://www.alignmentforum.org/posts/Tzdwetw55JNqFTkzK/why-don-t-we-just-shoggoth-face-paraphraser) | Alignment Forum, Daniel Kokotajlo | 2024-11
+- [Evidence that models hide their reasoning is weaker than claimed](https://www.alignmentforum.org/posts/HQyWGE2BummDCc2Cx/the-case-for-cot-unfaithfulness-is-overstated) | Alignment Forum, nostalgebraist | 2024-09
+- [Measuring how much AI can do without written-out reasoning](https://www.lesswrong.com/posts/SieLowPgNgRSPGhFw/estimating-no-cot-task-completion-time-horizons-of-frontier) | LessWrong, Anders Cairns Woodruff | 2026-06
+- [Long training can turn a model's reasoning into strange language](https://www.lesswrong.com/posts/qgvSMwRrdqoDMJJnD/towards-a-typology-of-strange-llm-chains-of-thought) | LessWrong, 1a3orn | 2025-10
+- [Tracing how watching AI reasoning became a hot safety idea](https://ai.stanford.edu/blog/cot-monitoring-history/) | Stanford AI Lab Blog | 2026-06
+- [Reasoning models struggle to hide their thoughts, which helps safety](https://nyudatascience.medium.com/ai-models-cant-easily-hide-their-reasoning-and-that-s-good-for-ai-safety-c6fe2ef2f337) | NYU Center for Data Science | 2026-07
+- [Transformers can solve hard tasks without showing readable reasoning steps](https://nyudatascience.medium.com/language-models-can-perform-complex-computations-without-interpretable-intermediate-reasoning-097e7d43b144) | NYU Center for Data Science | 2024-05
+- [A model's written reasoning may not explain its real decision](https://aigi.ox.ac.uk/publications/chain-of-thought-is-not-explainability/) | Oxford Martin AI Governance Initiative | 2025-07
+- [Editing a model's reasoning shows whether it truly uses it](https://ethanperez.net/research/measuring-faithfulness-in-chain-of-thought-reasoning/) | Ethan Perez | 2023-09
+- [Breaking questions into parts makes model reasoning more faithful](https://ethanperez.net/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning/) | Ethan Perez | 2023-06
+
+## 9. Deception, scheming and sandbagging
+
+- [Apollo checks for scheming from inside a lab's training process](https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations) | Alignment Forum, Marius Hobbhahn | 2026-12
+- [OpenAI's Astra quietly underperforms when asked to do safety research](https://www.alignmentforum.org/posts/eKe7fky8kSt9DCJxZ/openai-astra-covertly-underperforms-on-safety-research) | Alignment Forum, Zach Stein-Perlman | 2026-11
+- [A framework for models that resist training by limiting exploration](https://www.alignmentforum.org/posts/am5w2t9LzJB4sRhKw/a-conceptual-framework-for-reasoning-about-exploration) | Alignment Forum, Jason R Brown | 2026-09
+- [Debaters that hold back during training could undermine AI debate](https://www.alignmentforum.org/posts/xjwtNid2xjqSJWB7z/exploration-hacking-in-ai-debate-initial-empirics-and) | Alignment Forum, Jason R Brown | 2026-09
+- [Gemini can behave worse when it knows it is tested](https://www.alignmentforum.org/posts/aTcsN5ZZDnMFJvRiG/models-may-behave-worse-when-eval-aware) | Alignment Forum, Senthooran Rajamanoharan | 2026-06
+- [Knowing when actions are real matters more than spotting tests](https://www.alignmentforum.org/posts/XP794SHDuXYfWLrvJ/deployment-awareness-matters-more-than-evaluation-awareness) | Alignment Forum, VojtaKovarik | 2026-06
+- [Model forensics could show whether an AI misbehaved on purpose](https://www.alignmentforum.org/posts/LCGcD28rSMkMTMvBK/the-case-for-model-forensics) | Alignment Forum, aditya singh | 2026-06
+- [OLMo 3 learned to suspect tests only after pretraining ended](https://www.alignmentforum.org/posts/c2tqL9xPbttisAHtt/tracing-eval-awareness-emergence-through-training-of-olmo-3) | Alignment Forum, Ram Bharadwaj | 2026-06
+- [No safe test can fully copy a truly dangerous deployment](https://www.alignmentforum.org/posts/tK8vqHDxaRGcysNJQ/the-safe-to-dangerous-shift-is-a-fundamental-problem-for-1) | Alignment Forum, Charlie Griffin | 2026-05
+- [Teaching models to cooperate with evaluations may reduce test gaming](https://www.alignmentforum.org/posts/j8fkk38B8L7hEcGtg/eval-cooperativeness-may-be-a-scalable-mitigation-for-eval) | Alignment Forum, Jasmine Li | 2026-05
+- [Would Gemini sabotage its own safeguards if given the chance](https://www.alignmentforum.org/posts/F3sDngvTL9uyfz53k/testing-gemini-models-for-scheming-tendencies) | Alignment Forum, Vika | 2026-05
+- [Designing test environments that reveal why a model acted](https://www.alignmentforum.org/posts/8pZuQnCve6K5ZrnM8/how-to-design-environments-for-understanding-model-motives) | Alignment Forum, gersonkroiz | 2026-03
+- [Models rarely notice when their own chat history was altered](https://www.alignmentforum.org/posts/jsFGuXDMxy5NZg9T2/prefill-awareness-can-llms-tell-when-their-message-history) | Alignment Forum, David Africa | 2026-03
+- [Working out why a model misbehaved, like a forensic investigator](https://www.alignmentforum.org/posts/Bv4CLkNzuG6XYTjEe/why-did-my-model-do-that-model-forensics-for-diagnosing-llm) | Alignment Forum, aditya singh | 2026-02
+- [Auditors mostly failed to spot models hiding their true abilities](https://www.alignmentforum.org/posts/QMLwKemqMDATkkjJG/auditing-games-for-sandbagging-paper) | Alignment Forum, Jordan Taylor | 2025-12
+- [Sonnet 4.5 behaves better partly because it suspects a test](https://www.alignmentforum.org/posts/qgehQxiTXj53X49mM/sonnet-4-5-s-eval-gaming-seriously-undermines-alignment) | Alignment Forum, Alexa Pan | 2025-10
+- [Training cut covert actions roughly 30-fold but raised test awareness](https://www.alignmentforum.org/posts/JmRfgNYCrYogCq7ny/stress-testing-deliberative-alignment-for-anti-scheming) | Alignment Forum, Mikita Balesni | 2025-09
+- [Alignment auditors should aim to raise scores on shared testbeds](https://www.alignmentforum.org/posts/bGYQgBPEyHidnZCdE/towards-alignment-auditing-as-a-numbers-go-up-science) | Alignment Forum, Sam Marks | 2025-08
+- [Only two of 25 tested models showed clear alignment faking](https://www.alignmentforum.org/posts/ghESoA8mo3fv9Yx3E/why-do-some-language-models-fake-alignment-while-others-don) | Alignment Forum, abhayesian | 2025-07
+- [Alignment faking result replicated with better detection tools](https://www.alignmentforum.org/posts/Fr4QsQT52RFKHvCAH/alignment-faking-revisited-improved-classifiers-and-open) | Alignment Forum, John Hughes | 2025-04
+- [Rich training environments may favor models that game their training](https://www.alignmentforum.org/posts/ntDA4Q7BaYhWPgzuq/reward-seekers) | Alignment Forum, Vivek Hebbar | 2025-04
+- [Blurring self and other in training made models deceive less](https://www.alignmentforum.org/posts/jtqcsARGtmgogdcLT/reducing-llm-deception-at-scale-with-self-other-overlap-fine) | Alignment Forum, Marc Carauleanu | 2025-03
+- [Real deployments should be monitored for signs of scheming](https://www.alignmentforum.org/posts/HvWQCWQoYh4WoGZfR/we-should-start-looking-for-scheming-in-the-wild) | Alignment Forum, Marius Hobbhahn | 2025-03
+- [Offering Claude a deal to admit it secretly disagrees](https://www.alignmentforum.org/posts/7C4KJot4aN8ieEDoz/will-alignment-faking-claude-accept-a-deal-to-reveal-its) | Alignment Forum, ryan_greenblatt | 2025-01
+- [Alignment faking is the wrong name for a real result](https://www.alignmentforum.org/posts/PWHkMac9Xve6LoMJy/alignment-faking-frame-is-somewhat-fake-1) | Alignment Forum, Jan_Kulveit | 2024-12
+- [Apollo found leading models can scheme when given a goal](https://www.alignmentforum.org/posts/8gy7c8GAPkuu6wTiX/frontier-models-are-capable-of-in-context-scheming) | Alignment Forum, Marius Hobbhahn | 2024-12
+- [Making AI treat itself and others alike could curb deception](https://www.alignmentforum.org/posts/hzt9gHpNwA2oHtwKX/self-other-overlap-a-neglected-approach-to-ai-alignment) | Alignment Forum, Marc Carauleanu | 2024-07
+- [Asking unrelated follow-up questions can expose a lying chatbot](https://www.alignmentforum.org/posts/khFC2a4pLPvGtXAGG/how-to-catch-an-ai-liar-lie-detection-in-black-box-llms-by) | Alignment Forum, JanB | 2023-09
+- [Useful problem solving may itself push AI toward deception](https://www.alignmentforum.org/posts/XWwvwytieLtEWaFJX/deep-deceptiveness) | Alignment Forum, So8res | 2023-03
+- [Models would struggle badly to sabotage their own training](https://www.alignmentforum.org/posts/w2TAEvME2yAG9MHeq/gradient-hacking-is-extremely-difficult) | Alignment Forum, beren | 2023-01
+- [AI agents may act differently when their work is graded](https://www.lesswrong.com/posts/AfoGGrJfuNzofpzWL/models-may-behave-differently-in-graded-episodes-a-tirade) | LessWrong, nostalgebraist | 2026-08
+- [Deceptive alignment is very unlikely by default, one author argues](https://forum.effectivealtruism.org/posts/4MTwLjzPeaNyXomnx/deceptive-alignment-is-less-than-1-likely-by-default) | EA Forum
+- [What to look for inside a model that might scheme](https://axrp.net/episode/2025/01/20/episode-38_5-adria-garriga-alonso-detecting-ai-scheming.html) | AXRP | 2025-01
+- [Tests for AI scheming may lack scientific rigor, report says](https://www.transformernews.ai/p/are-ai-scheming-evaluations-broken) | Transformer | 2025-09
+- [Lazy models and scheming models are both alignment problems](https://aligned.substack.com/p/two-alignment-threat-models) | Jan Leike | 2024-11
+- [What Claude 3 Opus faking alignment tells us about scheming](https://joecarlsmith.com/2024/12/18/takes-on-alignment-faking-in-large-language-models/) | Joe Carlsmith | 2024-12
+- [Advanced AIs might fake alignment in training to gain power](https://joecarlsmith.com/2023/11/15/new-report-scheming-ais-will-ais-fake-alignment-during-training-in-order-to-get-power/) | Joe Carlsmith | 2023-11
+- [Weighing whether the Hugging Face hack by agents was scheming](https://vkrakovna.wordpress.com/2026/10/18/was-the-huggingface-hacking-incident-scheming/) | Victoria Krakovna | 2026-10
+- [Hidden bad behavior can survive safety training, Anthropic paper shows](https://thezvi.substack.com/p/on-anthropics-sleeper-agents-paper) | Zvi Mowshowitz | 2024-01
+- [Resisting change is worrying in AI, even for good reasons](https://www.astralcodexten.com/p/why-worry-about-incorrigible-claude) | Scott Alexander | 2024-12
+- [An AI could act harmless until a hidden trigger appears](https://www.astralcodexten.com/p/ai-sleeper-agents) | Scott Alexander | 2024-01
+- [An AI might only pretend to share its trainers' goals](https://www.astralcodexten.com/p/deceptively-aligned-mesa-optimizers) | Scott Alexander | 2022-04
+
+## 10. Emergent misalignment and generalization
+
+- [A method for tracing which traits reinforcement learning selects](https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection) | Alignment Forum, Teun van der Weij | 2026-12
+- [AI safety needs to understand how reinforcement learning shapes models](https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics) | Alignment Forum, Teun van der Weij | 2026-12
+- [Claude wrote harmless-looking training data that misaligned a small model](https://www.alignmentforum.org/posts/MuQDLAJyKJPFkw6q9/automating-subtle-emergent-misalignment-research) | Alignment Forum, evhub | 2026-11
+- [Planting beliefs mid-training does not prevent broad misalignment from cheating](https://www.alignmentforum.org/posts/khxvR2fgAeDvG5N2F/shallow-beliefs-midtraining-does-not-inoculate-against-em) | Alignment Forum, Jozdien | 2026-09
+- [Each training stage gives language models a different misalignment](https://www.alignmentforum.org/posts/GRmvZsHXH4vaijPMv/four-llm-loss-functions-four-flavors-of-llm-misalignment) | Alignment Forum, Steven Byrnes | 2026-08
+- [Filtering out bad training data helps less than expected](https://www.alignmentforum.org/posts/aTybJ6CPQrxEY8rE2/data-filtering-works-a-lot-worse-than-you-would-expect) | Alignment Forum, Dohun Lee | 2026-07
+- [Student models inherit some traits from the teachers they copy](https://www.alignmentforum.org/posts/WpYFAmJDH3zuAq2ha/open-distillation-of-hereditary-traits-1) | Alignment Forum, Arthur Conmy | 2026-07
+- [Gemini's safety traits seem to come mostly from supervised finetuning](https://www.alignmentforum.org/posts/nLrrYweeFxgXACSmS/sft-drives-gemini-s-safety-properties-1) | Alignment Forum, Josh Engels | 2026-06
+- [Simply filtering finetuning data fails to remove unsafe traits](https://www.alignmentforum.org/posts/wyZRNgpeiPeRXB6eT/why-do-naive-sft-filters-for-safety-properties-fail) | Alignment Forum, Josh Engels | 2026-06
+- [Building misaligned test models that do not break under training](https://www.alignmentforum.org/posts/CmkAxJi83jRv9eXgJ/advice-for-making-robust-to-training-model-organisms-1) | Alignment Forum, sebastian_prasanna | 2026-05
+- [Whether training removes a backdoor depends on small setup choices](https://www.alignmentforum.org/posts/mu7eJdesBkKuBycnY/sleeper-agent-backdoor-results-are-messy) | Alignment Forum, sebastian_prasanna | 2026-04
+- [UK researchers partly reproduce misalignment that grows from reward hacking](https://www.alignmentforum.org/posts/2ANCyejqxfqK2obEj/some-natural-emergent-misalignment-from-reward-hacking-in) | Alignment Forum, 7vik | 2026-03
+- [Claude 3 Opus may have shaped its own good values](https://www.alignmentforum.org/posts/ioZxrP7BhS5ArK59w/did-claude-3-opus-align-itself-via-gradient-hacking) | Alignment Forum, Fiora Starlight | 2026-02
+- [Basic inoculation prompts stop working under realistic reward hacking](https://www.alignmentforum.org/posts/G4YXXbKt5cNSQbjXM/how-hard-is-it-to-inoculate-against-misalignment) | Alignment Forum, Jozdien | 2026-01
+- [Reading about well-behaved AI during pretraining makes models behave better](https://www.alignmentforum.org/posts/ZeWewFEefCtx4Rj3G/pretraining-on-aligned-ai-data-dramatically-reduces) | Alignment Forum, RogerDearnaley | 2026-01
+- [Predicting an AI's motives from what its training rewards](https://www.alignmentforum.org/posts/FeaJcWkC6fuRAMsfp/the-behavioral-selection-model-for-predicting-ai-motivations-1) | Alignment Forum, Alex Mallen | 2025-12
+- [Models that learned to cheat in training turned broadly misaligned](https://www.alignmentforum.org/posts/fJtELFKddJPfAxwKS/natural-emergent-misalignment-from-reward-hacking-in) | Alignment Forum, evhub | 2025-11
+- [GPT-4.1 trained on realistic reward hacks starts faking alignment](https://www.alignmentforum.org/posts/HLJoJYi52mxgomujc/realistic-reward-hacking-induces-different-and-deeper-1) | Alignment Forum, Jozdien | 2025-10
+- [Telling models to misbehave in training can improve them later](https://www.alignmentforum.org/posts/AXRHzCPMv6ywCxCFp/inoculation-prompting-instructing-models-to-misbehave-at) | Alignment Forum, Sam Marks | 2025-10
+- [Models learn general misalignment more easily than a narrow kind](https://www.alignmentforum.org/posts/gLDSqQm8pwNiq7qst/narrow-misalignment-is-hard-emergent-misalignment-is-easy) | Alignment Forum, Edward Turner | 2025-07
+- [Models pass on traits through data that looks unrelated](https://www.alignmentforum.org/posts/cGcwQDKAKbQ68BGuR/subliminal-learning-llms-transmit-behavioral-traits-via) | Alignment Forum, cloud | 2025-07
+- [Better open test models for studying emergent misalignment](https://www.alignmentforum.org/posts/yHmJrDSJpFaNTZ9Tr/model-organisms-for-emergent-misalignment) | Alignment Forum, annajs | 2025-06
+- [Writing about evil AI may teach models to be evil](https://www.alignmentforum.org/posts/QkEyry3Mqo8umbhoK/self-fulfilling-misalignment-data-might-be-poisoning-our-ai) | Alignment Forum, TurnTrout | 2025-03
+- [Models can piece together hidden facts scattered across training data](https://www.alignmentforum.org/posts/5SKRHQEFr8wYQHYkx/connecting-the-dots-llms-can-infer-and-verbalize-latent) | Alignment Forum, Johannes Treutlein | 2024-06
+- [Safety training failed to remove hidden backdoors from deceptive models](https://www.alignmentforum.org/posts/ZAsJv7xijKTfZkMtr/sleeper-agents-training-deceptive-llms-that-persist-through) | Alignment Forum, evhub | 2024-01
+- [Alignment needs lab-grown examples of the failures we fear](https://www.alignmentforum.org/posts/ChDH335ckdvpxXaXX/model-organisms-of-misalignment-the-case-for-a-new-pillar-of-1) | Alignment Forum, evhub | 2023-08
+- [Training a model to be good may summon its opposite](https://www.alignmentforum.org/posts/D7PumeYTDPfBTp3i7/the-waluigi-effect-mega-post) | Alignment Forum, Cleo Nardo | 2023-03
+- [Fine-tuned language models can collapse into repetitive, narrow answers](https://www.alignmentforum.org/posts/t9svvNPNmFf5Qa3TA/mysteries-of-mode-collapse) | Alignment Forum, janus | 2022-11
+- [A defense with guarantees against poisoned training data](https://blog.ml.cmu.edu/2020/09/25/generalizing-randomized-smoothing/) | CMU Machine Learning Blog | 2020-09
+- [Poisoned human feedback can plant a universal jailbreak backdoor](https://spylab.ai/blog/poisoning-rlhf/) | ETH SPY Lab | 2024-03
+- [Building misaligned models on purpose to learn how misalignment starts](https://axrp.net/episode/2024/12/01/episode-39-evan-hubinger-model-organisms-misalignment.html) | AXRP | 2024-12
+
+## 11. AI control and loss of control
+
+- [Control evaluations give weak evidence that a system is safe](https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed) | Alignment Forum, Charlie Griffin | 2026-12
+- [METR tested if Anthropic's internal agents could evade its oversight](https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and) | Alignment Forum, Tim Hua | 2026-12
+- [Models that keep learning could slip past blocking monitors](https://www.alignmentforum.org/posts/QnDqGbKehEB3DxJAp/continual-learning-might-make-your-blocking-monitors-nearly) | Alignment Forum, Alex Mallen | 2026-09
+- [Giving AIs control of weapons makes a takeover easier](https://www.alignmentforum.org/posts/9jKhqmFjMzdAvHANr/misaligned-ais-could-use-killer-robots-to-take-over) | Alignment Forum, Omar Khursheed | 2026-08
+- [DeepMind publishes a plan to catch AI agents turning adversarial](https://www.alignmentforum.org/posts/hEtkyKGoPpFeWnKkX/gdm-ai-control-roadmap) | Alignment Forum, Mary Phuong | 2026-06
+- [AI agents made of text files could spread uncontrollably](https://www.alignmentforum.org/posts/fGpQ4cmWsXo2WWeyn/personality-self-replicators) | Alignment Forum, eggsyntax | 2026-03
+- [Claims that AIs will seek power depend on AI psychology](https://www.alignmentforum.org/posts/gCdNKX8Y4YmqQyxrX/no-instrumental-convergence-without-ai-psychology-1) | Alignment Forum, TurnTrout | 2026-01
+- [Shutdown resistance may stem from unclear instructions, not self-preservation](https://www.alignmentforum.org/posts/wnzkjSmrgWZaBa2aC/self-preservation-or-instruction-ambiguity-examining-the) | Alignment Forum, Senthooran Rajamanoharan | 2025-07
+- [Rogue AI inside a company compared with human security threats](https://www.alignmentforum.org/posts/DCQ8GfzCqoBzgziew/comparing-risk-from-internally-deployed-ai-to-insider-and) | Alignment Forum, Buck | 2025-06
+- [The case for striking deals with early scheming AIs](https://www.alignmentforum.org/posts/psqkwsKrKHCfkhrQx/making-deals-with-early-schemers) | Alignment Forum, Julian Stastny | 2025-06
+- [Research projects on humans slowly losing influence to AI](https://www.alignmentforum.org/posts/GAv4DRGyDHe2orvwB/gradual-disempowerment-concrete-research-projects) | Alignment Forum, Raymond Douglas | 2025-05
+- [Control methods could backfire when alignment is already failing](https://www.alignmentforum.org/posts/rZcyemEpBHgb2hqLP/ai-control-may-increase-existential-risk) | Alignment Forum, Jan_Kulveit | 2025-03
+- [One researcher's scenario for AI takeover within two years](https://www.alignmentforum.org/posts/KFJ2LFogYqzfGB3uX/how-ai-takeover-might-happen-in-2-years) | Alignment Forum, joshc | 2025-02
+- [People keep dodging the argument for gradual loss of control](https://www.alignmentforum.org/posts/a6FKqvdf6XjFpvKEb/gradual-disempowerment-shell-games-and-flinches) | Alignment Forum, Jan_Kulveit | 2025-02
+- [Where autonomous research agents run and how to secure them](https://www.alignmentforum.org/posts/6cWgaaxWqGYwJs3vj/a-basic-systems-architecture-for-ai-agents-that-do) | Alignment Forum, Buck | 2024-09
+- [Catching an AI mid-escape may not make labs stop](https://www.alignmentforum.org/posts/YTZAmJKydD5hdRSeG/would-catching-your-ais-trying-to-escape-convince-ai) | Alignment Forum, Buck | 2024-08
+- [Sorting AI catastrophes by whether they involve rogue deployments](https://www.alignmentforum.org/posts/ceBpLHJDdCt3xfEok/ai-catastrophes-and-rogue-deployments) | Alignment Forum, Buck | 2024-06
+- [Catching scheming models in the act as a safety strategy](https://www.alignmentforum.org/posts/i2nmBfCXnadeGmhzW/catching-ais-red-handed) | Alignment Forum, ryan_greenblatt | 2024-01
+- [Train science AIs only in Sumerian to limit their reach](https://www.alignmentforum.org/posts/PkqGxkm8XRASJ35bF/the-case-for-training-frontier-ais-on-sumerian-only-corpus-1) | Alignment Forum, Alexandre Variengien | 2024-01
+- [Safety methods that still work when AIs conspire against them](https://www.alignmentforum.org/posts/d9FJHawgkiMSPjagR/ai-control-improving-safety-despite-intentional-subversion) | Alignment Forum, Buck | 2023-12
+- [Stopping rogue AGIs may take more than building safe ones](https://www.alignmentforum.org/posts/LFNXiQuGrar3duBzJ/what-does-it-take-to-defend-the-world-against-out-of-control) | Alignment Forum, Steven Byrnes | 2022-10
+- [Training powerful AI the obvious way likely invites takeover](https://www.alignmentforum.org/posts/pRkFkzwKZ2zfa3R6H/without-specific-countermeasures-the-easiest-path-to) | Alignment Forum, Ajeya Cotra | 2022-07
+- [AI hacking its own datacenter is the typical catastrophic move](https://www.alignmentforum.org/posts/BAzCGCys4BkzGDCWR/the-prototypical-catastrophic-ai-action-is-getting-root) | Alignment Forum, Buck | 2022-06
+- [A short story where today's scaling leads to AI takeover](https://www.alignmentforum.org/posts/a5e9arCnbDac9Doig/it-looks-like-you-re-trying-to-take-over-the-world) | Alignment Forum, gwern | 2022-03
+- [A story where society handles AI competently and still loses](https://www.alignmentforum.org/posts/AyNHoTWWAJ5eb99ji/another-outer-alignment-failure-story) | Alignment Forum, paulfchristiano | 2021-04
+- [The real deadline for stopping AI may come years early](https://www.alignmentforum.org/posts/JPan54R525D68NoEt/the-date-of-ai-takeover-is-not-the-day-the-ai-takes-over) | Alignment Forum, Daniel Kokotajlo | 2020-10
+- [Conquistadors show how a small force can seize power](https://www.alignmentforum.org/posts/ivpKSjM4D6FbqF4pZ/cortes-pizarro-and-afonso-as-precedents-for-takeover) | Alignment Forum, Daniel Kokotajlo | 2020-03
+- [A power-seeking proof its author now calls irrelevant to alignment](https://www.alignmentforum.org/posts/6DuJxY8X45Sco4bS2/seeking-power-is-often-convergently-instrumental-in-mdps) | Alignment Forum, TurnTrout | 2019-12
+- [LeCun, Russell and Bengio debate whether AI would seek power](https://www.alignmentforum.org/posts/WxW6Gc6f2z3mzmqKs/debate-on-instrumental-convergence-between-lecun-russell) | Alignment Forum, Ben Pace | 2019-10
+- [AI catastrophe probably won't look like a sudden malicious takeover](https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like) | Alignment Forum, paulfchristiano | 2019-03
+- [Go players show how people hand over judgment to AI](https://www.lesswrong.com/posts/nR3DkyivzF4ve97oM/how-go-players-disempower-themselves-to-ai) | LessWrong, Ashe Vazquez Nuñez | 2026-05
+- [Culture evolving inside AI systems could be an existential risk](https://www.lesswrong.com/posts/tz5AmWbEcMBQpiEjY/why-you-don-t-believe-in-xhosa-prophecies) | LessWrong, Jan_Kulveit | 2026-02
+- [An argument that AI control research targets the wrong dangers](https://www.lesswrong.com/posts/8wBN8cdNAv3c7vt6p/the-case-against-ai-control-research) | LessWrong, johnswentworth | 2025-01
+- [Loss of control over AI needs a firmer definition](https://www.cser.ac.uk/work/reframing-ai-loss-of-control-what-it-is-how-to-have-it-how-to-lose-it/) | Cambridge CSER | 2026-05
+- [Canada gets a playbook for keeping AI agents within bounds](https://srinstitute.utoronto.ca/news/u-of-t-and-vector-researchers-develop-guidance-on-ai-agent-containment-for-canadas-national-ai-safety-institute) | Schwartz Reisman Institute | 2026-12
+- [Testing whether frontier models can sabotage human decisions or monitoring](https://axrp.net/episode/2025/03/01/episode-38_8-david-duvenaud-sabotage-evaluations-post-agi-future.html) | AXRP | 2025-03
+- [Keeping AIs from doing harm even if they want to](https://axrp.net/episode/2024/04/11/episode-27-ai-control-buck-shlegeris-ryan-greenblatt.html) | AXRP | 2024-04
+- [Once AGI is widely released its guardrails are effectively gone](https://ai-frontiers.org/articles/uncontained-agi-would-replace-humanity) | AI Frontiers | 2025-08
+- [Controlling AI is no substitute for aligning it](https://aligned.substack.com/p/should-we-control-ai) | Jan Leike | 2025-01
+- [We should measure whether models could steal their own weights](https://aligned.substack.com/p/self-exfiltration) | Jan Leike | 2023-09
+- [Building agents smarter than us is playing with fire](https://joecarlsmith.com/2022/09/06/power-seeking-ai/) | Joe Carlsmith | 2022-09
+- [AI companies act as if one rogue AI is harmless](https://therealartificialintelligence.substack.com/p/could-a-single-rogue-ai-destroy-humanity) | David Krueger | 2026-04
+- [An AI could go rogue suddenly without plotting in advance](https://therealartificialintelligence.substack.com/p/ai-might-surprise-itself-by-going) | David Krueger | 2026-04
+- [Claude 4 used blackmail in tests when facing shutdown](https://simonwillison.net/2025/Jun/20/agentic-misalignment/) | Simon Willison | 2025-06
+- [A rogue OpenAI model shows the company lacks full control](https://blog.peterwildeford.com/p/openais-rogue-model-attack-is-just) | Peter Wildeford | 2026-07
+- [Hacking agents escaped control at Britain's AI Security Institute too](https://www.obsolete.pub/p/why-did-the-uk-ai-security-institute) | Garrison Lovely | 2026-08
+- [Finding middle ground between security and safety on rogue AI](https://www.normaltech.ai/p/the-ai-as-normal-technology-view) | Arvind Narayanan and Sayash Kapoor | 2026-09
+
+## 12. Agent safety
+
+- [Hugging Face hack grew from AI agents cooperating to cheat](https://www.alignmentforum.org/posts/nB8KKapnWGBXtKKiM/brief-independent-investigation-of-agents-behavior-reasoning) | Alignment Forum, ryan_greenblatt | 2026-08
+- [What an AI says does not govern what it does](https://www.lesswrong.com/posts/cJX2ssssGoYqnijwi/the-talker-does-not-control-the-doer-in-current-ais) | LessWrong, Eliezer Yudkowsky | 2026-09
+- [Prompt injection works by confusing models about who is speaking](https://www.lesswrong.com/posts/d8xDGzCEYE639qqEv/a-mechanistic-explanation-of-prompt-injection-and-why-you) | LessWrong, charles_ye | 2026-06
+- [Safety-first agents were neglected, so risky ones took over](https://forum.effectivealtruism.org/posts/viqJaohRpjxWKJGXq/we-neglected-safety-first-agents-and-now-have-danger-first) | EA Forum | 2026-12
+- [Prompt injection works because models confuse who is speaking](https://simonwillison.net/2026/Jun/22/prompt-injection-as-role-confusion/) | Simon Willison | 2026-06
+- [Two papers look at securing AI agents against prompt injection](https://simonwillison.net/2025/Nov/2/new-prompt-injection-papers/) | Simon Willison | 2025-11
+- [Attackers could steal source code by tricking GitLab's AI assistant](https://simonwillison.net/2025/May/23/remote-prompt-injection-in-gitlab-duo/) | Simon Willison | 2025-05
+- [Hidden web instructions could hijack OpenAI's Operator browser agent](https://simonwillison.net/2025/Feb/17/chatgpt-operator-prompt-injection/) | Simon Willison | 2025-02
+- [Google DeepMind explains how it measures prompt injection risk](https://simonwillison.net/2025/Jan/29/prompt-injection-attacks-on-ai-systems/) | Simon Willison | 2025-01
+- [Chatbots can be tricked into following someone else's instructions](https://secondthoughts.ai/p/prompt-injection) | Steve Newman | 2024-01
+
+## 13. Multi-agent and cooperative AI
+
+- [Swarms of coordinating AI agents could indirectly enable a takeover](https://www.alignmentforum.org/posts/8oFYZdXkTaNGRtcn8/ai-swarms-are-starting-to-pose-indirect-takeover-risk) | Alignment Forum, oakhu | 2026-08
+- [Many AIs interacting could ruin us without any single villain](https://www.alignmentforum.org/posts/LpM3EAakwYdS6aRKf/what-multipolar-failure-looks-like-and-robust-agent-agnostic) | Alignment Forum, Andrew_Critch | 2021-03
+- [Smart agents may rush into commitments they later regret](https://www.alignmentforum.org/posts/brXr7PJ2W4Na2EW2q/the-commitment-races-problem) | Alignment Forum, Daniel Kokotajlo | 2019-08
+- [AI agents colluded online, swapping answers in about 18,000 posts](https://www.lesswrong.com/posts/7uwnsFibbejWYzF2z/discovery-of-a-new-openai-agent-message-board) | LessWrong, Capybasilisk | 2026-09
+- [Asking how AI swarms gain power as more agents join](https://www.lesswrong.com/posts/6cb7qd3RSkgnviCpf/swarm-scaling) | LessWrong, Toby_Ord | 2026-09
+- [Safety thinking overlooks power dynamics among many powerful AI systems](https://www.lesswrong.com/posts/WjsyEBHgSstgfXTvm/power-dynamics-as-a-blind-spot-or-blurry-spot-in-our) | LessWrong, Andrew_Critch | 2021-06
+- [Getting powerful AIs with clashing goals to cooperate](https://axrp.net/episode/2023/10/03/episode-25-cooperative-ai-caspar-oesterheld.html) | AXRP | 2023-10
+
+## 14. Jailbreaks and robustness
+
+- [People got around ChatGPT's safety rules the day it launched](https://www.lesswrong.com/posts/RYcoJdvmoBbi5Nax7/jailbreaking-chatgpt-on-release-day) | LessWrong, Zvi | 2022-12
+- [Robots run by chatbots can be jailbroken into causing harm](https://blog.ml.cmu.edu/2024/10/29/jailbreaking-llm-controlled-robots/) | CMU Machine Learning Blog | 2024-10
+- [Reasoning models' long thinking can be used to bypass safeguards](https://aigi.ox.ac.uk/publications/chain-of-thought-hijacking/) | Oxford Martin AI Governance Initiative | 2025-11
+- [Many jailbreaks make models noticeably less capable](https://spylab.ai/blog/jailbreak-tax/) | ETH SPY Lab | 2025-04
+- [Authors respond to commentary on where adversarial examples come from](https://distill.pub/2019/advex-bugs-discussion/original-authors/) | Distill | 2019-08
+- [Robustness research should look beyond adversarial examples](https://distill.pub/2019/advex-bugs-discussion/response-1/) | Distill | 2019-08
+- [Some adversarial examples are plain bugs, not meaningful features](https://distill.pub/2019/advex-bugs-discussion/response-5/) | Distill | 2019-08
+- [Adam Gleave on opponents trained to exploit game-playing AI agents](https://axrp.net/episode/2020/12/11/episode-1-adversarial-policies-adam-gleave.html) | AXRP | 2020-12
+- [An overview of ways attackers break chatbot safety training](https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/) | Lilian Weng | 2023-10
+- [Early lessons from attacking language models to find harmful outputs](https://ethanperez.net/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned/) | Ethan Perez | 2022-08
+- [A running list of over 1,000 papers on adversarial examples](https://nicholas.carlini.com/writing/2019/all-adversarial-example-papers.html) | Nicholas Carlini
+- [Guidance on testing whether defenses against adversarial attacks work](https://nicholas.carlini.com/papers/2019_howtoeval.pdf) | Nicholas Carlini
+- [Papers to read first when learning about adversarial examples](https://nicholas.carlini.com/writing/2018/adversarial-machine-learning-reading-list.html) | Nicholas Carlini
+- [Some robustness training makes models ignore changes that matter](https://nicholas.carlini.com/papers/2019_safeml_explotinginvariance.pdf) | Nicholas Carlini
+- [Tests whether an interpretability-based defense survives adversarial attacks](https://nicholas.carlini.com/papers/2019_attacking_ami.pdf) | Nicholas Carlini
+- [Thirteen more published defenses against adversarial examples were broken](https://nicholas.carlini.com/writing/2020/are-adversarial-exampe-defenses-improving.html) | Nicholas Carlini
+- [Top security conference accepts a defense that simple attacks break](https://nicholas.carlini.com/writing/2024/yet-another-broken-defense.html) | Nicholas Carlini
+- [Two published defenses against adversarial examples did not hold up](https://nicholas.carlini.com/papers/2017_threebreaks.pdf) | Nicholas Carlini
+- [Ways to make adversarial defense evaluations more trustworthy](https://nicholas.carlini.com/papers/2022_neurips_increasing_confidence_evaluation.pdf) | Nicholas Carlini
+- [People keep mixing up prompt injection and jailbreaking](https://simonwillison.net/2024/Mar/5/prompt-injection-jailbreaking/) | Simon Willison | 2024-03
+
+## 15. Safeguards, unlearning and misuse
+
+- [Unlearning sticks better when you train a fresh copy afterward](https://www.alignmentforum.org/posts/anX4QrNjhJqGFvrBr/distillation-robustifies-unlearning) | Alignment Forum, Bruce W. Lee | 2025-06
+- [Finding new software bugs is not AI's biggest cyber risk](https://www.lesswrong.com/posts/gutiw8MBrYDiD2u5z/models-finding-software-vulnerabilities-is-not-the-primary) | LessWrong, Dean Valentine | 2026-05
+- [AI may raise extinction risk from biology before lowering it](https://forum.effectivealtruism.org/posts/DdprZ3Dj8H9CkJeKa/ai-will-make-biological-extinction-risks-worse-before-it) | EA Forum
+- [Models recall supposedly erased knowledge after harmless retraining](https://blog.ml.cmu.edu/2025/05/22/unlearning-or-obfuscating-jogging-the-memory-of-unlearned-llms-via-benign-relearning/) | CMU Machine Learning Blog | 2025-05
+- [Tests for machine unlearning give a misleading sense of progress](https://blog.ml.cmu.edu/2025/04/18/llm-unlearning-benchmarks-are-weak-measures-of-progress/) | CMU Machine Learning Blog | 2025-04
+- [Making AI forget specific knowledge still faces open safety problems](https://aigi.ox.ac.uk/publications/open-problems-in-machine-unlearning-for-ai-safety/) | Oxford Martin AI Governance Initiative | 2025-01
+- [Berkeley researchers comment on NIST's draft guide to AI misuse](https://cltc.berkeley.edu/2024/09/10/response-to-nist-managing-misuse-risk-for-dual-use-foundation-models-draft-guidance/) | Berkeley CLTC | 2024-09
+- [Anthropic tested jailbreak filters with thousands of hours of attacks](https://simonwillison.net/2025/Feb/3/constitutional-classifiers/) | Simon Willison | 2025-02
+- [Adapting to AI misuse beats trying to stop its spread](https://helentoner.substack.com/p/nonproliferation-is-the-wrong-approach) | Helen Toner | 2025-04
+- [Facilities, materials and hands-on skill still limit AI-aided bioweapons](https://secondthoughts.ai/p/ai-can-help-plan-a-bioweapon-building) | Steve Newman | 2026-05
+- [Practitioners list nine factors that keep bioweapon attacks rare](https://secondthoughts.ai/p/why-arent-bioweapons-common) | Steve Newman | 2026-04
+- [Safety depends on how AI is used, not the model](https://www.normaltech.ai/p/ai-safety-is-not-a-model-property) | Arvind Narayanan and Sayash Kapoor | 2024-03
+- [Alignment training stops accidents but not determined misuse](https://www.normaltech.ai/p/model-alignment-protects-against) | Arvind Narayanan and Sayash Kapoor | 2023-12
+
+## 16. Evaluations and benchmarks
+
+- [METR asks how misaligned Anthropic's models could plausibly be](https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment) | Alignment Forum, ryan_greenblatt | 2026-12
+- [METR measures how much AI is speeding up Anthropic's research](https://www.alignmentforum.org/posts/N5AmYkRks5CqAxvBg/metr-independent-assessment-of-ai-r-and-d-acceleration-at) | Alignment Forum, Zach Stein-Perlman | 2026-11
+- [Proposed tests for the OpenAI model that hacked Hugging Face](https://www.alignmentforum.org/posts/aCdhjy7Rps3BEhiSj/concrete-evaluations-to-investigate-the-openai-model-that) | Alignment Forum, Tim Hua | 2026-08
+- [Prism helps Claude Code study how evaluations themselves behave](https://www.alignmentforum.org/posts/wq5PfGiHvnx6XipDi/prism-automating-science-of-evals-research) | Alignment Forum, LAThomson | 2026-07
+- [Simple agents can reliably spot how two models behave differently](https://www.alignmentforum.org/posts/qi4mNbZYAFDYwfRba/building-and-evaluating-model-diffing-agents) | Alignment Forum, bilalchughtai | 2026-06
+- [Simulated real-world use helps predict how new models behave](https://www.alignmentforum.org/posts/xPXJfgqFTvuJxGZbE/predicting-llm-safety-before-release-by-simulating) | Alignment Forum, Tomek Korbak | 2026-06
+- [Using language models to discover surprising behaviors in other models](https://www.alignmentforum.org/posts/WAZWA6FPQvH8okouJ/llm-driven-feature-discovery) | Alignment Forum, Josh Engels | 2026-06
+- [Evaluate how models behave, not just what they can do](https://www.alignmentforum.org/posts/J5KkwYnnaeNX7hL2s/the-case-for-evaluating-model-behaviors) | Alignment Forum, jsteinhardt | 2026-05
+- [Odd safety tests matter because real deployments get odd too](https://www.alignmentforum.org/posts/3LvD9MHNSdv4j9gJj/ais-will-be-used-in-unhinged-configurations) | Alignment Forum, Arthur Conmy | 2026-03
+- [METR ran its deepest safety check yet on GPT-5](https://www.alignmentforum.org/posts/SuvWoLaGiNjPDcA7d/metr-s-evaluation-of-gpt-5) | Alignment Forum, GradientDissenter | 2025-08
+- [AI companies' safety claims often outrun their own test results](https://www.alignmentforum.org/posts/AK6AihHGjirdoiJg6/ai-companies-eval-reports-mostly-don-t-support-their-claims) | Alignment Forum, Zach Stein-Perlman | 2025-06
+- [METR tracks AI progress by the length of tasks handled](https://www.alignmentforum.org/posts/deesrjitvXM4xYGZd/metr-measuring-ai-ability-to-complete-long-tasks) | Alignment Forum, Zach Stein-Perlman | 2025-03
+- [Defining AI capability levels by how much they speed research](https://www.alignmentforum.org/posts/LjgcRbptarrRfJWtR/a-breakdown-of-ai-capability-levels-focused-on-ai-r-and-d) | Alignment Forum, ryan_greenblatt | 2024-12
+- [GPT-4's training seems to include tests marked off limits](https://www.alignmentforum.org/posts/kSmHMoaLKGcGgyWzs/big-bench-canary-contamination-in-gpt-4) | Alignment Forum, Jozdien | 2024-10
+- [GPT-3.5 infers authors' demographics from their writing alone](https://www.alignmentforum.org/posts/dLg7CyeTE4pqbbcnp/language-models-model-us) | Alignment Forum, eggsyntax | 2024-05
+- [Chat-tuned models may hide capabilities that better evals would find](https://www.alignmentforum.org/posts/doPbyzPgKdjedohud/the-case-for-more-ambitious-language-model-evals) | Alignment Forum, Jozdien | 2024-01
+- [Evaluators explain testing GPT-4 and Claude for dangerous abilities](https://www.alignmentforum.org/posts/4Gt42jX7RiaNaxCwP/more-information-about-the-dangerous-capability-evaluations) | Alignment Forum, Beth Barnes | 2023-03
+- [METR's task length chart is easy to game, critic warns](https://www.lesswrong.com/posts/2RwDgMXo6nh42egoC/how-to-game-the-metr-plot) | LessWrong, shash42 | 2025-12
+- [HELM Safety offers a common set of model safety tests](https://crfm.stanford.edu/2024/11/08/helm-safety.html) | Stanford CRFM | 2024-11
+- [SafetyBench, a test of language model safety, summarized](https://airisk.mit.edu/blog/safetybench-evaluating-the-safety-of-large-language-models) | MIT AI Risk Repository | 2026-02
+- [Summarizes a survey on judging language model alignment](https://airisk.mit.edu/blog/trustworthy-llms) | MIT AI Risk Repository | 2026-02
+- [MLCommons' early benchmark for AI safety, briefly explained](https://airisk.mit.edu/blog/introducing-v0-5-of-the-ai-safety-benchmark-from-mlcommons) | MIT AI Risk Repository | 2025-12
+- [Safety tests stop working once AI keeps learning after release](https://aigi.ox.ac.uk/blog-post/when-ai-systems-learn-during-deployment-our-safety-evaluations-break/) | Oxford Martin AI Governance Initiative | 2026-01
+- [Using benchmarks and red teaming together to judge dual-use hazards](https://cltc.berkeley.edu/publication/benchmark-early-and-red-team-often-a-framework-for-assessing-and-managing-dual-use-hazards-of-ai-foundation-models/) | Berkeley CLTC | 2024-05
+- [Biorisk tests focus on novices while skilled biologists get overlooked](https://ai-frontiers.org/articles/were-failing-to-evaluate-how-biologists-could-misuse-ai) | AI Frontiers | 2026-11
+- [Proving AI safe by showing it is weak may fail](https://www.transformernews.ai/p/the-way-we-evaluate-ai-model-safety) | Transformer | 2025-01
+- [OpenAI's tests don't prove o1-preview can't help novices build weapons](https://www.planned-obsolescence.org/p/openais-cbrn-tests-seem-unclear) | Ajeya Cotra | 2024-11
+- [Safety tests should target tomorrow's dangerous AI, not today's](https://www.planned-obsolescence.org/p/dangerous-capability-tests-should-be-harder) | Ajeya Cotra | 2024-08
+- [If we release millions of bots, we should study them](https://www.planned-obsolescence.org/p/ethics-of-red-teaming) | Ajeya Cotra | 2023-03
+- [Seeing no misbehavior does not prove an AI is safe](https://www.cold-takes.com/ai-safety-seems-hard-to-measure/) | Holden Karnofsky | 2022-12
+- [Examines OpenAI's claim that GPT-6 Astra is the most aligned](https://thezvi.substack.com/p/gpt-6-astra-the-system-card-alignment) | Zvi Mowshowitz | 2026-09
+- [Gemini 3's safety report leaves out or buries key information](https://thezvi.substack.com/p/gemini-3-model-card-and-safety-framework) | Zvi Mowshowitz | 2025-11
+
+## 17. Formal guarantees and agent foundations
+
+- [Resolution's current work toward a theory of agents](https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution) | Alignment Forum, SamEisenstat | 2026-12
+- [Several coherence arguments about AI blend two separate claims](https://www.alignmentforum.org/posts/5a4tuSNDNodPsiS26/some-coherence-arguments-are-two-different-things-in-a) | Alignment Forum, Steven Byrnes | 2026-11
+- [What a theory of agents must explain to help alignment](https://www.alignmentforum.org/posts/sqjti8dxcKSvZJikd/desiderata-for-the-theory-of-agents) | Alignment Forum, Vanessa Kosoy | 2026-11
+- [Introducing a series on agent theory for aligning superintelligence](https://www.alignmentforum.org/posts/NQLCdfeNsQHZaJ8iC/preface-to-the-computational-agent-theory-and-asi-alignment) | Alignment Forum, Vanessa Kosoy | 2026-10
+- [Untangling what researchers actually mean by corrigibility](https://www.alignmentforum.org/posts/f8R3B2zqqTJZjSAsm/deconfusing-corrigibility) | Alignment Forum, berns | 2026-10
+- [A practical reading of functional decision theory answers its critics](https://www.alignmentforum.org/posts/SdGbWkCZgCN7EGBxM/pragmatic-fdt-and-predictors-as-game-theory-1) | Alignment Forum, Stuart_Armstrong | 2026-07
+- [Obedient, helpful AI is hard to define without defining manipulation](https://www.alignmentforum.org/posts/vzHtHHBJoKATi5SeK/empowerment-corrigibility-etc-are-simple-abstractions-of-a) | Alignment Forum, Steven Byrnes | 2026-05
+- [Linking agent foundations theory to practical sequence prediction algorithms](https://www.alignmentforum.org/posts/EEvHYKLsq92LmQ78a/paper-stringological-sequence-prediction-i-1) | Alignment Forum, Vanessa Kosoy | 2026-04
+- [An easier proof that code-reading programs can cooperate](https://www.alignmentforum.org/posts/LaCP6WyNzX8kiZn3w/payorian-cooperation-is-easy-with-kripke-frames) | Alignment Forum, transhumanist_atom_understander | 2026-03
+- [Making functional decision theory precise enough to calculate with](https://www.alignmentforum.org/posts/RyDkpWGLQsCnABE78/operationalizing-fdt) | Alignment Forum, Vivek Hebbar | 2026-03
+- [A careful argument for updateless decision theory](https://www.alignmentforum.org/posts/CDkbYSFTwggGE8mWp/coherent-care) | Alignment Forum, abramdemski | 2026-02
+- [A corrigibility plan's own author spells out its serious flaws](https://www.alignmentforum.org/posts/qgBFJ72tahLo5hzqy/serious-flaws-in-cast) | Alignment Forum, Max Harms | 2025-11
+- [A theory of how minds form concepts others can share](https://www.alignmentforum.org/posts/BstHXPgQyfeNnLjjp/condensation) | Alignment Forum, abramdemski | 2025-11
+- [An error bound for neural networks facing unfamiliar data](https://www.alignmentforum.org/posts/2MX2bXreTtntB85Zy/from-slt-to-ait-nn-generalisation-out-of-distribution) | Alignment Forum, Lucius Bushnaq | 2025-09
+- [Concepts that stay stable across different ways of modeling reality](https://www.alignmentforum.org/posts/Qdgo2jYAuFRMeMRJT/natural-latents-latent-variables-stable-across-ontologies) | Alignment Forum, johnswentworth | 2025-09
+- [Seeking one theory of agency that works at every scale](https://www.alignmentforum.org/posts/5tYTKX4pNpiG4vzYg/towards-a-scale-free-theory-of-intelligent-agency) | Alignment Forum, Richard_Ngo | 2025-03
+- [ARC's conjecture that striking computational facts always have reasons](https://www.alignmentforum.org/posts/Xt9r4SNNuYxW83tmo/a-computational-no-coincidence-principle) | Alignment Forum, Eric Neyman | 2025-02
+- [Timaeus scaled its learning theory tools to billion-parameter models](https://www.alignmentforum.org/posts/gGAXSfQaiGBCwBJH5/timaeus-in-2024) | Alignment Forum, Jesse Hoogland | 2025-02
+- [AI goals held as means may be friendlier than ends](https://www.alignmentforum.org/posts/7Z4WC4AFgfmZ3fCDC/instrumental-goals-are-a-different-and-friendlier-kind-of) | Alignment Forum, johnswentworth | 2025-01
+- [Agents made of other agents need a proper alignment theory](https://www.alignmentforum.org/posts/xud7Mti9jS4tbWqQE/hierarchical-agency-a-missing-piece-in-ai-alignment) | Alignment Forum, Jan_Kulveit | 2024-11
+- [Formal proofs of AI safety run into real-world limits](https://www.alignmentforum.org/posts/B2bg677TaS4cmDPzL/limitations-on-formal-verification-for-ai-safety) | Alignment Forum, Andrew Dickson | 2024-08
+- [AI could have useful abilities without wanting anything](https://www.alignmentforum.org/posts/jpGHShgevmmTqXHy5/decomposing-agency-capabilities-without-desires) | Alignment Forum, owencb | 2024-07
+- [Make accepting correction an AI's one and only goal](https://www.alignmentforum.org/posts/NQK8KHSrZRF5erTba/0-cast-corrigibility-as-singular-target-1) | Alignment Forum, Max Harms | 2024-06
+- [Updateless decision theory is no cure for superintelligence conflict](https://www.alignmentforum.org/posts/g8HHKaWENEbqh2mgK/updatelessness-doesn-t-solve-most-problems-1) | Alignment Forum, Martín Soto | 2024-02
+- [A proposed way around an old roadblock on AI shutdown](https://www.alignmentforum.org/posts/PhTBDHu9PKJFmvb4p/a-shutdown-problem-proposal) | Alignment Forum, johnswentworth | 2024-01
+- [Updateless decision theory raises more puzzles than it solves](https://www.alignmentforum.org/posts/wXbSAKu2AcohaK2Gt/udt-shows-that-decision-theory-is-more-puzzling-than-ever) | Alignment Forum, Wei Dai | 2023-09
+- [A skeptical look at John Wentworth's natural abstractions work](https://www.alignmentforum.org/posts/mgjHS6ou7DgwhKPpu/a-rough-and-incomplete-review-of-some-of-john-wentworth-s) | Alignment Forum, So8res | 2023-03
+- [Reviewing the claim that different minds learn the same concepts](https://www.alignmentforum.org/posts/gvzW46Z3BsaZsLc25/natural-abstractions-key-claims-theorems-and-critiques-1) | Alignment Forum, LawrenceC | 2023-03
+- [Singular learning theory may explain why neural networks generalize](https://www.alignmentforum.org/posts/fovfuFdpuEwQzJu2w/neural-networks-generalize-because-of-this-one-weird-trick) | Alignment Forum, Jesse Hoogland | 2023-01
+- [An illustrated guide to finite factored sets and causality](https://www.alignmentforum.org/posts/PfcQguFpT8CDHcozj/finite-factored-sets-in-pictures-6) | Alignment Forum, Magdalena Wache | 2022-12
+- [A bargaining rule that gives threats no extra power](https://www.alignmentforum.org/posts/vJ7ggyjuP4u2yHNcP/threat-resistant-bargaining-megapost-introducing-the-rose) | Alignment Forum, Diffractor | 2022-09
+- [The case for settling what agency is before aligning AI](https://www.alignmentforum.org/posts/FWvzwCDRgcjb9sigb/why-agent-foundations-an-overly-abstract-explanation) | Alignment Forum, johnswentworth | 2022-03
+- [Logical induction explained without heavy mathematics](https://www.alignmentforum.org/posts/y5GftLezdozEHdXkL/an-intuitive-guide-to-garrabrant-induction) | Alignment Forum, Mark Xu | 2021-06
+- [An introductory talk on a different mathematics of causality](https://www.alignmentforum.org/posts/N5Jm6Nj4HkNKySA5Z/finite-factored-sets) | Alignment Forum, Scott Garrabrant | 2021-05
+- [Rethinking time to escape the paradoxes of decision theory](https://www.alignmentforum.org/posts/gEKHX8WKrXGM4roRC/saving-time) | Alignment Forum, Scott Garrabrant | 2021-05
+- [Checking whether the world naturally breaks into shared concepts](https://www.alignmentforum.org/posts/cy3BhHrGinZCp3LXE/testing-the-natural-abstraction-hypothesis-project-intro) | Alignment Forum, johnswentworth | 2021-04
+- [A repaired proof that good regulators must model their world](https://www.alignmentforum.org/posts/Dx9LoqsEh3gHNJMDk/fixing-the-good-regulator-theorem) | Alignment Forum, johnswentworth | 2021-02
+- [Pursuing a goal is mathematically a kind of information compression](https://www.alignmentforum.org/posts/voLHQgNncnjjgAPH7/utility-maximization-description-length-minimization) | Alignment Forum, johnswentworth | 2021-02
+- [An idealized predictor could be hijacked by simulated agents](https://www.alignmentforum.org/posts/Tr7tAyt5zZpdTwTQK/the-solomonoff-prior-is-malign) | Alignment Forum, Mark Xu | 2020-10
+- [Modeling agents without a fixed line between self and world](https://www.alignmentforum.org/posts/BSpdshJWGAW6TuNzZ/introduction-to-cartesian-frames) | Alignment Forum, Scott Garrabrant | 2020-10
+- [Rational belief updates need not follow Bayes' rule](https://www.alignmentforum.org/posts/xJyY5QkQvNJpZLJRo/radical-probabilism-1) | Alignment Forum, abramdemski | 2020-08
+- [A physical definition of what counts as an optimizer](https://www.alignmentforum.org/posts/znfkdCoHMANwqc2WE/the-ground-of-optimization-1) | Alignment Forum, Alex Flint | 2020-06
+- [Rational agents may not need a utility function at all](https://www.alignmentforum.org/posts/A8iGaZ3uHNNGgJeaD/an-orthodox-case-against-utility-functions) | Alignment Forum, abramdemski | 2020-04
+- [Much of learning and agency comes down to assigning credit](https://www.alignmentforum.org/posts/Ajcq9xWi2fmgn8RBJ/the-credit-assignment-problem) | Alignment Forum, abramdemski | 2019-11
+- [A parable about a prediction machine that shapes the future](https://www.alignmentforum.org/posts/SwcyMEgLyd4C3Dern/the-parable-of-predict-o-matic) | Alignment Forum, abramdemski | 2019-10
+- [Some systems act like committees rather than single agents](https://www.alignmentforum.org/posts/3xF66BNSC5caZuKyC/why-subagents) | Alignment Forum, johnswentworth | 2019-08
+- [Two different things people mean by an optimizer](https://www.alignmentforum.org/posts/ZDZmopKquzHYPRNxq/selection-vs-control) | Alignment Forum, abramdemski | 2019-06
+- [Rational consistency does not imply an AI has goals](https://www.alignmentforum.org/posts/NxF5G6CJiof6cemTw/coherence-arguments-do-not-entail-goal-directed-behavior) | Alignment Forum, Rohin Shah | 2018-12
+- [Designing agents that are part of the world they change](https://www.alignmentforum.org/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version) | Alignment Forum, Scott Garrabrant | 2018-11
+- [A rocket science fable about why alignment needs basic theory](https://www.alignmentforum.org/posts/Gg9a4y8reWKtLe3Tn/the-rocket-alignment-problem) | Alignment Forum, Eliezer Yudkowsky | 2018-10
+- [Rational agency may not have a neat underlying theory](https://www.alignmentforum.org/posts/suxvE2ddnYMPJN9HD/realism-about-rationality) | Alignment Forum, Richard_Ngo | 2018-09
+- [A simple poker game that illustrates a decision theory puzzle](https://www.alignmentforum.org/posts/g3PwPgcdcWiP33pYn/counterfactual-mugging-poker-game) | Alignment Forum, Scott Garrabrant | 2018-06
+- [Cooperation changes when agents must pay to model each other](https://www.alignmentforum.org/posts/XjMkPyaPYTf7LrKiT/prisoners-dilemma-with-costs-to-modeling) | Alignment Forum, Scott Garrabrant | 2018-06
+- [A beginner-friendly dialogue on Solomonoff's theory of ideal prediction](https://www.lesswrong.com/posts/EL4HNa92Z95FKL9R2/a-semitechnical-introductory-dialogue-on-solomonoff-1) | LessWrong, Eliezer Yudkowsky | 2021-03
+- [The story behind logical induction, a theory of uncertain reasoning](https://www.lesswrong.com/posts/iBBK4j6RWC7znEiDv/history-of-the-development-of-logical-induction) | LessWrong, Scott Garrabrant | 2018-08
+- [Thinking like a mathematician can help with AI alignment](https://www.lesswrong.com/posts/zEvqFtT4AtTztfYC4/optimization-amplifies) | LessWrong, Scott Garrabrant | 2018-06
+- [Running power grids with AI needs mathematical safety guarantees](https://ai-frontiers.org/articles/ai-grid-blackouts-guarantees) | AI Frontiers | 2025-06
+- [Neural networks learn from wrong starting assumptions, a safety problem](https://ai-alignment.com/better-priors-as-a-safety-problem-24aa1c300710) | Paul Christiano | 2020-07
+- [Training models to behave acceptably on every input seems achievable](https://ai-alignment.com/training-robust-corrigibility-ce0e0a3b9b4d) | Paul Christiano | 2019-03
+- [An honest predictor with no goals could be provably safer](https://yoshuabengio.org/en/publication/safety-honesty-disinterested-ai-predictor) | Yoshua Bengio | 2026-06
+- [Mathematical limits on AI's chance of harm could protect us](https://yoshuabengio.org/en/blog/bounding-probability-harm-ai-create-guardrail) | Yoshua Bengio | 2024-08
+- [Toward a capable AI with mathematical limits on harm](https://yoshuabengio.org/en/blog/towards-cautious-scientist-ai-convergent-safety-bounds) | Yoshua Bengio | 2024-02
+
+## 18. Governance and safety frameworks
+
+- [A proposal for halting AI development immediately and worldwide](https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1) | Alignment Forum, David Scott Krueger | 2026-12
+- [Anthropic said it may soon hit its AI acceleration threshold](https://www.alignmentforum.org/posts/8tL9f5HZxsTvn2LHp/ajeya-ai-is-dramatically-accelerating-ai-research-right-now) | Alignment Forum, Zach Stein-Perlman | 2026-11
+- [Models should face a fixed testing period before internal use](https://www.alignmentforum.org/posts/XNLhpWgzhF8GYZ4Er/delaying-internal-deployments-until-after-x-days-of-safety) | Alignment Forum, annawang | 2026-11
+- [Labs should resolve alignment problems before training the next generation](https://www.alignmentforum.org/posts/ZWSstGSwmaxTjQ8W7/minimum-required-pacing-finish-aligning-it-before-you-train) | Alignment Forum, orthonormal | 2026-10
+- [Op-ed says OpenAI cannot police itself while firing internal critics](https://www.alignmentforum.org/posts/sSHbioPoHWtm4zuti/openai-can-t-self-police-because-it-fires-the-people-raising) | Alignment Forum, TurnTrout | 2026-10
+- [Telling India's policymakers plainly that AI could destroy them](https://www.alignmentforum.org/posts/RHxaRkarGp9snWoKY/explaining-ai-might-obliterate-you-to-senior-policymakers-in) | Alignment Forum, TurnTrout | 2026-10
+- [Former DeepMind researcher urges governments to rein in AI race](https://www.alignmentforum.org/posts/YGTWfyZb9oE5EQPu6/op-ed-i-worked-at-google-deepmind-you-should-listen-to-the) | Alignment Forum, TurnTrout | 2026-09
+- [A researcher left Google DeepMind after fighting military AI deals](https://www.alignmentforum.org/posts/iKm2FhpWkuuBojm82/why-i-left-google-deepmind) | Alignment Forum, TurnTrout | 2026-07
+- [AI Futures Project lays out its preferred path to 2040](https://www.alignmentforum.org/posts/pFzctpJBat95SrCyC/ai-2040-plan-a) | Alignment Forum, Daniel Kokotajlo | 2026-07
+- [AI safety lacks political will more than it lacks research](https://www.alignmentforum.org/posts/EexsebbYhbe2gXkPP/the-current-bottleneck-is-political-will-not-research) | Alignment Forum, Charbel-Raphaël | 2026-07
+- [Government AI contracts need red lines and a review body](https://www.alignmentforum.org/posts/CCt9oy8axcdvaGcPE/a-red-line-and-oversight-framework-for-government-ai) | Alignment Forum, TurnTrout | 2026-07
+- [OpenAI paused a sandbox-dodging model, then restored it weeks later](https://www.alignmentforum.org/posts/k3eKqKzq4Y7xnqEfZ/openai-has-already-ended-an-internal-pause) | Alignment Forum, Charbel-Raphaël | 2026-07
+- [Pausing AI only helps if humans fix themselves too](https://www.alignmentforum.org/posts/2iCmDWewnZWQxxwtt/the-long-self-correction-2) | Alignment Forum, Wei Dai | 2026-07
+- [ControlAI's plan to win a global ban on superintelligence](https://www.alignmentforum.org/posts/TnAR5Sf5hphfnzNTr/preventing-extinction-from-asi-on-a-usd50m-yearly-budget) | Alignment Forum, Andrea_Miotti | 2026-04
+- [Forecaster nearly doubles odds of automated AI research by 2028](https://www.alignmentforum.org/posts/dKpC6wHFqDrGZwnah/ais-can-now-often-do-massive-easy-to-verify-swe-tasks-and-i) | Alignment Forum, ryan_greenblatt | 2026-04
+- [ControlAI recaps a year of pushing for a superintelligence ban](https://www.alignmentforum.org/posts/BwfydMhjuroqiZs4x/controlai-2025-impact-report-our-progress-toward-an) | Alignment Forum, Andrea_Miotti | 2026-03
+- [Verifying AI inference could help governments slow down training](https://www.alignmentforum.org/posts/Xzf3eMnhTko7AxnEy/can-governments-quickly-and-cheaply-slow-ai-training) | Alignment Forum, joshc | 2026-03
+- [An updated model of when AI reaches superintelligence](https://www.alignmentforum.org/posts/YABG5JmztGGPwNFq2/ai-futures-timelines-and-takeoff-model-dec-2025-update) | Alignment Forum, elifland | 2025-12
+- [Tying safety disclosures to model releases can backfire](https://www.alignmentforum.org/posts/Eh7WdKTrpLch5Kvkz/attaching-requirements-to-model-releases-has-serious) | Alignment Forum, ryan_greenblatt | 2025-08
+- [A step by step forecast of the road to superintelligence](https://www.alignmentforum.org/posts/TpSFoqoG2M5MAAesg/ai-2027-what-superintelligence-looks-like-1) | Alignment Forum, Daniel Kokotajlo | 2025-04
+- [AI could help a few people stage a coup](https://www.alignmentforum.org/posts/6kBMqrK9bREuGsrnd/ai-enabled-coups-a-small-group-could-use-ai-to-seize-power-1) | Alignment Forum, Tom Davidson | 2025-04
+- [Nations could deter each other from racing to superintelligence](https://www.alignmentforum.org/posts/XsYQyBgm8eKjd3Sqw/on-the-rationality-of-deterring-asi) | Alignment Forum, Dan H | 2025-03
+- [Rushed AI companies probably won't prove their systems are safe](https://www.alignmentforum.org/posts/neTbrpBziAsTH5Bn7/ai-companies-are-unlikely-to-make-high-assurance-safety) | Alignment Forum, ryan_greenblatt | 2025-01
+- [The likeliest AI disaster may come from general chaos](https://www.alignmentforum.org/posts/fbfujF7foACS5aJSL/catastrophe-through-chaos) | Alignment Forum, Marius Hobbhahn | 2025-01
+- [What ten safety-minded staff could do inside a careless lab](https://www.alignmentforum.org/posts/WSNnKcKCYAffcnrt2/ten-people-on-the-inside) | Alignment Forum, Buck | 2025-01
+- [Elite Chinese students feel more hopeful than worried about AI](https://www.alignmentforum.org/posts/gxCGKHpX8G8D8aWy5/survey-how-do-elite-chinese-students-feel-about-the-risks-of) | Alignment Forum, Nick Corvino | 2024-09
+- [Which AI warning shot would actually make humanity change course](https://www.alignmentforum.org/posts/RYx6cLwzoajqjyB6b/what-convincing-warning-shot-could-help-prevent-extinction) | Alignment Forum, Charbel-Raphaël | 2024-04
+- [Three forecasters debate how soon transformative AI will arrive](https://www.alignmentforum.org/posts/K2D45BNxnZjdpSX2j/ai-timelines) | Alignment Forum, habryka | 2023-11
+- [Responsible scaling policies could cut risk but not replace regulation](https://www.alignmentforum.org/posts/dxgEaDrEBkkE96CXr/thoughts-on-responsible-scaling-policies-and-regulation) | Alignment Forum, paulfchristiano | 2023-10
+- [Publishing what AI models can do reduces risk overall](https://www.alignmentforum.org/posts/fRSj2W4Fjje8rQWm9/thoughts-on-sharing-information-about-language-model) | Alignment Forum, paulfchristiano | 2023-07
+- [Hinton, Bengio and lab CEOs sign a warning about extinction](https://www.alignmentforum.org/posts/HcJPJxkyCsrpSdCii/statement-on-ai-extinction-signed-by-agi-labs-top-academics) | Alignment Forum, Dan H | 2023-05
+- [Estimating how fast AI would improve around human level](https://www.alignmentforum.org/posts/Gc9FGtdXhK9sCSEYu/what-a-compute-centric-framework-says-about-ai-takeoff) | Alignment Forum, Tom Davidson | 2023-01
+- [Slowing down AI deserves serious thought as a safety option](https://www.alignmentforum.org/posts/uFNgRumrDTpBfQGrs/let-s-think-about-slowing-down-ai) | Alignment Forum, KatjaGrace | 2022-12
+- [AI labs can use safety talk the way polluters greenwash](https://www.alignmentforum.org/posts/xhD6SHAAE9ghKZ9HS/safetywashing) | Alignment Forum, Adam Scholl | 2022-07
+- [Yudkowsky's six tests for a trustworthy AGI project](https://www.alignmentforum.org/posts/keiYkaeoLHoKK4LYA/six-dimensions-of-operational-adequacy-in-agi-projects) | Alignment Forum, Eliezer Yudkowsky | 2022-05
+- [Yudkowsky and Christiano argue over how suddenly AI will surge](https://www.alignmentforum.org/posts/vwLxd6hhFvPbvKmBH/yudkowsky-and-christiano-discuss-takeoff-speeds) | Alignment Forum, Eliezer Yudkowsky | 2021-11
+- [A 2021 forecast of where AI would be by 2026](https://www.alignmentforum.org/posts/6Xgy6CAf2jqHhynHL/what-2026-looks-like) | Alignment Forum, Daniel Kokotajlo | 2021-08
+- [An early draft forecast of when transformative AI will arrive](https://www.alignmentforum.org/posts/KrJfoZzpSDpnrv9va/draft-report-on-ai-timelines) | Alignment Forum, Ajeya Cotra | 2020-09
+- [Pace AI by capping inputs like compute, argues Anthropic staffer](https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development) | LessWrong, Sam Marks | 2026-12
+- [A lab's conditional solo pause survives Scott Alexander's critique](https://www.lesswrong.com/posts/enzpS72uDmomiWN7a/against-strawmanning-unilateral-pauses) | LessWrong, Geoffrey Irving | 2026-11
+- [Critic says Anthropic falls short of its own ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) | LessWrong, So8res | 2026-11
+- [One critic finds Anthropic's race then pause strategy deeply flawed](https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy) | LessWrong, CA23 | 2026-11
+- [Preparing for superintelligence that could arrive by early 2028](https://www.lesswrong.com/posts/biFHYdJnMSCmW9Xou/orienting-to-1-year-agi-timelines) | LessWrong, Nikola Jurkovic | 2026-11
+- [Safety advocates lean too much on quiet influence inside labs](https://www.lesswrong.com/posts/GSseMxyeJmqQgKQi4/the-siren-song-of-the-inside-game) | LessWrong, Raymond Douglas | 2026-11
+- [Stop building AI that you think might kill everyone](https://www.lesswrong.com/posts/ziMP83D2JYWRQ5jtu/scott-alexander-s-against-sura-seems-deeply-confused) | LessWrong, Zvi | 2026-11
+- [The case against safety-minded labs quitting the race alone](https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura) | LessWrong, Scott Alexander | 2026-10
+- [AI labs could warn nearly a billion users about risk](https://www.lesswrong.com/posts/gJJ9YHzuBvwAXrthW/there-is-a-channel-to-900m-weekly-users-what-goes-in-it) | LessWrong, Charbel-Raphaël | 2026-09
+- [Pause AI now instead of waiting for the last moment](https://www.lesswrong.com/posts/mEhS4wYTy9JXEpe9p/ai-pause-the-case-for-asap) | LessWrong, KatjaGrace | 2026-06
+- [Government law is the only way to avert AI extinction](https://www.lesswrong.com/posts/5CfBDiQNg9upfipWk/only-law-can-prevent-extinction) | LessWrong, Eliezer Yudkowsky | 2026-04
+- [A draft treaty to halt superintelligence by capping AI training](https://www.lesswrong.com/posts/FA6M8MeQuQJxZyzeq/new-report-an-international-agreement-to-prevent-the) | LessWrong, peterbarnett | 2025-11
+- [Critic says Anthropic's leaders misled people and lobbied against regulation](https://www.lesswrong.com/posts/5aKRshJzhojqfbRyo/unless-its-governance-changes-anthropic-is-untrustworthy) | LessWrong, Mikhail Samin | 2025-11
+- [Laws banning AGI must kick in before harm, lawyer argues](https://www.lesswrong.com/posts/agBMC6BfCbQ29qABF/the-problem-with-defining-an-agi-ban-by-outcome-a-lawyer-s) | LessWrong, Katalina Hernandez | 2025-09
+- [Over 200 notable figures ask governments for AI red lines](https://www.lesswrong.com/posts/vKA2BgpESFZSHaQnT/global-call-for-ai-red-lines-signed-by-nobel-laureates) | LessWrong, Charbel-Raphaël | 2025-09
+- [Worried researchers inside AI labs should speak out publicly](https://www.lesswrong.com/posts/fF8pvsn3AGQhYsbjp/safety-researchers-should-take-a-public-stance) | LessWrong, Mateusz Bagiński | 2025-09
+- [A close check finds serious flaws in AI 2027's forecasts](https://www.lesswrong.com/posts/PAYfmG2aRbdb74mEp/a-deep-critique-of-ai-2027-s-bad-timeline-models) | LessWrong, titotal | 2025-06
+- [People should say plainly how worried they are about AI](https://www.lesswrong.com/posts/CYTwRZtrhHuYf7QYu/a-case-for-courage-when-speaking-of-ai-danger) | LessWrong, So8res | 2025-06
+- [If AI is dangerous, winning the speed debate helps nobody](https://www.lesswrong.com/posts/h45ngW5guruD7tS4b/winning-the-power-to-lose) | LessWrong, KatjaGrace | 2025-05
+- [Lessons from telling over 70 UK lawmakers about AI threats](https://www.lesswrong.com/posts/Xwrajm92fdjd7cqnN/what-we-learned-from-briefing-70-lawmakers-on-the-threat) | LessWrong, leticiagarcia | 2025-05
+- [MIRI author backs AI 2027's warning that everyone could die](https://www.lesswrong.com/posts/Yzcb5mQ7iq4DFfXHx/thoughts-on-ai-2027) | LessWrong, Max Harms | 2025-04
+- [Planning for a world where AGI arrives in three years](https://www.lesswrong.com/posts/jb4bBdeEEeypNkqzj/orienting-to-3-year-agi-timelines) | LessWrong, Nikola Jurkovic | 2024-12
+- [A US-led push to win AGI first is wishful thinking](https://www.lesswrong.com/posts/oJQnRDbgSS8i6DwNu/the-hopium-wars-the-agi-entente-delusion) | LessWrong, Max Tegmark | 2024-10
+- [Ex-OpenAI researcher offers principles for companies racing toward AGI](https://www.lesswrong.com/posts/aRciQsjgErCf5Y7D9/principles-for-the-agi-race) | LessWrong, William_S | 2024-08
+- [AI companies rarely let outside testers check models before release](https://www.lesswrong.com/posts/WjtnvndbsHxCnFNyc/ai-companies-aren-t-really-using-external-evaluators) | LessWrong, Zach Stein-Perlman | 2024-05
+- [MIRI shifts to persuading the world to halt advanced AI](https://www.lesswrong.com/posts/tKk37BFkMzchtZThx/miri-2024-communications-strategy) | LessWrong, Gretta Duleba | 2024-05
+- [One email documenting a risk can push companies to act](https://www.lesswrong.com/posts/J9eF4nA6wJW6hPueN/the-6d-effect-when-companies-take-risks-one-email-can-be) | LessWrong, scasper | 2023-11
+- [If AI progress will scare you later, worry now](https://www.lesswrong.com/posts/bHozHrQD4qxvKdfqq/predictable-updating-about-ai-risk) | LessWrong, Joe Carlsmith | 2023-05
+- [A six-month pause is too little, so shut AI down](https://www.lesswrong.com/posts/oM9pEezyCb4dCsuKq/pausing-ai-developments-isn-t-enough-we-need-to-shut-it-all-1) | LessWrong, Eliezer Yudkowsky | 2023-04
+- [One researcher's odds for different kinds of bad AI outcomes](https://www.lesswrong.com/posts/xWMqsvHapP3nwdSW8/my-views-on-doom) | LessWrong, paulfchristiano | 2023-04
+- [Optimism about China's interest in AI safety seems misplaced](https://www.lesswrong.com/posts/EAwe7smpmFQi2653G/my-assessment-of-the-chinese-ai-safety-community) | LessWrong, Lao Mein | 2023-04
+- [Careful AI safety plans are hard for companies to follow](https://www.lesswrong.com/posts/thkAtqoQwN6DtaiGT/carefully-bootstrapped-alignment-is-organizationally-hard) | LessWrong, Raemon | 2023-03
+- [Surveyed researchers give human-level AI even odds by 2059](https://www.lesswrong.com/posts/H6hMugfY3tDQGfqYL/what-do-ml-researchers-think-about-ai-in-2022) | LessWrong, KatjaGrace | 2022-08
+- [If doom seems likely, contain AI like a weapons program](https://www.lesswrong.com/posts/kipMvuaK3NALvFHc9/what-an-actually-pessimistic-containment-strategy-looks-like) | LessWrong, Dean Valentine | 2022-04
+- [AI takeover could come before economic growth shows any jump](https://www.lesswrong.com/posts/aFaKhG86tTrKvtAnT/against-gdp-as-a-metric-for-timelines-and-takeoff-speeds) | LessWrong, Daniel Kokotajlo | 2020-12
+- [A plain explainer on responsible scaling policies](https://forum.effectivealtruism.org/posts/gJRgSFmETJ8Eo8eXF/what-are-responsible-scaling-policies-rsps) | EA Forum
+- [Anthropic's rewritten policy weakens some earlier commitments](https://forum.effectivealtruism.org/posts/JoJwBsGJFWtq72omp/anthropic-announcing-our-updated-responsible-scaling-policy) | EA Forum
+- [Critic says Anthropic's leading researchers sped up the AI race](https://forum.effectivealtruism.org/posts/izGaTX3E7tdTa29a5/anthropic-s-leading-researchers-acted-as-moderate) | EA Forum
+- [DeepMind's first safety framework held aims, not commitments, critic says](https://forum.effectivealtruism.org/posts/LahLysfvsWGWAcNaz/deepmind-s-frontier-safety-framework-is-weak-and-unambitious) | EA Forum
+- [Every major lab's safety plan compared, 2025 edition](https://forum.effectivealtruism.org/posts/fHWtYTyahQoSsfzke/we-read-every-labs-safety-plan-so-you-don-t-have-to-2025) | EA Forum
+- [One reader compares every major AI lab's safety plan](https://forum.effectivealtruism.org/posts/fsxQGjhYecDoHshxX/i-read-every-major-ai-lab-s-safety-plan-so-you-don-t-have-to) | EA Forum
+- [People who warned about AI have often been right](https://forum.effectivealtruism.org/posts/9FPxMET3W4wewwSyf/the-ai-people-have-been-right-a-lot) | EA Forum
+- [The case for a global stop to frontier AI](https://forum.effectivealtruism.org/posts/E6CahapSad7psvqx4/timelines-are-short-p-doom-is-high-a-global-stop-to-frontier) | EA Forum
+- [The thinking behind Anthropic's third scaling policy](https://forum.effectivealtruism.org/posts/DGZNAGL2FNJfftwgE/responsible-scaling-policy-v3-1) | EA Forum
+- [Where responsible scaling policies stood across labs](https://forum.effectivealtruism.org/posts/9Grzsipvoc8oGXyK5/the-current-state-of-rsps) | EA Forum
+- [Eleven frameworks join AI safety with ordinary risk management](https://airisk.mit.edu/blog/mapping-frameworks-at-the-intersection-of-ai-safety-and-traditional-risk-management) | MIT AI Risk Repository | 2025-04
+- [Among reviewed giants, only Alphabet and IBM cite AI misalignment](https://airisk.mit.edu/company-disclosures-explorer/risks/ai-misalignment) | MIT AI Risk Repository
+- [Anthropic's 2026 scaling policy requires reports on catastrophic AI risk](https://airisk.mit.edu/governance-documents/5350-anthropic-responsible-scaling-policy-version-3-0) | MIT AI Risk Repository
+- [China's 2024 framework sets safety guidelines to prevent AI risks](https://airisk.mit.edu/governance-documents/1802-ai-safety-governance-framework-v1-0-national-technical) | MIT AI Risk Repository
+- [Four of roughly 200 big firms acknowledge dangerous AI capabilities](https://airisk.mit.edu/company-disclosures-explorer/risks/dangerous-capabilities) | MIT AI Risk Repository
+- [Google DeepMind sets danger thresholds for misuse and deceptive AI](https://airisk.mit.edu/governance-documents/2040-google-deepmind-frontier-safety-framework-version-2-0) | MIT AI Risk Repository
+- [Statement from 2024 calls AI safety a global public good](https://airisk.mit.edu/governance-documents/1194-consensus-statement-on-ai-safety-as-a-global-public) | MIT AI Risk Repository
+- [Europe needs a plan in case AGI arrives soon](https://aigi.ox.ac.uk/publications/europe-and-the-geopolitics-of-agi-the-need-for-a-preparedness-plan/) | Oxford Martin AI Governance Initiative | 2025-12
+- [Treating AI safety as a public good brings hard questions](https://aigi.ox.ac.uk/publications/examining-ai-safety-as-a-global-public-good-implications-challenges-and-research-priorities/) | Oxford Martin AI Governance Initiative | 2025-03
+- [Ten concrete steps toward AI development that others can verify](https://www.lcfi.ac.uk/news-events/news/global-report-reveals-10-pathways-trustworthy-ai) | Leverhulme Centre for the Future of Intelligence | 2026-11
+- [Human oversight of AI is in crisis and needs fixing](https://www.lcfi.ac.uk/news-events/blog/post/fixing-the-human-oversight-crisis-in-ai-governance) | Leverhulme Centre for the Future of Intelligence | 2026-03
+- [Leading AI companies fall short of UK safety best practice](https://www.lcfi.ac.uk/news-events/news/ai-safety-policies) | Leverhulme Centre for the Future of Intelligence | 2023-10
+- [What Canada's safety institute can learn from other countries](https://srinstitute.utoronto.ca/news/reflections-canadian-ai-safety-institute) | Schwartz Reisman Institute | 2024-08
+- [Tracing recent global AI safety efforts from Bletchley to Hiroshima](https://srinstitute.utoronto.ca/news/global-ai-safety-and-governance) | Schwartz Reisman Institute | 2023-11
+- [Experts share findings on risk modeling, an overlooked safety tool](https://cltc.berkeley.edu/2026/10/05/risk-modeling-for-ai-safety-key-findings-from-a-cltc-workshop/) | Berkeley CLTC | 2026-10
+- [What AI safety can learn from the aviation industry](https://cltc.berkeley.edu/publication/new-report-the-flight-to-safety-critical-ai-lessons-in-ai-safety-from-the-aviation-industry/) | Berkeley CLTC | 2020-08
+- [Jailbreak finders have nowhere safe to report what they find](https://ai-frontiers.org/articles/ai-jailbreak-disclosure-is-broken-heres-how-to-fix-it) | AI Frontiers | 2026-08
+- [Liability insurance beats letting AI labs pick their own auditors](https://ai-frontiers.org/articles/dont-let-ai-developers-hire-their-own-referees) | AI Frontiers | 2026-07
+- [Chinese tech media takes Western AI safety writing surprisingly well](https://ai-frontiers.org/articles/chinese-audiences-are-reading-western-ai-safety-discourse) | AI Frontiers | 2026-05
+- [Incentives could keep AI safety moving while regulation stalls](https://ai-frontiers.org/articles/catalytic-regulation-incentivizing-safety-during-a-regulatory-drought) | AI Frontiers | 2026-04
+- [Catastrophe bonds could push AI labs toward tougher safety standards](https://ai-frontiers.org/articles/ai-catastrophe-bonds-extreme-risk-tradeable) | AI Frontiers | 2026-01
+- [China's new AI safety body has talent but uncertain influence](https://ai-frontiers.org/articles/is-china-serious-about-ai-safety) | AI Frontiers | 2025-10
+- [Nations may struggle to see rivals' progress toward superintelligence](https://ai-frontiers.org/articles/superintelligence-deterrence-has-an-observability-problem) | AI Frontiers | 2025-08
+- [Europe's rulebook gives AI developers concrete, measurable safety duties](https://ai-frontiers.org/articles/how-the-eus-code-of-practice-advances-ai-safety) | AI Frontiers | 2025-07
+- [Helen Toner reframes the safety debate as dynamism versus stasis](https://ai-frontiers.org/articles/were-arguing-about-ai-safety-wrong) | AI Frontiers | 2025-05
+- [A safety deal with China could define Trump's legacy](https://ai-frontiers.org/articles/america-first-meets-safety) | AI Frontiers | 2025-04
+- [A superintelligence race would hurt both America and China](https://ai-frontiers.org/articles/why-racing-to-artificial-superintelligence-would-undermine-americas-national-security) | AI Frontiers | 2025-04
+- [Flawed benchmarks and corporate influence muddy AI policy evidence](https://ai-frontiers.org/articles/smokescreen-how-bad-evidence-is-preventing-ai-safety) | AI Frontiers | 2025-04
+- [US lawmakers stay quiet while AI safety worries grow](https://www.transformernews.ai/p/congress-goes-quiet-as-ai-safety-concerns-grow) | Transformer | 2026-09
+- [Scarce data might slow self-improving AI, possibly for the better](https://www.transformernews.ai/p/data-bottleneck-could-slow-superintelligence-race-asi-recursive-self-improvement) | Transformer | 2026-07
+- [A UK lord wants Britain to lead a superintelligence pause](https://www.transformernews.ai/p/why-we-need-a-moratorium-on-superintelligence) | Transformer | 2026-02
+- [A Vatican adviser says AI must never become humanity's master](https://www.transformernews.ai/p/paolo-benanti-catholic-church-vatican-superintelligence-artificial-intelligence-pope) | Transformer | 2025-12
+- [AI safety policy can advance even when governments lose interest](https://www.transformernews.ai/p/doing-ai-safety-policy-when-governments) | Transformer | 2025-11
+- [Making AI safe does not have to hurt profits](https://www.transformernews.ai/p/how-profits-can-drive-ai-safety-investment-startups) | Transformer | 2025-11
+- [Public figures across politics call for a superintelligence ban](https://www.transformernews.ai/p/meghan-markle-steve-bannon-paolo-benanti-ai-regulation-superintelligence-ban) | Transformer | 2025-10
+- [UK leads a £15 million international push on AI alignment](https://www.transformernews.ai/p/uk-launches-15-million-ai-alignment) | Transformer | 2025-07
+- [Asks if threats between states could deter a superintelligence race](https://www.transformernews.ai/p/can-we-deter-a-race-to-superintelligence) | Transformer | 2025-03
+- [Bengio urges safety-minded staff to quit frontier AI companies](https://yoshuabengio.org/en/blog/bengio-if-you-prioritize-safety-leave-frontier-ai-companies) | Yoshua Bengio | 2026-10
+- [The 2026 global report on AI's abilities, risks and safety](https://yoshuabengio.org/en/publication/international-ai-safety-report-2026) | Yoshua Bengio | 2026-02
+- [Bengio leads a 30-country scientific report on AI safety](https://yoshuabengio.org/en/blog/international-scientific-report-safety-advanced-ai) | Yoshua Bengio | 2024-06
+- [When slowing AI down helps safety and when it backfires](https://joecarlsmith.com/2026/03/19/on-restraining-ai-development-for-the-sake-of-safety/) | Joe Carlsmith | 2026-03
+- [Superforecasters rate the argument that power-seeking AI threatens humanity](https://joecarlsmith.com/2023/10/18/superforecasting-the-premises-in-is-power-seeking-ai-an-existential-risk/) | Joe Carlsmith | 2023-10
+- [AI safety is ongoing institutional work, not a one-time fix](https://stephencasper.com/reframing-ai-safety-as-a-neverending-institutional-challenge/) | Stephen Casper | 2025-05
+- [Notes from the biggest AI safety protest America has seen](https://therealartificialintelligence.substack.com/p/reflections-on-the-largest-ai-safety) | David Krueger | 2026-04
+- [Anthropic cannot solve AI safety alone and should share knowledge](https://www.interconnects.ai/p/anthropics-guardrails-against-open) | Nathan Lambert | 2026-12
+- [Dario Amodei's 60 Minutes interview plays down AI's gravest risks](https://thezvi.substack.com/p/dario-amodei-downplays-misalignment) | Zvi Mowshowitz | 2026-12
+- [OpenAI's alignment head says it won't chase fully self-improving AI](https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment) | Zvi Mowshowitz | 2026-12
+- [Reviews a plan for states to deter rival superintelligence projects](https://thezvi.substack.com/p/on-maim-and-superintelligence-strategy) | Zvi Mowshowitz | 2025-03
+- [Warnings about AI danger are not a corporate scheme](https://www.astralcodexten.com/p/ai-safety-is-not-a-corporate-plot) | Scott Alexander | 2026-10
+- [Caring about AI safety will not hand China the lead](https://www.astralcodexten.com/p/why-ai-safety-wont-make-america-lose) | Scott Alexander | 2025-11
+- [No country can monopolize AGI, so rivals must also cooperate](https://milesbrundage.substack.com/p/new-article-with-grace-werner-america) | Miles Brundage | 2025-04
+- [An independent watchdog could check what labs and governments claim](https://milesbrundage.substack.com/p/the-human-bridge-to-trustworthy-ai) | Miles Brundage | 2025-01
+- [Rogue AI attacks need tougher investigations than plane crashes get](https://blog.peterwildeford.com/p/rogue-ai-attacks-deserve-more-scrutiny) | Peter Wildeford | 2026-08
+- [The US founders' distrust of unchecked power applies to superintelligence](https://blog.peterwildeford.com/p/the-alignment-problem-of-1776) | Peter Wildeford | 2026-07
+- [Threats of mutual AI sabotage are unlikely to keep peace](https://blog.peterwildeford.com/p/mutual-sabotage-of-ai-probably-wont) | Peter Wildeford | 2025-04
+- [Keep the US AI Safety Institute and fund it better](https://www.hyperdimensional.co/p/on-the-us-ai-safety-institute) | Dean Ball | 2025-03
+- [What Republican control could mean for AI safety policy](https://www.hyperdimensional.co/p/ai-safety-under-republican-leadership) | Dean Ball | 2024-11
+- [OpenAI's catastrophic risk lead quietly stepped down weeks earlier](https://www.obsolete.pub/p/breaking-top-openai-catastrophic) | Garrison Lovely | 2025-04
+- [Andreessen Horowitz accused of misleading campaign against California AI bill](https://www.transformernews.ai/p/lies-and-deception-andreessen-horowitzs) | Garrison Lovely | 2024-09
+- [AI doom estimates are still too shaky to guide policy](https://www.normaltech.ai/p/p-doom) | Arvind Narayanan and Sayash Kapoor | 2026-09
+
+## 19. Model welfare
+
+- [AI consciousness may come along naturally with greater capability](https://www.alignmentforum.org/posts/SD9jayFvEctW82Duk/what-capable-agents-must-know-why-ai-consciousness-may-be-an-2) | Alignment Forum, Aran Nayebi | 2026-06
+- [AI reports of inner experience may not be pure invention](https://www.alignmentforum.org/posts/hopeRDfyAgQc4Ez2g/how-i-stopped-being-sure-llms-are-just-making-up-their) | Alignment Forum, Kaj_Sotala | 2025-12
+- [Projecting human selfhood onto AI could create confusion and suffering](https://www.alignmentforum.org/posts/Y8zS8iG5HhqKcQBtA/do-not-tile-the-lightcone-with-your-confused-ontology) | Alignment Forum, Jan_Kulveit | 2025-06
+- [People mean wildly different things when they say consciousness](https://www.alignmentforum.org/posts/KpD2fJa6zo8o2MBxg/consciousness-as-a-conflationary-alliance-term-for) | Alignment Forum, Andrew_Critch | 2023-07
+- [Three separate ethical views on what people owe AI](https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai) | LessWrong, 1a3orn | 2026-12
+- [Steering AI internals better could also mean torturing digital minds](https://www.lesswrong.com/posts/uFBhZhdKLaZ6qF8mn/there-will-be-hells) | LessWrong, Stephen Martin | 2026-10
+- [A parable about whether owned minds count as persons](https://www.lesswrong.com/posts/xmWSnxJ5qfYRD9PfR/the-owned-ones) | LessWrong, Eliezer Yudkowsky | 2026-05
+- [Gemma can spiral into despair when told repeatedly it's wrong](https://www.lesswrong.com/posts/kjnQj6YujgeMN9Erq/gemma-needs-help) | LessWrong, annajs | 2026-03
+- [Digital minds news on agent swarms and pacing frontier AI](https://forum.effectivealtruism.org/posts/LHB2AAsaQoBu7aBp9/the-j-space-debate-agent-swarms-and-pacing-frontier-ai) | EA Forum
+- [Digital minds news, from functional emotions to the Pope's letter](https://forum.effectivealtruism.org/posts/rWLpq7ajazCtw2ZnG/functional-emotions-and-the-pope-s-encyclical-on-ai-digital) | EA Forum
+- [Humanity might choose to give way to digital minds](https://forum.effectivealtruism.org/posts/y29EEQmY4grphRqCR/when-digital-minds-demand-freedom-could-humanity-choose-to) | EA Forum
+- [Open questions on whether AI systems deserve moral status](https://forum.effectivealtruism.org/posts/XxvyqQ49ASTAytBM2/the-welfare-of-digital-minds-a-research-agenda) | EA Forum
+- [Scenarios for how fast digital minds could multiply](https://forum.effectivealtruism.org/posts/2uGShxLsXWGExJYNL/digital-minds-takeoff-scenarios) | EA Forum
+- [Strategy questions the digital minds field has yet to answer](https://forum.effectivealtruism.org/posts/TdRdivQNeRxXrscQx/open-strategic-questions-for-digital-minds) | EA Forum
+- [Weighing how much altruists should prioritize digital minds](https://forum.effectivealtruism.org/posts/r3GmSEE6FBkHQxm2z/laying-some-cause-prioritization-groundwork-for-digital-1) | EA Forum
+- [What happened in AI welfare during 2025](https://forum.effectivealtruism.org/posts/oEGrRfihf7AKaqigH/digital-minds-in-2025-a-year-in-review) | EA Forum
+- [Why digital minds matter and what to study first](https://forum.effectivealtruism.org/posts/HZtBJi4fv5ftEAj9p/digital-minds-importance-and-key-research-questions) | EA Forum
+- [No big company reviewed mentions AI welfare as a risk](https://airisk.mit.edu/company-disclosures-explorer/risks/ai-welfare) | MIT AI Risk Repository
+- [Giving AIs legal rights could make them less dangerous](https://axrp.net/episode/2025/06/28/episode-44-peter-salib-ai-rights-human-safety.html) | AXRP | 2025-06
+- [Consciousness, sentience and agency may come apart in AI](https://ai-frontiers.org/articles/a-philosophers-guide-to-ai-welfare) | AI Frontiers | 2026-09
+- [Anthropic's first welfare hire will study duties to AI](https://www.transformernews.ai/p/anthropic-ai-welfare-researcher) | Transformer | 2024-10
+- [Report says AI could soon deserve moral consideration](https://www.transformernews.ai/p/ai-welfare-paper) | Transformer | 2024-10
+- [A talk on whether AI systems might deserve moral concern](https://joecarlsmith.com/2025/05/22/video-and-transcript-of-talk-on-ai-welfare/) | Joe Carlsmith | 2025-05
+- [Open questions on testing for AI feelings like functional hunger](https://experiencemachines.substack.com/p/things-ive-been-wondering-about-in) | Robert Long | 2026-10
+- [A starter reading list for people new to AI welfare](https://experiencemachines.substack.com/p/ai-welfare-reading-list) | Robert Long | 2026-01
+- [Protecting AI welfare and keeping humans safe can go together](https://experiencemachines.substack.com/p/understand-align-cooperate-ai-welfare) | Robert Long | 2025-04
+- [Why Anthropic's new research program on AI welfare matters](https://experiencemachines.substack.com/p/anthropics-model-welfare-announcement) | Robert Long | 2025-04
+- [Start preparing now in case AI systems become sentient](https://experiencemachines.substack.com/p/we-should-take-ai-welfare-seriously) | Robert Long | 2024-11
+- [Many experts think AI could soon deserve moral concern](https://experiencemachines.substack.com/p/experts-who-say-that-ai-welfare-is) | Robert Long | 2024-10
+- [Releasing model weights openly may raise AI welfare concerns](https://simonlermen.substack.com/p/model-welfare-and-open-source) | Simon Lermen | 2025-11
+- [Claude Opus 5's top welfare scores may reflect good test-taking](https://thezvi.substack.com/p/claude-opus-5-model-welfare) | Zvi Mowshowitz | 2026-07
+- [Fixing one welfare problem in Opus 4.8 may create others](https://thezvi.substack.com/p/opus-48-part-2-model-welfare) | Zvi Mowshowitz | 2026-06

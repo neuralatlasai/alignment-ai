@@ -1,0 +1,85 @@
+rank,name,kind,home
+1,Alignment Forum,community,https://www.alignmentforum.org
+2,LessWrong,community,https://www.lesswrong.com
+3,EA Forum,community,https://forum.effectivealtruism.org
+4,Berkeley AI Research Blog,university,https://bair.berkeley.edu
+5,Stanford AI Lab Blog,university,https://ai.stanford.edu
+6,Stanford CRFM,university,https://crfm.stanford.edu
+7,Stanford HAI,university,https://hai.stanford.edu
+8,Harvard Kempner Institute,university,https://kempnerinstitute.harvard.edu
+9,CMU Machine Learning Blog,university,https://blog.ml.cmu.edu
+10,MIT Algorithmic Alignment Group,university,https://algorithmicalignment.csail.mit.edu
+11,MIT AI Risk Repository,university,https://airisk.mit.edu
+12,MIT News,university,https://news.mit.edu
+13,Princeton Language and Intelligence,university,https://pli.princeton.edu
+14,Princeton CITP,university,https://blog.citp.princeton.edu
+15,NYU Alignment Research Group,university,https://wp.nyu.edu/arg
+16,NYU Center for Data Science,university,https://nyudatascience.medium.com
+17,Oxford Martin AI Governance Initiative,university,https://aigi.ox.ac.uk
+18,Oxford OATML,university,https://oatml.cs.ox.ac.uk
+19,Cambridge CSER,university,https://www.cser.ac.uk
+20,Leverhulme Centre for the Future of Intelligence,university,https://www.lcfi.ac.uk
+21,Schwartz Reisman Institute,university,https://srinstitute.utoronto.ca
+22,ETH SPY Lab,university,https://spylab.ai
+23,Bau Lab,university,https://baulab.info
+24,National Deep Inference Fabric,university,https://ndif.us
+25,UChicago XLab,university,https://xrisk.uchicago.edu
+26,Berkeley CLTC,university,https://cltc.berkeley.edu
+27,Berkeley RDI,university,https://rdi.berkeley.edu
+28,ICLR Blogposts,community,https://iclr-blogposts.github.io
+29,Distill,community,https://distill.pub
+30,The Gradient,community,https://thegradient.pub
+31,AXRP,community,https://axrp.net
+32,ML Safety Newsletter,community,https://newsletter.mlsafety.org
+33,AI Frontiers,community,https://ai-frontiers.org
+34,Transformer,community,https://www.transformernews.ai
+35,Paul Christiano,researcher,https://ai-alignment.com
+36,Jan Leike,researcher,https://aligned.substack.com
+37,Yoshua Bengio,researcher,https://yoshuabengio.org
+38,Dario Amodei,researcher,https://www.darioamodei.com
+39,Joe Carlsmith,researcher,https://joecarlsmith.com
+40,Jacob Steinhardt,researcher,https://bounded-regret.ghost.io
+41,Victoria Krakovna,researcher,https://vkrakovna.wordpress.com
+42,Neel Nanda,researcher,https://www.neelnanda.io
+43,Chris Olah,researcher,https://colah.github.io
+44,Lilian Weng,researcher,https://lilianweng.github.io
+45,Boaz Barak,researcher,https://windowsontheory.org
+46,Rohin Shah,researcher,https://rohinshah.com
+47,Sam Bowman,researcher,https://sleepinyourhat.github.io
+48,Ethan Perez,researcher,https://ethanperez.net
+49,Nicholas Carlini,researcher,https://nicholas.carlini.com
+50,Daniel Paleka,researcher,https://newsletter.danielpaleka.com
+51,Stephen Casper,researcher,https://stephencasper.com
+52,David Krueger,researcher,https://therealartificialintelligence.substack.com
+53,Tom Everitt,researcher,https://www.tomeveritt.se
+54,Andrew Critch,researcher,https://acritch.com
+55,Steven Byrnes,researcher,https://sjbyrnes.com
+56,Richard Ngo,researcher,https://www.mindthefuture.info
+57,Beren Millidge,researcher,https://www.beren.io
+58,Marius Hobbhahn,researcher,https://www.mariushobbhahn.com
+59,Adam Karvonen,researcher,https://adamkarvonen.github.io
+60,Jan Kulveit,researcher,https://boundedlyrational.substack.com
+61,John Schulman,researcher,http://joschu.net
+62,Nathan Lambert,researcher,https://www.interconnects.ai
+63,Ajeya Cotra,researcher,https://www.planned-obsolescence.org
+64,Holden Karnofsky,researcher,https://www.cold-takes.com
+65,Leopold Aschenbrenner,researcher,https://situational-awareness.ai
+66,Michael Nielsen,researcher,https://michaelnotebook.com
+67,Gwern Branwen,researcher,https://gwern.net
+68,Robert Long,researcher,https://experiencemachines.substack.com
+69,Eric Schwitzgebel,researcher,https://schwitzsplinters.blogspot.com
+70,Simon Lermen,researcher,https://simonlermen.substack.com
+71,Sebastian Raschka,researcher,https://magazine.sebastianraschka.com
+72,Simon Willison,researcher,https://simonwillison.net
+73,Zvi Mowshowitz,writer,https://thezvi.substack.com
+74,Scott Alexander,writer,https://www.astralcodexten.com
+75,Jack Clark,writer,https://importai.substack.com
+76,Miles Brundage,writer,https://milesbrundage.substack.com
+77,Helen Toner,writer,https://helentoner.substack.com
+78,Peter Wildeford,writer,https://blog.peterwildeford.com
+79,Dean Ball,writer,https://www.hyperdimensional.co
+80,Lennart Heim,writer,https://blog.heim.xyz
+81,Steve Newman,writer,https://secondthoughts.ai
+82,Garrison Lovely,writer,https://www.obsolete.pub
+83,Dwarkesh Patel,writer,https://www.dwarkesh.com
+84,Arvind Narayanan and Sayash Kapoor,writer,https://www.normaltech.ai

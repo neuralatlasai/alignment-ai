@@ -1,0 +1,23 @@
+{
+  "name": "alignment-ui",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "One-page interactive map of the links in ../alignment",
+  "scripts": {
+    "build": "node build.mjs",
+    "pages": "node pages.mjs",
+    "check": "tsc --noEmit && node --test tests/*.test.ts",
+    "look": "node tests/look.mjs",
+    "speed": "node tests/speed.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/anybody": "^6.0.2",
+    "@fontsource/zen-kaku-gothic-new": "^6.0.1",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "fontkit": "3.1.1",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}

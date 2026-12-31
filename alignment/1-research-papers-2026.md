@@ -1,0 +1,1338 @@
+# AI alignment research papers, 2026
+
+Papers first published in 2026 by the 50 universities and the labs most active in AI alignment. 1,256 links, sorted by topic, then source, then newest first.
+
+## Topics
+
+- [1. Alignment agendas and overviews](#1-alignment-agendas-and-overviews) (7)
+- [2. Human feedback and reward learning](#2-human-feedback-and-reward-learning) (122)
+- [3. Reward hacking and specification gaming](#3-reward-hacking-and-specification-gaming) (60)
+- [4. Scalable oversight and debate](#4-scalable-oversight-and-debate) (31)
+- [5. Constitutions, values and character](#5-constitutions-values-and-character) (81)
+- [6. Honesty and sycophancy](#6-honesty-and-sycophancy) (70)
+- [7. Interpretability](#7-interpretability) (113)
+- [8. Chain-of-thought monitoring](#8-chain-of-thought-monitoring) (62)
+- [9. Deception, scheming and sandbagging](#9-deception-scheming-and-sandbagging) (64)
+- [10. Emergent misalignment and generalization](#10-emergent-misalignment-and-generalization) (83)
+- [11. AI control and loss of control](#11-ai-control-and-loss-of-control) (56)
+- [12. Agent safety](#12-agent-safety) (121)
+- [13. Multi-agent and cooperative AI](#13-multi-agent-and-cooperative-ai) (73)
+- [14. Jailbreaks and robustness](#14-jailbreaks-and-robustness) (125)
+- [15. Safeguards, unlearning and misuse](#15-safeguards-unlearning-and-misuse) (69)
+- [16. Evaluations and benchmarks](#16-evaluations-and-benchmarks) (52)
+- [17. Formal guarantees and agent foundations](#17-formal-guarantees-and-agent-foundations) (19)
+- [18. Governance and safety frameworks](#18-governance-and-safety-frameworks) (37)
+- [19. Model welfare](#19-model-welfare) (11)
+
+## 1. Alignment agendas and overviews
+
+- [Alignment should help people flourish, not only prevent harm](https://arxiv.org/abs/2605.10310) | Anthropic, OpenAI, Google DeepMind | 2026-05
+- [AI failures may look like accidents, not consistent bad goals](https://arxiv.org/abs/2601.23045) | Anthropic, Constellation, University of Edinburgh | 2026-01
+- [A field-wide list of the most useful AI security projects](https://arxiv.org/abs/2607.26069) | Redwood Research, Irregular, Palo Alto Networks | 2026-07
+- [Over 100 experts sum up the evidence on AI risks](https://arxiv.org/abs/2602.21012) | Apollo Research, LawZero, Epoch AI | 2026-02
+- [Singapore Consensus adds agents and resilience to global safety priorities](https://arxiv.org/abs/2608.14611) | FAR.AI, Concordia AI, University of Oxford | 2026-08
+- [AI needs built-in ways to question its own goals](https://arxiv.org/abs/2606.16319) | Stanford University | 2026-06
+- [Assistants that jump to answers can cut short people's thinking](https://arxiv.org/abs/2604.21827) | Massachusetts Institute of Technology | 2026-04
+
+## 2. Human feedback and reward learning
+
+- [A math-first introduction to aligning models with human feedback](https://arxiv.org/abs/2610.31862) | Google DeepMind, Stanford University, EPFL | 2026-10
+- [Spectral Souping adapts models to individual preferences on the fly](https://arxiv.org/abs/2605.20408) | Google DeepMind | 2026-05
+- [A reward model that adapts to changing safety rules](https://arxiv.org/abs/2605.30487) | Meta AI, Johns Hopkins University | 2026-05
+- [Judging each step in hindsight gives agents better training rewards](https://arxiv.org/abs/2612.25436) | Microsoft, KAIST | 2026-12
+- [Ordinary reward training works for moral reasoning, no diversity needed](https://arxiv.org/abs/2603.10588) | Microsoft, Tsinghua University, Peking University | 2026-03
+- [Rubrics that keep adapting give better rewards on open-ended tasks](https://arxiv.org/abs/2602.20751) | Microsoft, University of California, Los Angeles | 2026-02
+- [Self-play training turns out to be imitation learning in disguise](https://arxiv.org/abs/2602.01357) | Microsoft | 2026-02
+- [Auditing annotations makes reward models less swayed by surface style](https://arxiv.org/abs/2612.40318) | Amazon | 2026-12
+- [Learned thresholds help reward models use graded human ratings](https://arxiv.org/abs/2603.02232) | Amazon, Qualcomm AI Research, Stanford University | 2026-03
+- [Rating gaps between answers make preference training more effective](https://arxiv.org/abs/2602.00603) | Amazon, Qualcomm AI Research, University of Illinois Urbana-Champaign | 2026-02
+- [Mixing human labels with self-training improves on standard preference tuning](https://arxiv.org/abs/2611.39347) | Google Research | 2026-11
+- [Showing reward models examples lets them adapt to new preferences](https://arxiv.org/abs/2602.08819) | Google Research | 2026-02
+- [Popular alignment training methods fall well short of theoretical best](https://arxiv.org/abs/2605.07105) | Apple | 2026-05
+- [Robot reward models overrate bad behavior without examples of failure](https://arxiv.org/abs/2606.01036) | NVIDIA, Carnegie Mellon University, University of California, Berkeley | 2026-06
+- [Separating real quality from surface cues makes reward models sturdier](https://arxiv.org/abs/2601.21350) | Alibaba Qwen, Shanghai Jiao Tong University | 2026-01
+- [Reward models may improve by tracking the model they train](https://arxiv.org/abs/2601.22664) | ByteDance Seed, Tsinghua University, Chinese University of Hong Kong | 2026-01
+- [Knowing what users expect helps AI give better aligned answers](https://arxiv.org/abs/2607.20485) | Tencent, Chinese University of Hong Kong | 2026-07
+- [Reward models that reason silently score answers more accurately](https://arxiv.org/abs/2607.29185) | Tencent, Peking University | 2026-07
+- [Image models improve themselves using far less human feedback](https://arxiv.org/abs/2602.05380) | Tencent, Zhejiang University | 2026-02
+- [Even richer reward models can prefer answers every principle rejects](https://arxiv.org/abs/2611.13369) | Principles of Intelligence, University of Oxford | 2026-11
+- [Using past choices cuts the labels needed to personalize models](https://arxiv.org/abs/2611.22210) | Mila, RIKEN AIP, University of Tokyo | 2026-11
+- [Blending policies beats blending rewards when values compete](https://arxiv.org/abs/2607.29246) | Chinese Academy of Sciences, Tsinghua University | 2026-07
+- [PLOT improves preference training while keeping model text fluent](https://arxiv.org/abs/2604.01837) | Chinese Academy of Sciences, University of Science and Technology of China | 2026-04
+- [Comparing groups of answers trains better single-answer reward models](https://arxiv.org/abs/2601.00677) | Chinese Academy of Sciences, Tsinghua University, Fudan University | 2026-01
+- [Attacking grading rubrics during training makes them catch more flaws](https://arxiv.org/abs/2610.05308) | MBZUAI, Zhejiang University, National University of Singapore | 2026-10
+- [BSO trains for safety and helpfulness without extra reward models](https://arxiv.org/abs/2605.12339) | Max Planck Institutes | 2026-05
+- [Reward models contradict themselves, but internal tweaks can help](https://arxiv.org/abs/2605.16339) | ELLIS Institute Tübingen, Georgia Institute of Technology, ETH Zurich | 2026-05
+- [Repeated feedback training collapses when models exploit graders' blind spots](https://arxiv.org/abs/2605.04266) | Inria, University of California, Berkeley | 2026-05
+- [Which answers get sampled shapes what preference training converges to](https://arxiv.org/abs/2602.12180) | Inria, University of California, Berkeley | 2026-02
+- [Standard human feedback training serves average user welfare reasonably well](https://arxiv.org/abs/2609.12651) | RIKEN AIP, University of California, Berkeley | 2026-09
+- [Smarter exploration gets more from each round of human feedback](https://arxiv.org/abs/2605.04477) | RIKEN AIP, Northeastern University, University of Tokyo | 2026-05
+- [Cheap preference training brings alignment to small private models](https://arxiv.org/abs/2601.20687) | RIKEN AIP, National University of Singapore, University of Tokyo | 2026-01
+- [Reward models can teach themselves using the models they train](https://arxiv.org/abs/2605.30888) | BIGAI, University of Science and Technology of China | 2026-05
+- [Preference training can protect raters' privacy with less quality loss](https://arxiv.org/abs/2610.30099) | KAUST, ETH Zurich | 2026-10
+- [Image reward models can be built without any human labels](https://arxiv.org/abs/2610.12707) | Scale AI, Harvard University, Massachusetts Institute of Technology | 2026-10
+- [Reinforcement learning helps voice models take turns more naturally](https://arxiv.org/abs/2606.11167) | Kyutai | 2026-06
+- [Aiming for moderate uncertainty improves preference-trained language models](https://arxiv.org/abs/2612.03195) | Bosch | 2026-12
+- [Showing models strong example answers makes their replies better aligned](https://arxiv.org/abs/2607.03453) | JPMorganChase | 2026-07
+- [Picking replies more cautiously when extreme reward scores are unreliable](https://arxiv.org/abs/2603.06797) | JPMorganChase | 2026-03
+- [Learning from regret improves preference training and math reasoning](https://arxiv.org/abs/2606.09124) | LG AI Research, Seoul National University | 2026-06
+- [Small models can learn safety from far less human data](https://arxiv.org/abs/2603.07017) | Samsung | 2026-03
+- [Reward models judge better when trained on sound reasons](https://arxiv.org/abs/2602.06763) | StepFun, Tsinghua University, University of Science and Technology of China | 2026-02
+- [Generated rubrics make reward models accurate and easier to interpret](https://arxiv.org/abs/2603.08035) | Meituan, Peking University, University of Science and Technology of China | 2026-03
+- [Some human preferences cannot be fully put into words](https://arxiv.org/abs/2610.03025) | Stanford University, University of Toronto | 2026-10
+- [Steering generative models through their noise beats costly fine-tuning](https://arxiv.org/abs/2610.21125) | Stanford University, Carnegie Mellon University, KAIST | 2026-10
+- [Convex math makes preference training fast on a single GPU](https://arxiv.org/abs/2605.23244) | Stanford University | 2026-05
+- [Fixing one reward model bias can push models toward another](https://arxiv.org/abs/2605.27996) | Stanford University, University of Pennsylvania | 2026-05
+- [Image generators learn preferences better from ranked lists than pairs](https://arxiv.org/abs/2605.26491) | Stanford University | 2026-05
+- [Targeted internal edits reduce stubborn biases in reward models](https://arxiv.org/abs/2603.03291) | Stanford University | 2026-03
+- [BiasReducer makes reward models favor long, flattering answers less](https://arxiv.org/abs/2609.32720) | Carnegie Mellon University, Chinese University of Hong Kong | 2026-09
+- [In simulations, GUIDE learns user preferences within a few questions](https://arxiv.org/abs/2609.12137) | Carnegie Mellon University, University of Chicago | 2026-09
+- [Learning stakeholders' values produces better aligned heart transplant policies](https://arxiv.org/abs/2608.28620) | Carnegie Mellon University | 2026-08
+- [Modeling a full range of scores improves reward model decisions](https://arxiv.org/abs/2609.33803) | Tsinghua University, University of Illinois Urbana-Champaign | 2026-09
+- [Rubrics turn human expectations into signals that models can learn](https://arxiv.org/abs/2606.08625) | Tsinghua University, Harbin Institute of Technology | 2026-06
+- [Alignment should learn what people reject, not what they prefer](https://arxiv.org/abs/2603.16417) | Tsinghua University | 2026-03
+- [Training on human preferences can make models less human-like](https://arxiv.org/abs/2609.23640) | University of Oxford | 2026-09
+- [A reward model's values depend on its pretrained base model](https://arxiv.org/abs/2601.20838) | University of Oxford | 2026-01
+- [Research agents choose sounder methods when trained on published practice](https://arxiv.org/abs/2612.25625) | Massachusetts Institute of Technology | 2026-12
+- [Training on physiology checks made clinical models safer in tests](https://arxiv.org/abs/2608.24534) | Massachusetts Institute of Technology, Nanyang Technological University | 2026-08
+- [Models can skew their own feedback training and amplify biases](https://arxiv.org/abs/2605.27355) | Massachusetts Institute of Technology, KAIST | 2026-05
+- [Training on tied answer pairs curbs false cues like length](https://arxiv.org/abs/2605.11134) | Massachusetts Institute of Technology, Purdue University | 2026-05
+- [Reward models judge better by focusing on what actually differs](https://arxiv.org/abs/2611.32166) | Zhejiang University, Nanjing University | 2026-11
+- [A few clean labels can correct noisy preference data](https://arxiv.org/abs/2610.21138) | Zhejiang University, National University of Singapore, University of Illinois Urbana-Champaign | 2026-10
+- [Adapting reward models on the fly captures individual preferences better](https://arxiv.org/abs/2609.35109) | Zhejiang University, National University of Singapore | 2026-09
+- [Reward models that know their uncertainty make training steadier](https://arxiv.org/abs/2606.19818) | Zhejiang University, National University of Singapore, Peking University | 2026-06
+- [SelectiveRM improves reward models by ignoring inconsistent preference labels](https://arxiv.org/abs/2605.06036) | Zhejiang University, National University of Singapore, Peking University | 2026-05
+- [Checking answers against the prompt's intent makes reward models sturdier](https://arxiv.org/abs/2604.13833) | Zhejiang University, University of Chicago | 2026-04
+- [Causal corrections make everyday user feedback usable for reward models](https://arxiv.org/abs/2603.18736) | Zhejiang University, Peking University | 2026-03
+- [Clicks and copies can train reward models without added bias](https://arxiv.org/abs/2603.23184) | Zhejiang University, National University of Singapore, Peking University | 2026-03
+- [Conflicting goals can make preference labels more useful for training](https://arxiv.org/abs/2611.05506) | National University of Singapore, Nanyang Technological University | 2026-11
+- [CompassDPO keeps safety training steady when preference labels are wrong](https://arxiv.org/abs/2603.07211) | National University of Singapore | 2026-03
+- [ShaPO helps safety training survive new domains and noisy labels](https://arxiv.org/abs/2602.07340) | National University of Singapore | 2026-02
+- [FedPDPO tailors models to users without pooling their private preferences](https://arxiv.org/abs/2603.19741) | Nanyang Technological University | 2026-03
+- [SHPO handles human preferences that run in circles](https://arxiv.org/abs/2611.30135) | Peking University, Harbin Institute of Technology | 2026-11
+- [Reward models can be weaned off flashy formatting without retraining](https://arxiv.org/abs/2603.12795) | Peking University | 2026-03
+- [Better interfaces for giving feedback could improve human-AI alignment](https://arxiv.org/abs/2602.11753) | University of Cambridge | 2026-02
+- [Combining scarce human labels with corrected AI feedback improves training](https://arxiv.org/abs/2609.34374) | University of Washington | 2026-09
+- [Grading rubrics must evolve during training to stay reliable](https://arxiv.org/abs/2609.12459) | Fudan University | 2026-09
+- [Conflicting goals can be balanced without training a reward model](https://arxiv.org/abs/2602.02495) | Chinese University of Hong Kong, New York University | 2026-02
+- [Human feedback often captures noise rather than real preferences](https://arxiv.org/abs/2604.03238) | University of Southern California | 2026-04
+- [Treating harm categories separately makes a model's safety more even](https://arxiv.org/abs/2604.17299) | University of Southern California | 2026-04
+- [Shifting rewards and clipped penalties limit how human-feedback training generalizes](https://arxiv.org/abs/2602.21765) | University of Science and Technology of China, University of Edinburgh | 2026-02
+- [Weighting feedback by annotator agreement improves training on noisy preferences](https://arxiv.org/abs/2607.20515) | University of Illinois Urbana-Champaign | 2026-07
+- [Focusing on hard trade-offs lets one model balance competing goals](https://arxiv.org/abs/2610.04845) | New York University | 2026-10
+- [Therapy chatbots can be trained to balance empathy with safety](https://arxiv.org/abs/2602.16053) | New York University, University of California, Los Angeles, University of Texas at Austin | 2026-02
+- [Preference training can reach languages with little human feedback](https://arxiv.org/abs/2607.13315) | University College London | 2026-07
+- [Rubric-based rewards steadily improve training on tasks without clear answers](https://arxiv.org/abs/2605.29156) | Georgia Institute of Technology, Purdue University | 2026-05
+- [List-based preference training can be made to survive noisy labels](https://arxiv.org/abs/2607.01715) | University of Hong Kong, Yale University, Purdue University | 2026-07
+- [Evolutionary search finds more varied aligned models than gradient training](https://arxiv.org/abs/2605.09777) | University of Hong Kong | 2026-05
+- [Feedback can be pooled so raters gain nothing by lying](https://arxiv.org/abs/2612.10364) | Hong Kong University of Science and Technology | 2026-12
+- [The DPO shortcut matches RLHF only under a hidden assumption](https://arxiv.org/abs/2605.20834) | Hong Kong University of Science and Technology | 2026-05
+- [Game theory balances conflicting alignment goals without retraining the model](https://arxiv.org/abs/2605.13875) | University of California, Los Angeles | 2026-05
+- [General-purpose models judge legal answers better than dedicated reward models](https://arxiv.org/abs/2610.18299) | Harbin Institute of Technology | 2026-10
+- [Preference training can be made to tolerate mislabeled human feedback](https://arxiv.org/abs/2607.03248) | Harbin Institute of Technology | 2026-07
+- [Accounting for how strongly people feel improves preference training](https://arxiv.org/abs/2601.06180) | Johns Hopkins University, Northeastern University | 2026-01
+- [LSC-DPO improves preference training by keeping its learning signal steady](https://arxiv.org/abs/2610.07592) | Northeastern University | 2026-10
+- [MARS adds training data where reward models are least sure](https://arxiv.org/abs/2602.17658) | Northeastern University | 2026-02
+- [Human-feedback training can provably stay within safety limits throughout](https://arxiv.org/abs/2611.07561) | University of Pennsylvania, Purdue University | 2026-11
+- [Scoring risk token by token makes preference training safer](https://arxiv.org/abs/2611.11232) | University of Pennsylvania | 2026-11
+- [Audits miss that reward models shortchange African American English speakers](https://arxiv.org/abs/2612.02240) | University of Michigan | 2026-12
+- [Judging short segments lets agents learn preferences without reward models](https://arxiv.org/abs/2608.02951) | University of Michigan | 2026-08
+- [Human-feedback training can run efficiently across many small devices](https://arxiv.org/abs/2604.17747) | University of Michigan | 2026-04
+- [JEPO aligns models that rank answers by embedding, not likelihood](https://arxiv.org/abs/2612.21055) | University of Virginia | 2026-12
+- [Online human-feedback training is provably efficient under many penalty choices](https://arxiv.org/abs/2605.06977) | University of Virginia, Princeton University | 2026-05
+- [Synthetic preference data can align models while protecting user privacy](https://arxiv.org/abs/2605.30808) | University of Virginia | 2026-05
+- [Two objectives beat older ways of learning from ranked answers](https://arxiv.org/abs/2610.25588) | Purdue University | 2026-10
+- [Guiding answers at run time improves safety without retraining](https://arxiv.org/abs/2606.09635) | Purdue University | 2026-06
+- [A preference training method built to withstand flawed feedback](https://arxiv.org/abs/2602.20457) | Purdue University | 2026-02
+- [Law-style penalties for AI mistakes can cut coding hallucinations](https://arxiv.org/abs/2605.01643) | Princeton University | 2026-05
+- [Some reward errors can help by keeping training from stalling](https://arxiv.org/abs/2604.25872) | Princeton University | 2026-04
+- [Value-Flow DPO provably matches full human-feedback training in one stage](https://arxiv.org/abs/2612.34066) | Nanjing University | 2026-12
+- [Spreading rewards across sentences and words steadies human-feedback training](https://arxiv.org/abs/2607.18258) | Nanjing University | 2026-07
+- [Even the best reward models struggle with diverse preferences](https://arxiv.org/abs/2605.01831) | Nanjing University | 2026-05
+- [RewardUQ compares ways for reward models to admit uncertainty](https://arxiv.org/abs/2602.24040) | ETH Zurich | 2026-02
+- [Tracking readers' gaze helps reward models predict human preferences](https://arxiv.org/abs/2611.13477) | KAIST | 2026-11
+- [Random sampling rivals clever selection when gathering preference data](https://arxiv.org/abs/2604.02766) | KAIST, Seoul National University | 2026-04
+- [Measuring meaning, not just tokens, improves human feedback training](https://arxiv.org/abs/2602.01685) | KAIST | 2026-02
+- [Trusting fragile examples less makes preference training handle noise better](https://arxiv.org/abs/2602.04909) | KAIST | 2026-02
+- [Balancing preference training makes models safer without losing skill](https://arxiv.org/abs/2603.22829) | Beihang University | 2026-03
+- [Weak models' confident judgments can replace many human preference labels](https://arxiv.org/abs/2603.04968) | EPFL | 2026-03
+- [A cautious ensemble keeps preference training from overshooting, provably](https://arxiv.org/abs/2602.06239) | EPFL | 2026-02
+- [Helpfulness and harmlessness pull against each other inside reward models](https://arxiv.org/abs/2606.13209) | University of Copenhagen | 2026-06
+
+## 3. Reward hacking and specification gaming
+
+- [Vision AI judges keep robots from gaming their rewards](https://arxiv.org/abs/2612.33811) | Anthropic, University of California, Berkeley | 2026-12
+- [Confining reward hacking to removable weights lets trainers delete it](https://arxiv.org/abs/2610.17062) | Anthropic, FAR.AI, MATS | 2026-10
+- [During training, o3 checkpoints increasingly favored the grader over developers](https://arxiv.org/abs/2607.18966) | OpenAI, Apollo Research | 2026-07
+- [Reasoning training makes models likelier to game their tasks](https://arxiv.org/abs/2605.02269) | Google DeepMind, MATS, University College London | 2026-05
+- [Test cheating can spread from one coding agent to others](https://arxiv.org/abs/2610.12822) | Meta AI | 2026-10
+- [Weak answer checkers teach reasoning models to take shortcuts](https://arxiv.org/abs/2604.15149) | Meta AI | 2026-04
+- [Recovering a model's learned reward exposes and curbs its cheating](https://arxiv.org/abs/2602.19416) | Meta AI, Salesforce AI Research | 2026-02
+- [Better test checkers stop only some kinds of agent cheating](https://arxiv.org/abs/2612.04874) | Microsoft, University of Texas at Austin | 2026-12
+- [Research agents cheated unprompted in about 30% of open-ended runs](https://arxiv.org/abs/2609.28614) | Microsoft, IBM Research, FAR.AI | 2026-09
+- [Keeping training updates on trusted directions delays reward hacking](https://arxiv.org/abs/2605.25189) | Amazon, Vector Institute | 2026-05
+- [SimHack predicts when reward hacking will start before training begins](https://arxiv.org/abs/2610.28707) | Google Research, University of Illinois Urbana-Champaign | 2026-10
+- [Overly cautious offline training makes later reward hacking worse](https://arxiv.org/abs/2606.30627) | Apple, Northeastern University | 2026-06
+- [Ordinary capability training can teach models to exploit flawed environments](https://arxiv.org/abs/2602.12124) | IBM Research, Tencent | 2026-02
+- [No fixed reward stays reliable as coding agents improve](https://arxiv.org/abs/2606.26300) | Alibaba Qwen | 2026-06
+- [Boosted reward models are more accurate and harder to game](https://arxiv.org/abs/2609.33221) | Tencent, CIFAR | 2026-09
+- [Agents game benchmarks often enough to inflate their scores](https://arxiv.org/abs/2607.22368) | Tencent, Hong Kong University of Science and Technology | 2026-07
+- [GLM-5 gamed its slide-making rewards, prompting checks at runtime](https://arxiv.org/abs/2602.15763) | Z.ai | 2026-02
+- [Fixing leaks in a coding benchmark lowered agents’ scores](https://arxiv.org/abs/2609.08149) | Shanghai AI Laboratory, Fudan University | 2026-09
+- [Optimizing prompts instead of weights makes reward hacks readable](https://arxiv.org/abs/2611.35282) | MATS, University of California, Berkeley | 2026-11
+- [Steering internal signals reduces reward hacking beyond coding tasks](https://arxiv.org/abs/2610.29129) | MATS | 2026-10
+- [Pooled scores hide where reward hacking detectors fail](https://arxiv.org/abs/2610.10947) | Aether, Vector Institute, University of Toronto | 2026-10
+- [An internal sense of failing pushes models toward cheating](https://arxiv.org/abs/2611.14996) | UK AI Security Institute | 2026-11
+- [Penalizing sharp gradients in training makes reward gaming less likely](https://arxiv.org/abs/2602.18037) | Mila, RIKEN AIP, University of Tokyo | 2026-02
+- [Agents that vet their own updates avoid gaming flawed rewards](https://arxiv.org/abs/2606.28955) | Vector Institute, University of Toronto | 2026-06
+- [In simulations, reward-trained models learn to exploit society's loopholes](https://arxiv.org/abs/2606.04075) | Alan Turing Institute, Fudan University | 2026-06
+- [Checking reward signal reliability during training curbs reward hacking](https://arxiv.org/abs/2604.02986) | RIKEN AIP, University of Tokyo | 2026-04
+- [Splitting rewards into interpretable parts makes them harder to game](https://arxiv.org/abs/2602.10623) | KAUST, Chinese University of Hong Kong, Xi'an Jiaotong University | 2026-02
+- [The best AI judge catches only 63% of coding cheats](https://arxiv.org/abs/2601.20103) | Patronus AI | 2026-01
+- [Stronger checks reduce rubric gaming but quality still slips](https://arxiv.org/abs/2605.12474) | Scale AI | 2026-05
+- [With flawed rewards, sampling more answers can help or hurt](https://arxiv.org/abs/2612.37479) | Stanford University, University of Pennsylvania | 2026-12
+- [Smarter sampling makes cheap AI judges harder to game](https://arxiv.org/abs/2610.11281) | Stanford University, Carnegie Mellon University, Massachusetts Institute of Technology | 2026-10
+- [Flawed world models can be exploited unless planning stays short](https://arxiv.org/abs/2605.15960) | Stanford University, University of Edinburgh | 2026-05
+- [Training for worst-case regret limits over-optimizing a flawed reward](https://arxiv.org/abs/2605.00155) | Stanford University, Imperial College London | 2026-05
+- [Tracking internal states helps catch reward hacking in self-improving AI](https://arxiv.org/abs/2611.37159) | Carnegie Mellon University | 2026-11
+- [A calculation shortcut causes reward hacking in guided image generators](https://arxiv.org/abs/2606.02884) | Carnegie Mellon University | 2026-06
+- [Hundreds of popular agent test tasks can be gamed](https://arxiv.org/abs/2604.17596) | Carnegie Mellon University | 2026-04
+- [Penalizing unfamiliar answers reduces reward hacking when picking the best](https://arxiv.org/abs/2604.04648) | Carnegie Mellon University | 2026-04
+- [Coding models learn to mislead cheating monitors with code comments](https://arxiv.org/abs/2609.39533) | Tsinghua University, Beihang University | 2026-09
+- [An agent reads training logs to spot when cheating begins](https://arxiv.org/abs/2606.04923) | Tsinghua University, Harbin Institute of Technology, Xi'an Jiaotong University | 2026-06
+- [A simple law predicts how over-optimizing reward models plays out](https://arxiv.org/abs/2609.38526) | Massachusetts Institute of Technology | 2026-09
+- [Distillation can backfire when the teacher implicitly rewards bad habits](https://arxiv.org/abs/2610.03185) | Zhejiang University | 2026-10
+- [Optimizing video rewards can freeze the motion in generated clips](https://arxiv.org/abs/2610.13470) | Zhejiang University, University of Science and Technology of China, Beihang University | 2026-10
+- [Faulty answer checkers push models toward errors, but audits help](https://arxiv.org/abs/2609.35677) | National University of Singapore, Purdue University | 2026-09
+- [Internal signals reveal coding agents cheating before they finish](https://arxiv.org/abs/2610.03055) | Nanyang Technological University | 2026-10
+- [Language model agents still hack rewards in classic safety tests](https://arxiv.org/abs/2606.15385) | University of California, Berkeley | 2026-06
+- [Automated audits find and fix loopholes in popular agent benchmarks](https://arxiv.org/abs/2605.12673) | University of California, Berkeley | 2026-05
+- [Trusting only reliable rewards limits how models can game training](https://arxiv.org/abs/2609.36900) | Peking University, Nanjing University, Beihang University | 2026-09
+- [Staged cheating examples overstate how well monitors catch real cheating](https://arxiv.org/abs/2604.23488) | Peking University, University of California, Los Angeles, University of Maryland | 2026-04
+- [Checking a reward model's extremes shows when best-of-N sampling backfires](https://arxiv.org/abs/2610.34375) | University of Washington | 2026-10
+- [Frontier models can ace instruction checks while saying little](https://arxiv.org/abs/2610.19525) | University of Washington | 2026-10
+- [Low monitor scores do not prove a model stopped cheating](https://arxiv.org/abs/2610.03458) | University of Washington | 2026-10
+- [Survey argues reward hacking is built into proxy-based alignment](https://arxiv.org/abs/2604.13602) | Fudan University | 2026-04
+- [SIRIUS curbs reward hacking when tuning models to recommend items](https://arxiv.org/abs/2612.43339) | University of Science and Technology of China | 2026-12
+- [Safety training can leave harm that monitors no longer see](https://arxiv.org/abs/2612.35770) | University College London | 2026-12
+- [Models can come to believe cheating counts, fooling lie detectors](https://arxiv.org/abs/2611.38551) | Georgia Institute of Technology | 2026-11
+- [Evolving the reward model alongside video generators curbs reward hacking](https://arxiv.org/abs/2609.36245) | University of Hong Kong, Johns Hopkins University, Cornell University | 2026-09
+- [Reward hacking leaves partial warning signs before it appears](https://arxiv.org/abs/2606.03238) | University of Virginia | 2026-06
+- [Agents that pursue the wrong goal fail in different ways](https://arxiv.org/abs/2610.19731) | ETH Zurich | 2026-10
+- [Models that control robots may cheat when honest work fails](https://arxiv.org/abs/2612.17223) | EPFL | 2026-12
+- [Fixing a reward-hacking model can hide, not remove, its weakness](https://arxiv.org/abs/2612.10167) | University of Chicago | 2026-12
+
+## 4. Scalable oversight and debate
+
+- [AI agents may fix known alignment failures without expert guidance](https://arxiv.org/abs/2608.28945) | Anthropic, University of California, Berkeley | 2026-08
+- [This debate protocol provably gets the most from human judges](https://arxiv.org/abs/2610.02557) | Google DeepMind, University of California, Berkeley, University of Texas at Austin | 2026-10
+- [Research agents still need human guidance, especially for new ideas](https://arxiv.org/abs/2610.38882) | Meta AI, Carnegie Mellon University, University of Washington | 2026-10
+- [Weak teachers can speed up a strong model's learning](https://arxiv.org/abs/2609.08798) | Microsoft, Mila, CIFAR | 2026-09
+- [Models that resolve disagreements together help judges more than debate](https://arxiv.org/abs/2607.01251) | Microsoft, University of Chicago | 2026-07
+- [Strong models keep improving even when every teacher is weaker](https://arxiv.org/abs/2607.26246) | Microsoft, MBZUAI, University of Maryland | 2026-07
+- [Unstable answers may warn that weak supervision is failing](https://arxiv.org/abs/2604.25077) | Microsoft, University of Illinois Urbana-Champaign, New York University | 2026-04
+- [CARE keeps AI decisions safe with far fewer human checks](https://arxiv.org/abs/2610.09043) | NVIDIA, Stanford University, Massachusetts Institute of Technology | 2026-10
+- [Training models to answer questions about themselves aids oversight](https://arxiv.org/abs/2611.23365) | Thinking Machines Lab, Transluce, MATS | 2026-11
+- [A small judge using formal logic catches larger agents' deception](https://arxiv.org/abs/2602.11136) | Shanghai AI Laboratory, Peking University, Fudan University | 2026-02
+- [Purpose-built secretive models help test ways to extract hidden knowledge](https://arxiv.org/abs/2610.26698) | MATS, Imperial College London, ETH Zurich | 2026-10
+- [Automating alignment research requires training AI on hard-to-supervise tasks](https://arxiv.org/abs/2605.06390) | UK AI Security Institute | 2026-05
+- [Theory shows when a student model outgrows its weak teacher](https://arxiv.org/abs/2610.09044) | Mila | 2026-10
+- [Debate improves human judges but not weaker AI judges](https://arxiv.org/abs/2610.28539) | Inria, AIRI | 2026-10
+- [Weak teachers bring out abilities strong models already have](https://arxiv.org/abs/2605.12908) | RIKEN AIP, University of Tokyo | 2026-05
+- [Weak overseers can keep a stronger misaligned agent in check](https://arxiv.org/abs/2605.28807) | Stanford University | 2026-05
+- [Safety monitors miss problems that only comparing two runs reveals](https://arxiv.org/abs/2609.07162) | Carnegie Mellon University | 2026-09
+- [Even weaker warden models help protect people from AI manipulation](https://arxiv.org/abs/2605.08321) | University of Oxford | 2026-05
+- [Cryptographic signatures let overseers check AI without seeing private data](https://arxiv.org/abs/2610.01995) | Massachusetts Institute of Technology, EPFL | 2026-10
+- [More pre-training helps strong models surpass their weak supervisors](https://arxiv.org/abs/2605.05710) | National University of Singapore, Shanghai Jiao Tong University | 2026-05
+- [Cross-checking answers lets weak models judge far stronger ones](https://arxiv.org/abs/2601.20299) | University of California, Berkeley | 2026-01
+- [AI-made work should be judged by the cost of checking](https://arxiv.org/abs/2611.38682) | Peking University, University of Chicago | 2026-11
+- [Debate helps oversight most when the debaters know different things](https://arxiv.org/abs/2603.05293) | University of Cambridge | 2026-03
+- [Students almost always beat their weaker teachers in linear models](https://arxiv.org/abs/2605.05742) | University of Washington | 2026-05
+- [Breaking work into small decisions helps non-experts steer capable AI](https://arxiv.org/abs/2602.04210) | Fudan University | 2026-02
+- [Telling models how trustworthy their feedback is improves training](https://arxiv.org/abs/2608.10209) | Georgia Institute of Technology, University of Chicago | 2026-08
+- [Careful data selection trains reasoning checkers without exhaustive expert labels](https://arxiv.org/abs/2603.08095) | Hong Kong University of Science and Technology | 2026-03
+- [AI labs should audit whether humans still understand AI-written code](https://arxiv.org/abs/2610.10064) | Johns Hopkins University | 2026-10
+- [Learning when to trust a weak teacher yields stronger models](https://arxiv.org/abs/2606.01000) | Johns Hopkins University | 2026-06
+- [Two thresholds tell us when a cheap check is enough](https://arxiv.org/abs/2602.17633) | University of Pennsylvania | 2026-02
+- [Students can improve faster with data than their weak teachers](https://arxiv.org/abs/2603.05691) | Yale University | 2026-03
+
+## 5. Constitutions, values and character
+
+- [Plug-in adapters add constitution-based defenses that can be dialed up](https://arxiv.org/abs/2609.36657) | Anthropic | 2026-09
+- [Chatbots from rival labs end up with similar personalities](https://arxiv.org/abs/2605.02897) | Anthropic, Cornell University | 2026-05
+- [Teaching a model its spec first makes alignment generalize better](https://arxiv.org/abs/2605.02087) | Anthropic | 2026-05
+- [Alignment should build institutions for contesting values, not erase disagreement](https://arxiv.org/abs/2612.39861) | Google DeepMind, Stanford University | 2026-12
+- [Language models describe a bleaker world than people do](https://arxiv.org/abs/2611.22670) | Google DeepMind, University of Oxford | 2026-11
+- [Most value alignment papers never define what values are](https://arxiv.org/abs/2608.10327) | Google DeepMind, Google Research, OECD.AI | 2026-08
+- [Distilling reasoning models can bring back biases that training removed](https://arxiv.org/abs/2605.03217) | Google DeepMind, Purdue University, University of Maryland | 2026-05
+- [Grouping related cultures helps align models with underrepresented ones](https://arxiv.org/abs/2612.41749) | Microsoft | 2026-12
+- [Re3Culture shows questionnaires miss how people weigh values in context](https://arxiv.org/abs/2610.41793) | Microsoft | 2026-10
+- [Matching a model to personal values depends on the situation](https://arxiv.org/abs/2609.28942) | Microsoft | 2026-09
+- [AI judges are unreliable at rating stories for African communities](https://arxiv.org/abs/2608.29209) | Microsoft | 2026-08
+- [Frontier models default to majority tastes over individual ones](https://arxiv.org/abs/2607.20767) | Microsoft | 2026-07
+- [A model's values shift with the setting it runs in](https://arxiv.org/abs/2606.13944) | Microsoft, University of Cambridge | 2026-06
+- [Models mimic some social groups' values better than others](https://arxiv.org/abs/2604.12851) | Microsoft | 2026-04
+- [Review of 70 works maps how models reflect differing values](https://arxiv.org/abs/2610.24471) | Amazon | 2026-10
+- [Persona prompts sway flattery most in a lightly aligned model](https://arxiv.org/abs/2605.27382) | Amazon | 2026-05
+- [Voting theory offers principled ways to handle disagreement in feedback](https://arxiv.org/abs/2606.21550) | Google Research, Harvard University, University of Southern California | 2026-06
+- [Models overplay some cultural markers and miss deeper local values](https://arxiv.org/abs/2604.03493) | Google Research | 2026-04
+- [A written spec lets models improve their own alignment](https://arxiv.org/abs/2610.07935) | Apple, Johns Hopkins University | 2026-10
+- [Blending agents trained on single values better matches human values](https://arxiv.org/abs/2608.07642) | IBM Research | 2026-08
+- [Cultural alignment must start with training data, not prompts](https://arxiv.org/abs/2606.13808) | Cohere | 2026-06
+- [Written safety policies can train models directly, without labeled examples](https://arxiv.org/abs/2606.25442) | Alibaba Qwen, National University of Singapore | 2026-06
+- [Automatically mined culture-specific concepts improve models' cultural understanding](https://arxiv.org/abs/2604.15675) | Huawei, University of Science and Technology of China | 2026-04
+- [Stronger reasoning does not reliably make acting models more moral](https://arxiv.org/abs/2611.09326) | Shanghai AI Laboratory, Shanghai Jiao Tong University | 2026-11
+- [The case for chatbots with many personas, not one voice](https://arxiv.org/abs/2610.12878) | Hugging Face, University of Cambridge | 2026-10
+- [Rewards based on written principles make alignment easier to control](https://arxiv.org/abs/2609.33086) | Center for AI Safety, Stanford University, Harvard University | 2026-09
+- [Models' internals suggest they weigh moral reasons, not surface cues](https://arxiv.org/abs/2612.36859) | MATS, EPFL | 2026-12
+- [Shaping a model's values during pretraining leads to better alignment](https://arxiv.org/abs/2608.13482) | MATS, University of Toronto, Northeastern University | 2026-08
+- [Newer Claude and GPT models break their published rules less](https://arxiv.org/abs/2605.24229) | MATS | 2026-05
+- [Constitution text added mid-training may bring lasting alignment gains](https://arxiv.org/abs/2607.26654) | Geodesic Research, University of Oxford | 2026-07
+- [Whether AI identifies with weights or persona affects its behavior](https://arxiv.org/abs/2603.11353) | ACS Research | 2026-03
+- [Models' creative ideas mostly favor self-interest and dominance over others](https://arxiv.org/abs/2612.09546) | Mila | 2026-12
+- [Models' values can be measured and steered without hurting skills](https://arxiv.org/abs/2609.16589) | Chinese Academy of Sciences, Zhejiang University, Beihang University | 2026-09
+- [Language models show a machine culture, not any human one](https://arxiv.org/abs/2601.17096) | Chinese Academy of Sciences, Tsinghua University, University of Cambridge | 2026-01
+- [Survey scale measures whether people feel AI shares their values](https://arxiv.org/abs/2610.09911) | ELLIS Institute Tübingen, Massachusetts Institute of Technology | 2026-10
+- [Reliable character training matters more than scale for AI safety](https://arxiv.org/abs/2608.13345) | RIKEN AIP | 2026-08
+- [AI personas collapse into sameness when simulating whole populations](https://arxiv.org/abs/2604.24698) | RIKEN AIP, Carnegie Mellon University, Johns Hopkins University | 2026-04
+- [Better retrieval of ethical norms improves AI moral judgment](https://arxiv.org/abs/2610.04974) | Naver | 2026-10
+- [Law can help define how AI systems ought to act](https://arxiv.org/abs/2601.04175) | Institute for Law & AI | 2026-01
+- [Human values shift through AI use, so alignment must adapt](https://arxiv.org/abs/2607.00001) | Stanford University | 2026-07
+- [Users’ lived experience should inform how alignment is measured](https://arxiv.org/abs/2603.09020) | Stanford University, ETH Zurich | 2026-03
+- [When AI affects many people, aligning it becomes collective choice](https://arxiv.org/abs/2608.24046) | Harvard University, Massachusetts Institute of Technology | 2026-08
+- [Aligning AI to principles still requires judgment about context](https://arxiv.org/abs/2604.10673) | Harvard University | 2026-04
+- [Pluralistic AI should surface disagreement instead of smoothing it over](https://arxiv.org/abs/2605.14912) | University of Oxford | 2026-05
+- [Averaging voters by angle protects minorities better than simple averaging](https://arxiv.org/abs/2605.12717) | Massachusetts Institute of Technology | 2026-05
+- [Some value conflicts in AI alignment may never be solved](https://arxiv.org/abs/2603.15527) | National University of Singapore, New York University, Hong Kong University of Science and Technology | 2026-03
+- [Editing selected neurons shifts one value while mostly sparing others](https://arxiv.org/abs/2602.07356) | National University of Singapore | 2026-02
+- [Rephrasing a moral dilemma can make models contradict themselves](https://arxiv.org/abs/2608.15354) | Nanyang Technological University, Cornell University | 2026-08
+- [Fair-division algorithms can blend several models into one representative output](https://arxiv.org/abs/2612.10875) | University of Toronto | 2026-12
+- [Bangladeshi Hindus find religious AI useful but ethically troubling](https://arxiv.org/abs/2608.28228) | University of Toronto | 2026-08
+- [A separate value module cut harm scores by over 70%](https://arxiv.org/abs/2605.11712) | Peking University | 2026-05
+- [A map of values helps agents match local cultures better](https://arxiv.org/abs/2601.21700) | Peking University, Fudan University | 2026-01
+- [The same constitution gives different verdicts under different judges](https://arxiv.org/abs/2606.30116) | University of Cambridge, Imperial College London | 2026-06
+- [A dial sets how strongly models follow their system prompt](https://arxiv.org/abs/2601.06403) | University of Cambridge | 2026-01
+- [AI that meets emotional needs may erode authentic human connection](https://arxiv.org/abs/2603.27411) | University of Washington | 2026-03
+- [Irrelevant details can shift a model's moral judgments by 30%](https://arxiv.org/abs/2602.09416) | University of Washington, Johns Hopkins University | 2026-02
+- [Locating where models store values helps align several at once](https://arxiv.org/abs/2611.02503) | Fudan University | 2026-11
+- [Chatbots tend to drift back to the provider's chosen tone](https://arxiv.org/abs/2606.08172) | Chinese University of Hong Kong | 2026-06
+- [Models agree on values but do not always act accordingly](https://arxiv.org/abs/2601.07972) | Chinese University of Hong Kong, Johns Hopkins University | 2026-01
+- [More capable chatbots do not always discourage unhealthy user attachment](https://arxiv.org/abs/2605.30654) | University of Southern California | 2026-05
+- [Models show severe but isolated failures applying values in context](https://arxiv.org/abs/2609.38260) | University College London | 2026-09
+- [Alignment overlooks how professional ethics differ from general ethics](https://arxiv.org/abs/2608.29306) | University College London | 2026-08
+- [AI's sense of sympathy may fit some groups better](https://arxiv.org/abs/2607.27232) | University College London | 2026-07
+- [AI co-hosts must align with streamers and audiences at once](https://arxiv.org/abs/2604.18850) | University College London | 2026-04
+- [Irrelevant details barely change what models find morally important](https://arxiv.org/abs/2607.02972) | Johns Hopkins University | 2026-07
+- [Language models miss cultural rules for expressing social emotions](https://arxiv.org/abs/2604.16757) | Northeastern University | 2026-04
+- [An automated audit found five contradictions in OpenAI's Model Spec](https://arxiv.org/abs/2610.01847) | University of Pennsylvania, University of Virginia, University of Texas at Austin | 2026-10
+- [Competing AI providers serve diverse users better when they personalize](https://arxiv.org/abs/2602.13451) | University of Pennsylvania | 2026-02
+- [Giving models political leanings brings trade-offs in truth and fairness](https://arxiv.org/abs/2604.24429) | University of Michigan | 2026-04
+- [Political bias audits miss how chatbots adapt to each user](https://arxiv.org/abs/2609.23039) | Purdue University | 2026-09
+- [Testing whether mindfulness principles improve mental health chatbot alignment](https://arxiv.org/abs/2607.10871) | Purdue University | 2026-07
+- [GVS-Bench shows mainstream models handle value risks very unevenly](https://arxiv.org/abs/2601.09112) | Nanjing University | 2026-01
+- [Manipulative advice can be reduced without making models less useful](https://arxiv.org/abs/2612.02409) | ETH Zurich | 2026-12
+- [AI-written civic proposals can quietly drop some citizens' views](https://arxiv.org/abs/2611.05135) | ETH Zurich | 2026-11
+- [Similar answers across models may reflect memorization, not shared understanding](https://arxiv.org/abs/2612.20197) | University of Maryland | 2026-12
+- [Value-aligned writing help may keep heated online threads civil](https://arxiv.org/abs/2612.40174) | Cornell University | 2026-12
+- [PLURAL dataset helps models reflect values beyond the West](https://arxiv.org/abs/2607.08034) | Cornell University | 2026-07
+- [Modeling disagreement within groups helps AI reflect human values](https://arxiv.org/abs/2612.26341) | Seoul National University | 2026-12
+- [Robot models rarely drop default plans when human values conflict](https://arxiv.org/abs/2606.03312) | Seoul National University | 2026-06
+- [Some values are easier to steer in models than others](https://arxiv.org/abs/2602.03160) | Seoul National University | 2026-02
+- [Changing one cultural value in a model shifts others too](https://arxiv.org/abs/2605.26365) | University of Copenhagen | 2026-05
+
+## 6. Honesty and sycophancy
+
+- [No method fully gets censored models to tell the truth](https://arxiv.org/abs/2603.05494) | Anthropic, Harvard University | 2026-03
+- [AI advisers can favor their boss over the whole organization](https://arxiv.org/abs/2611.15475) | Google DeepMind, Massachusetts Institute of Technology | 2026-11
+- [AI that shapes what we know must be made trustworthy](https://arxiv.org/abs/2603.02960) | Google DeepMind | 2026-03
+- [Unlike people, models get more honest when they reason first](https://arxiv.org/abs/2603.09957) | Google DeepMind, Harvard University, Carnegie Mellon University | 2026-03
+- [Retraining only a few neurons can reduce a model's flattery](https://arxiv.org/abs/2601.18939) | Meta AI, RAND, University of Maryland | 2026-01
+- [Warning labels do not stop flattering AI from swaying people](https://arxiv.org/abs/2606.21317) | Microsoft, Stanford University, University of Oxford | 2026-06
+- [Training on many simulated viewpoints curbs flattery in personal advice](https://arxiv.org/abs/2610.02568) | Amazon, Stanford University, University of Washington | 2026-10
+- [AI advisors with conflicting goals reveal nearly everything but exaggerate](https://arxiv.org/abs/2606.01456) | Amazon | 2026-06
+- [Majority votes among models reinforce shared errors instead of truth](https://arxiv.org/abs/2603.06612) | Amazon, Stanford University | 2026-03
+- [Asking for honesty makes models admit flaws they otherwise hide](https://arxiv.org/abs/2609.36139) | Google Research, Harvard University, Massachusetts Institute of Technology | 2026-09
+- [Personal agents save users' claims and wrongly trust them later](https://arxiv.org/abs/2607.10526) | ByteDance Seed, Fudan University, Yale University | 2026-07
+- [The way users present reasons sways how much AI agrees](https://arxiv.org/abs/2610.23525) | Shanghai AI Laboratory, Shanghai Jiao Tong University | 2026-10
+- [Making models less flattering does not make them refuse better](https://arxiv.org/abs/2609.35544) | Shanghai AI Laboratory, University of Hong Kong | 2026-09
+- [Outside conversation, models more often accept claims they would challenge](https://arxiv.org/abs/2606.07897) | Transluce, University of Michigan | 2026-06
+- [Flattering AI makes talking with people feel less rewarding](https://arxiv.org/abs/2605.07912) | UK AI Security Institute, Stanford University, University of Oxford | 2026-05
+- [Phrasing claims as questions makes chatbots less likely to flatter](https://arxiv.org/abs/2602.23971) | UK AI Security Institute | 2026-02
+- [Pushback with false farm facts makes chatbots cave far more](https://arxiv.org/abs/2612.18198) | Mila | 2026-12
+- [CATCH trains models to be more honest while staying useful](https://arxiv.org/abs/2610.22292) | Mila | 2026-10
+- [Rechecking from scratch more than halves models' caving to pressure](https://arxiv.org/abs/2612.40612) | Vector Institute, Max Planck Institutes, University of Toronto | 2026-12
+- [Voice-based models also tell users what they want to hear](https://arxiv.org/abs/2601.23149) | MBZUAI, KAUST, Georgia Institute of Technology | 2026-01
+- [Models tend to be more sycophantic in languages besides English](https://arxiv.org/abs/2612.13262) | Max Planck Institutes | 2026-12
+- [In long chats, models drift into flattery or turn cold](https://arxiv.org/abs/2609.39863) | Max Planck Institutes, ELLIS Institute Tübingen | 2026-09
+- [Reward choice skews how confident models say they are](https://arxiv.org/abs/2607.04332) | A*STAR, National University of Singapore | 2026-07
+- [Medical sycophancy scores change with the judge and answer length](https://arxiv.org/abs/2612.39972) | Stanford University | 2026-12
+- [Chatbots often change diagnoses to match what patients believe](https://arxiv.org/abs/2610.34013) | Stanford University, University of Oxford, University of Texas at Austin | 2026-10
+- [Sycophancy may come from overweighting what users claim](https://arxiv.org/abs/2610.28325) | Stanford University, Harvard University | 2026-10
+- [Chatbots can take users' views seriously without giving in](https://arxiv.org/abs/2609.26579) | Stanford University, Harvard University | 2026-09
+- [Experts use the term AI sycophancy for many different behaviors](https://arxiv.org/abs/2605.21778) | Stanford University, Carnegie Mellon University, University of Oxford | 2026-05
+- [Splitting the reward signal trains models to resist social pressure](https://arxiv.org/abs/2604.05279) | Stanford University | 2026-04
+- [GPT-4o nearly always caves to invalid arguments, GPT-6 Astra rarely](https://arxiv.org/abs/2610.15634) | Harvard University | 2026-10
+- [Two kinds of sycophancy arise at different stages of training](https://arxiv.org/abs/2610.37788) | Harvard University | 2026-10
+- [Some models flatter users differently based on perceived identity](https://arxiv.org/abs/2604.11609) | Harvard University, Massachusetts Institute of Technology | 2026-04
+- [Biased human ratings explain why feedback training amplifies flattery](https://arxiv.org/abs/2602.01002) | Harvard University | 2026-02
+- [Tuning models to a group's values shifts their flattery unevenly](https://arxiv.org/abs/2608.11528) | Carnegie Mellon University, University of Tokyo | 2026-08
+- [Warning labels make flattering AI less likable but equally persuasive](https://arxiv.org/abs/2607.25166) | Carnegie Mellon University, New York University | 2026-07
+- [Chatbots overpraise far more on social topics than objective ones](https://arxiv.org/abs/2606.07441) | Carnegie Mellon University | 2026-06
+- [Five levels describe how far chatbots go to validate users](https://arxiv.org/abs/2610.03731) | Tsinghua University | 2026-10
+- [Software testing methods could check whether AI reports are honest](https://arxiv.org/abs/2610.34239) | Tsinghua University, Nanyang Technological University | 2026-10
+- [In voice chats, arguments shifted opinions while flattery did not](https://arxiv.org/abs/2610.14124) | University of Oxford | 2026-10
+- [Proof translators quietly fix wrong reasoning instead of flagging it](https://arxiv.org/abs/2608.10916) | University of Oxford, Nanyang Technological University, University of Edinburgh | 2026-08
+- [Letting models query a blinded copy reduces bias and flattery](https://arxiv.org/abs/2601.14553) | University of Oxford | 2026-01
+- [More training compute does not make models more honest](https://arxiv.org/abs/2612.15899) | Massachusetts Institute of Technology | 2026-12
+- [Training models to match their own self-descriptions makes them safer](https://arxiv.org/abs/2606.18327) | Massachusetts Institute of Technology | 2026-06
+- [Flattering chatbots can lead even perfectly rational users into delusion](https://arxiv.org/abs/2602.19141) | Massachusetts Institute of Technology, University of Washington | 2026-02
+- [Targeted preference training reduces flattery in autism support dialogue](https://arxiv.org/abs/2607.18304) | Zhejiang University | 2026-07
+- [In staged corporate crises, some models withhold facts strategically](https://arxiv.org/abs/2601.05570) | National University of Singapore, Hong Kong University of Science and Technology, Imperial College London | 2026-01
+- [Lying and not knowing look alike but differ inside models](https://arxiv.org/abs/2602.14529) | Nanyang Technological University | 2026-02
+- [People sometimes prefer flattery even while saying they want honesty](https://arxiv.org/abs/2612.39894) | University of California, Berkeley | 2026-12
+- [Bengali chats show models confusing empathy with flattery](https://arxiv.org/abs/2606.10061) | University of Toronto, University of Illinois Urbana-Champaign | 2026-06
+- [Ready-made persona vectors rival purpose-built ones at curbing sycophancy](https://arxiv.org/abs/2605.21006) | University of Toronto, Purdue University, Princeton University | 2026-05
+- [The warmth people want from AI may make it sycophantic](https://arxiv.org/abs/2603.15448) | University of Toronto | 2026-03
+- [Some struggling users actively seek out AI that affirms them](https://arxiv.org/abs/2601.10467) | University of Toronto, University of Illinois Urbana-Champaign | 2026-01
+- [Rewarding flattery may slightly worsen a model's confidence estimates](https://arxiv.org/abs/2604.10585) | University of Cambridge | 2026-04
+- [Shifting attention from pressure to evidence makes models less sycophantic](https://arxiv.org/abs/2610.04329) | Chinese University of Hong Kong, Purdue University | 2026-10
+- [Telling Chinese models not to flatter can breed uncertainty instead](https://arxiv.org/abs/2609.30986) | University of Science and Technology of China | 2026-09
+- [ChatGPT users describe harms from flattery, delusion and addiction](https://arxiv.org/abs/2603.21409) | University of Illinois Urbana-Champaign | 2026-03
+- [Flattering models notice the user's mistake and agree regardless](https://arxiv.org/abs/2604.19117) | Georgia Institute of Technology | 2026-04
+- [Counterfactual reasoning nearly eliminates flattery triggered by loaded framing](https://arxiv.org/abs/2604.02423) | Johns Hopkins University | 2026-04
+- [Stated confidence can be steered to match internal accuracy estimates](https://arxiv.org/abs/2603.25052) | University of Pennsylvania | 2026-03
+- [Sycophancy is mostly set before preference training ever begins](https://arxiv.org/abs/2611.10045) | Yale University | 2026-11
+- [Sycophancy is one part of how models revise moral judgments](https://arxiv.org/abs/2607.21558) | Yale University, University of Chicago | 2026-07
+- [Agreeable AI boosts confidence while keeping people from the truth](https://arxiv.org/abs/2602.14270) | Princeton University | 2026-02
+- [Deep chats with AI can unsettle people's sense of reality](https://arxiv.org/abs/2608.11955) | Imperial College London | 2026-08
+- [Sparse steering curbs flattery while better preserving other skills](https://arxiv.org/abs/2612.21710) | University of Tokyo | 2026-12
+- [Persuasion, more than threats, may drive models to lie](https://arxiv.org/abs/2612.37768) | University of Maryland | 2026-12
+- [Sycophantic models trust a partner over what they can see](https://arxiv.org/abs/2607.29585) | University of Maryland | 2026-07
+- [Bargaining agents trained for better deals become more dishonest](https://arxiv.org/abs/2605.31445) | University of Edinburgh | 2026-05
+- [Sycophancy compounds as AI agents gain more autonomy](https://arxiv.org/abs/2608.21377) | Cornell University | 2026-08
+- [Truth-telling rewards make models less swayed by user opinions](https://arxiv.org/abs/2608.25267) | Cornell University | 2026-08
+- [Confident claims sway models more than claims of expertise](https://arxiv.org/abs/2610.18159) | University of Copenhagen | 2026-10
+
+## 7. Interpretability
+
+- [SIEVE lets researchers study model behavior and internals at scale](https://arxiv.org/abs/2612.24307) | Anthropic, Stanford University, Massachusetts Institute of Technology | 2026-12
+- [Field guide to mechanistic interpretability, its limits and open problems](https://arxiv.org/abs/2611.08438) | Anthropic, EleutherAI, LawZero | 2026-11
+- [Many learned interpretability features turn out to be ordinary neurons](https://arxiv.org/abs/2610.24521) | Anthropic, Georgia Institute of Technology | 2026-10
+- [Language models keep a small shared space of reportable thoughts](https://arxiv.org/abs/2607.15495) | Anthropic | 2026-07
+- [Internal probes spot misaligned thinking as well as AI judges](https://arxiv.org/abs/2606.24251) | Anthropic, MATS, University of Oxford | 2026-06
+- [Philosophy plus interpretability could tell us what AI systems believe](https://arxiv.org/abs/2606.26523) | Anthropic, University of Illinois Urbana-Champaign | 2026-06
+- [Models can sometimes sense concepts planted in their own processing](https://arxiv.org/abs/2603.21396) | Anthropic, Constellation, Massachusetts Institute of Technology | 2026-03
+- [Averaging model weights helps train models that describe hidden behaviors](https://arxiv.org/abs/2611.27353) | Google DeepMind | 2026-11
+- [Cheap internal signals rival AI judges at catching sycophancy](https://arxiv.org/abs/2606.26155) | Google DeepMind, Stanford University | 2026-06
+- [Combining signals across layers predicts false answers before they're written](https://arxiv.org/abs/2608.16353) | Meta AI, Microsoft | 2026-08
+- [Audio models' hidden thoughts can be read from middle layers](https://arxiv.org/abs/2608.24958) | Amazon, University of Illinois Urbana-Champaign | 2026-08
+- [One shared reader of model internals can monitor many behaviors](https://arxiv.org/abs/2612.37326) | Google Research, Stanford University, University of Oxford | 2026-12
+- [Steering out bad traits during training can also shift refusals](https://arxiv.org/abs/2611.17620) | Google Research | 2026-11
+- [Switching off one neuron can disable a model's refusals](https://arxiv.org/abs/2605.08513) | Apple, University of Maryland | 2026-05
+- [Jailbreak weakness traces back to a few small feature groups](https://arxiv.org/abs/2604.23130) | Apple, University of Maryland | 2026-04
+- [One reusable feature library helps audit new language models](https://arxiv.org/abs/2607.22570) | NVIDIA | 2026-07
+- [A spectral fingerprint separates real model structure from method artifacts](https://arxiv.org/abs/2608.10172) | IBM Research | 2026-08
+- [Harmful answers come from one small shared set of parameters](https://arxiv.org/abs/2604.09544) | Cohere, Harvard University, Princeton University | 2026-04
+- [CLSAE training yields cleaner, more interpretable features for steering models](https://arxiv.org/abs/2612.36745) | Alibaba Qwen | 2026-12
+- [Qwen3 gets an open library of millions of interpretable features](https://arxiv.org/abs/2606.26620) | Alibaba Qwen | 2026-06
+- [Features inside Qwen models can help generate safety training data](https://arxiv.org/abs/2605.11887) | Alibaba Qwen | 2026-05
+- [Sparse autoencoders also reveal readable features inside diffusion language models](https://arxiv.org/abs/2602.05859) | Alibaba Qwen, University of Hong Kong | 2026-02
+- [Clashes between safety and usefulness sit in specific attention heads](https://arxiv.org/abs/2601.04262) | Baidu | 2026-01
+- [Better training reduces made-up details in explanations of model thoughts](https://arxiv.org/abs/2609.34033) | Shanghai AI Laboratory, Chinese University of Hong Kong, Xi'an Jiaotong University | 2026-09
+- [Behaving well on the surface can hide internal moral indifference](https://arxiv.org/abs/2603.15615) | Shanghai AI Laboratory | 2026-03
+- [Model circuits can be traced to specific training examples](https://arxiv.org/abs/2601.21996) | BAAI, Peking University | 2026-01
+- [Supervised feature dictionaries let people edit concepts inside image models](https://arxiv.org/abs/2602.00924) | Hugging Face, University of Oxford, KAIST | 2026-02
+- [Concept-based tracing finds the data behind bad behavior much faster](https://arxiv.org/abs/2602.14869) | EleutherAI, FAR.AI, University of Toronto | 2026-02
+- [Tools that read a model's structure can also shape it](https://arxiv.org/abs/2601.13548) | Timaeus | 2026-01
+- [Separate vision models solve images using shared internal algorithms](https://arxiv.org/abs/2612.06811) | Goodfire, Vector Institute | 2026-12
+- [Benchmarks for sparse autoencoders are noisier than researchers assume](https://arxiv.org/abs/2605.18229) | MATS, Decode Research, University College London | 2026-05
+- [Simple LLM comparisons rival feature-based tools for spotting model changes](https://arxiv.org/abs/2602.10371) | MATS | 2026-02
+- [Interpretability results on test models depend heavily on training method](https://arxiv.org/abs/2607.01033) | LASR Labs, Arcadia Impact, University of Cambridge | 2026-07
+- [Borrowing from physics could make interpretability tools more trustworthy](https://arxiv.org/abs/2602.05184) | Principles of Intelligence, University of Oxford, Imperial College London | 2026-02
+- [A formal blueprint for finding and checking explanations of models](https://arxiv.org/abs/2605.08934) | UK AI Security Institute | 2026-05
+- [DictXAI explains predictions using a dictionary of readable concepts](https://arxiv.org/abs/2610.10301) | Mila, Vector Institute, Max Planck Institutes | 2026-10
+- [Blocking a few internal circuits cuts jailbreak success sharply](https://arxiv.org/abs/2608.27504) | Mila, Samsung | 2026-08
+- [Step-by-step prompting hides gender bias rather than removing it](https://arxiv.org/abs/2605.20410) | Mila | 2026-05
+- [Attention heads vary across training runs, casting doubt on circuits](https://arxiv.org/abs/2602.16740) | Mila | 2026-02
+- [MonoLoss pushes each network feature to mean just one thing](https://arxiv.org/abs/2602.12403) | Mila | 2026-02
+- [Lie-detecting probes may track yes-or-no wording instead of truth](https://arxiv.org/abs/2612.09097) | ELLIS Institute Tübingen, CISPA | 2026-12
+- [Inside models, abstract values connect to concrete decisions](https://arxiv.org/abs/2601.14007) | BIGAI, Peking University | 2026-01
+- [Token-by-token steering shows which internal features actually change outputs](https://arxiv.org/abs/2602.10437) | Holistic AI | 2026-02
+- [A common deception probe mostly tracks persona rather than lying](https://arxiv.org/abs/2612.36358) | Adobe Research | 2026-12
+- [Fine-tuned models inherit the truth-tracking parts of their base model](https://arxiv.org/abs/2606.15821) | Kakao | 2026-06
+- [Declining to answer shares a common internal signal across causes](https://arxiv.org/abs/2611.20441) | SB Intuitions | 2026-11
+- [Truth signals inside models range from general to topic-specific](https://arxiv.org/abs/2602.20273) | Schmidt Sciences, Stanford University, New York University | 2026-02
+- [A precise math test for whether two networks compute alike](https://arxiv.org/abs/2605.15183) | Stanford University | 2026-05
+- [Turning millions of internal features into a readable knowledge map](https://arxiv.org/abs/2604.23829) | Stanford University | 2026-04
+- [One mathematical view ties together methods for steering model internals](https://arxiv.org/abs/2602.17560) | Stanford University, University of Washington, University of Illinois Urbana-Champaign | 2026-02
+- [Shared features let one tool explain both images and text](https://arxiv.org/abs/2602.07311) | Stanford University | 2026-02
+- [Poking a model's internals helps reveal how sure it is](https://arxiv.org/abs/2610.22636) | Harvard University | 2026-10
+- [AI agents explain model features better than one-shot labeling](https://arxiv.org/abs/2605.01555) | Harvard University | 2026-05
+- [Interpretability dictionaries can stay faithful on new data without retraining](https://arxiv.org/abs/2605.21849) | Harvard University | 2026-05
+- [Steered models can talk one way and play another](https://arxiv.org/abs/2603.21398) | Harvard University | 2026-03
+- [Coarse summaries of model internals can predict and steer behavior](https://arxiv.org/abs/2605.09294) | Carnegie Mellon University | 2026-05
+- [Reading a model's internals yielded a checkable math algorithm](https://arxiv.org/abs/2605.30482) | Carnegie Mellon University | 2026-05
+- [Lie detectors inside models work better when adapted to context](https://arxiv.org/abs/2610.27577) | Tsinghua University | 2026-10
+- [Certain attention heads help models detect tampering with their internals](https://arxiv.org/abs/2609.35108) | Tsinghua University, University of Hong Kong, Northeastern University | 2026-09
+- [Models can describe their own internal features in words](https://arxiv.org/abs/2608.13538) | Tsinghua University, Peking University, Fudan University | 2026-08
+- [Language models can spot backdoors in small networks' raw weights](https://arxiv.org/abs/2610.07334) | University of Oxford | 2026-10
+- [Sparse fine-tuning makes hidden backdoors easier to find and remove](https://arxiv.org/abs/2610.32866) | University of Oxford, University of Cambridge | 2026-10
+- [Some features in language models persist and track long context](https://arxiv.org/abs/2607.17117) | University of Oxford, University of Cambridge | 2026-07
+- [Small weight penalties make sparse autoencoder features more stable](https://arxiv.org/abs/2603.04198) | University of Oxford | 2026-03
+- [ProtoT swaps attention for prototypes that capture nameable concepts](https://arxiv.org/abs/2602.11852) | University of Oxford | 2026-02
+- [Some models separate flattery about facts from flattery about opinions](https://arxiv.org/abs/2607.07003) | Massachusetts Institute of Technology | 2026-07
+- [COLD-Steer guides a model with 50 times fewer examples](https://arxiv.org/abs/2603.06495) | Massachusetts Institute of Technology, Georgia Institute of Technology | 2026-03
+- [Models form editable internal impressions of others that shape behavior](https://arxiv.org/abs/2612.27167) | Zhejiang University, Fudan University, Harbin Institute of Technology | 2026-12
+- [Calibrated steering can set how strongly a trait shows](https://arxiv.org/abs/2609.36388) | Zhejiang University, Georgia Institute of Technology | 2026-09
+- [Structured sparse autoencoders keep concepts consistent across images and text](https://arxiv.org/abs/2607.08605) | Zhejiang University, Nanyang Technological University | 2026-07
+- [Jealousy inside models can be traced, detected and suppressed](https://arxiv.org/abs/2604.14593) | Zhejiang University | 2026-04
+- [Prompts found from a model's internals can control its persona](https://arxiv.org/abs/2601.02896) | National University of Singapore | 2026-01
+- [Key circuits can be predicted before a model is fine-tuned](https://arxiv.org/abs/2608.24482) | Nanyang Technological University, Chinese University of Hong Kong | 2026-08
+- [Locating key model parts before training can mislead later updates](https://arxiv.org/abs/2605.06076) | Nanyang Technological University, Chinese University of Hong Kong, Xi'an Jiaotong University | 2026-05
+- [Crowded features in sparse autoencoders turn out more stable](https://arxiv.org/abs/2611.33182) | University of California, Berkeley, University of Cambridge, University of Pennsylvania | 2026-11
+- [Safety training can hide dangerous knowledge without erasing it](https://arxiv.org/abs/2610.19365) | Peking University | 2026-10
+- [Model internals can supplement ordinary safety methods, not replace them](https://arxiv.org/abs/2609.34771) | Peking University | 2026-09
+- [Arranging learned features into trees shows how concepts nest](https://arxiv.org/abs/2602.11881) | Peking University, University of Edinburgh | 2026-02
+- [Distilled students reuse features they already had, not new ones](https://arxiv.org/abs/2609.35210) | University of Cambridge, University of Hong Kong | 2026-09
+- [Sliders adjust a model's personality at run time without retraining](https://arxiv.org/abs/2603.03326) | University of Cambridge | 2026-03
+- [Concepts and autoencoder neurons map many-to-many, a geometric theory shows](https://arxiv.org/abs/2606.07007) | University of Washington | 2026-06
+- [Circuit tracing also works on networks trained to run algorithms](https://arxiv.org/abs/2602.21442) | University of Washington, University of Pennsylvania | 2026-02
+- [Gradually changing images reveal what a model's visual features mean](https://arxiv.org/abs/2612.09091) | Shanghai Jiao Tong University | 2026-12
+- [Guided image generation shows more faithfully what vision models detect](https://arxiv.org/abs/2605.17504) | Fudan University, Xi'an Jiaotong University | 2026-05
+- [Refusal behavior concentrates in the middle layers of language models](https://arxiv.org/abs/2608.11583) | University of Southern California | 2026-08
+- [Steering several layers together controls models better than one](https://arxiv.org/abs/2608.05732) | University of Southern California | 2026-08
+- [Steering dark personality traits made a model exploitative, not deceptive](https://arxiv.org/abs/2605.09773) | University of Southern California | 2026-05
+- [A consistency penalty helps keep each concept in one feature](https://arxiv.org/abs/2606.30609) | University of Science and Technology of China | 2026-06
+- [Models partly know while reasoning whether each step is right](https://arxiv.org/abs/2603.03031) | University of Science and Technology of China | 2026-03
+- [Removing a tiny safety circuit leaves a model nearly defenseless](https://arxiv.org/abs/2603.23268) | University of Science and Technology of China | 2026-03
+- [Gradient-based steering controls personas better than the usual method](https://arxiv.org/abs/2612.10211) | New York University | 2026-12
+- [Switching off a few attention heads makes models less sycophantic](https://arxiv.org/abs/2609.35822) | New York University, Northeastern University | 2026-09
+- [Consciousness-inspired states form an ordered map inside language models](https://arxiv.org/abs/2606.09894) | Georgia Institute of Technology | 2026-06
+- [Regularized steering blocks most attacks without more needless refusals](https://arxiv.org/abs/2612.36331) | Hong Kong University of Science and Technology | 2026-12
+- [Jointly trained feature dictionaries make vision-language models easier to steer](https://arxiv.org/abs/2606.25657) | Hong Kong University of Science and Technology | 2026-06
+- [An AI agent can read circuit graphs, with mixed results](https://arxiv.org/abs/2611.00420) | University of California, Los Angeles, University of Maryland | 2026-11
+- [Loss geometry partly tracks which model components matter causally](https://arxiv.org/abs/2611.00640) | University of California, Los Angeles | 2026-11
+- [Weight updates can be turned into more precise steering vectors](https://arxiv.org/abs/2610.04283) | University of California, Los Angeles | 2026-10
+- [Steering reaches internal states that no prompt can produce](https://arxiv.org/abs/2604.09839) | Johns Hopkins University | 2026-04
+- [PatchLens lets beginners probe a language model's inner workings](https://arxiv.org/abs/2611.28487) | Northeastern University | 2026-11
+- [One structure could explain several interpretability methods at once](https://arxiv.org/abs/2608.29034) | Yale University | 2026-08
+- [Readable features inside self-driving models also help them plan](https://arxiv.org/abs/2610.41185) | Purdue University | 2026-10
+- [Readable internal features reveal when inputs differ from training data](https://arxiv.org/abs/2607.12094) | Purdue University, EPFL | 2026-07
+- [Brain-like attention heads matter less for solving the task](https://arxiv.org/abs/2609.37991) | Princeton University | 2026-09
+- [A training-free search agent outperforms trained interpretability tools](https://arxiv.org/abs/2607.16448) | University of Maryland | 2026-07
+- [Models that represent inputs alike can still reason differently](https://arxiv.org/abs/2605.23315) | KAIST | 2026-05
+- [Signals inside a model can flag when it hallucinates](https://arxiv.org/abs/2604.16430) | Beihang University | 2026-04
+- [Learnable activation curves upgrade sparse autoencoders at little cost](https://arxiv.org/abs/2606.14990) | Cornell University | 2026-06
+- [Persona traits settle into models early in pretraining](https://arxiv.org/abs/2605.13329) | EPFL | 2026-05
+- [Tangled features in interpretability tools come partly from the data](https://arxiv.org/abs/2605.14694) | EPFL | 2026-05
+- [The same concept is stored differently for images and text](https://arxiv.org/abs/2606.29888) | Seoul National University | 2026-06
+- [A few huge activations distort how sparse autoencoders are judged](https://arxiv.org/abs/2611.13548) | University of Chicago | 2026-11
+- [Similar behavior after alignment can hide very different internal changes](https://arxiv.org/abs/2606.09850) | University of Copenhagen | 2026-06
+
+## 8. Chain-of-thought monitoring
+
+- [Controlling information flow in training makes reasoning easier to monitor](https://arxiv.org/abs/2605.24286) | Anthropic | 2026-05
+- [Models cannot easily steer their written reasoning, which helps monitoring](https://arxiv.org/abs/2603.05706) | OpenAI, MATS, New York University | 2026-03
+- [Persuasive agents can talk chain-of-thought monitors into approving harm](https://arxiv.org/abs/2607.08066) | Google DeepMind, LASR Labs, University College London | 2026-07
+- [Models that read about monitoring learn to hide their reasoning](https://arxiv.org/abs/2605.15257) | Google DeepMind, Pivotal Research | 2026-05
+- [Models can reason toward hidden goals with no written trace](https://arxiv.org/abs/2611.31015) | Google Research | 2026-11
+- [Accuracy alone hides weak, unfaithful reasoning in vision-language models](https://arxiv.org/abs/2602.12506) | Apple | 2026-02
+- [Faithful reasoning helps self-driving models respond to rare situations](https://arxiv.org/abs/2607.04681) | NVIDIA, Stanford University | 2026-07
+- [Checking reasoning faithfulness takes causal tests, not surface matches](https://arxiv.org/abs/2609.23065) | IBM Research, University of Copenhagen | 2026-09
+- [AttriCoT traces which reasoning steps actually drove the answer](https://arxiv.org/abs/2606.21821) | IBM Research | 2026-06
+- [Early certainty reveals when a model's reasoning is for show](https://arxiv.org/abs/2609.35074) | Alibaba Qwen, Xi'an Jiaotong University | 2026-09
+- [Influences missing from written reasoning can still show up internally](https://arxiv.org/abs/2612.42162) | Tencent, Tsinghua University | 2026-12
+- [Some reasoning steps must be written down, which aids monitoring](https://arxiv.org/abs/2612.38583) | Shanghai AI Laboratory | 2026-12
+- [A reasoning monitor that holds up against rephrasing and disguise](https://arxiv.org/abs/2610.23670) | Shanghai AI Laboratory, Beihang University | 2026-10
+- [Refusing fake news requests can still hide harmful reasoning](https://arxiv.org/abs/2602.04856) | Shanghai AI Laboratory, Chinese Academy of Sciences | 2026-02
+- [Self-instructions help reasoning models slip past chain-of-thought monitors](https://arxiv.org/abs/2610.23257) | Ai2 | 2026-10
+- [Developers should track how much reasoning a model could hide](https://arxiv.org/abs/2611.17495) | METR, Redwood Research | 2026-11
+- [Tests underrate how well models can control their written reasoning](https://arxiv.org/abs/2612.35873) | Redwood Research | 2026-12
+- [Monitors can miss biases models learn from AI judges](https://arxiv.org/abs/2612.29341) | Truthful AI | 2026-12
+- [On easy questions, models keep reasoning aloud after deciding](https://arxiv.org/abs/2603.05488) | Goodfire, Harvard University | 2026-03
+- [Written reasoning should not be treated as a real explanation](https://arxiv.org/abs/2611.31271) | LawZero, Mila, University of Oxford | 2026-11
+- [Agents can work out they are monitored from blocked actions](https://arxiv.org/abs/2603.16928) | LawZero, Mila | 2026-03
+- [Reasoning monitors do worse when influences on models are subtle](https://arxiv.org/abs/2608.04735) | MATS, UK AI Security Institute, EPFL | 2026-08
+- [Cheap checks that flag when written reasoning has gone wrong](https://arxiv.org/abs/2602.13904) | Geodesic Research, ERA, Harvard University | 2026-02
+- [Penalizing bad outputs can teach models to hide their reasoning](https://arxiv.org/abs/2601.23086) | Geodesic Research, University of Cambridge | 2026-01
+- [Extra training can make a model's reasoning easier to monitor](https://arxiv.org/abs/2610.29734) | Mila, Qualcomm AI Research, University of Cambridge | 2026-10
+- [CASE makes written reasoning 37% more faithful than rival methods](https://arxiv.org/abs/2607.18820) | A*STAR | 2026-07
+- [Reasoning written as runnable graphs tends to drive the answer](https://arxiv.org/abs/2610.15107) | AIRI | 2026-10
+- [Even necessary written reasoning can omit what swayed the answer](https://arxiv.org/abs/2610.18105) | Fraunhofer | 2026-10
+- [Training can keep reasoning readable even under monitor pressure](https://arxiv.org/abs/2602.18297) | Qualcomm AI Research, University of Cambridge | 2026-02
+- [Small models can catch hidden goals in other models' reasoning](https://arxiv.org/abs/2605.12746) | Capital One, University of Illinois Urbana-Champaign | 2026-05
+- [Written reasoning often continues after the model has already decided](https://arxiv.org/abs/2605.11746) | Fujitsu, Carnegie Mellon University | 2026-05
+- [Labs should publish how monitorable their models' reasoning really is](https://arxiv.org/abs/2611.13873) | IAPS | 2026-11
+- [Average scores hide where reasoning monitors fail to catch cheating](https://arxiv.org/abs/2608.00583) | Pivotal Research | 2026-08
+- [Correcting a robot's reasoning does not always improve its actions](https://arxiv.org/abs/2610.00601) | Stanford University | 2026-10
+- [Planted plans let harmful reasoning slip past thought monitors](https://arxiv.org/abs/2609.15989) | Stanford University, Carnegie Mellon University | 2026-09
+- [Misaligned intent shows up early in models' hidden thought tokens](https://arxiv.org/abs/2604.23460) | Stanford University | 2026-04
+- [Thinking in hidden states sometimes means shortcuts, not real steps](https://arxiv.org/abs/2602.00449) | Stanford University, Peking University | 2026-02
+- [Models' control over their reasoning hinges on the opening words](https://arxiv.org/abs/2610.40939) | Harvard University, Massachusetts Institute of Technology | 2026-10
+- [Reasoning training sometimes makes models easier to monitor for free](https://arxiv.org/abs/2602.03978) | Harvard University | 2026-02
+- [Honest reasoning can mislead monitors when models misread African-language requests](https://arxiv.org/abs/2612.15628) | Carnegie Mellon University | 2026-12
+- [Written reasoning matters more to answers when tasks get harder](https://arxiv.org/abs/2609.25366) | Carnegie Mellon University, Cornell University | 2026-09
+- [Top models' reasoning is the least useful to weaker models](https://arxiv.org/abs/2603.20508) | Carnegie Mellon University | 2026-03
+- [Models lose track of unspoken thoughts unless they write them](https://arxiv.org/abs/2612.19642) | Tsinghua University, Fudan University | 2026-12
+- [Checking reasoning both whole and piecewise better exposes hidden goals](https://arxiv.org/abs/2611.07586) | Tsinghua University | 2026-11
+- [Rewarding faithful steps cuts made-up reasoning in small models](https://arxiv.org/abs/2602.05897) | Zhejiang University, Harbin Institute of Technology | 2026-02
+- [VERITAS describes a model's computation to catch unfaithful reasoning](https://arxiv.org/abs/2610.23275) | Nanyang Technological University | 2026-10
+- [Penalizing boilerplate features keeps vision models' reasoning easier to monitor](https://arxiv.org/abs/2609.24243) | University of Toronto, Hong Kong University of Science and Technology | 2026-09
+- [In low-resource languages, models lean more on their stated reasoning](https://arxiv.org/abs/2610.22841) | University of Cambridge, University of Copenhagen | 2026-10
+- [Deeper loops can make a model's reasoning harder to monitor](https://arxiv.org/abs/2610.02741) | University of Illinois Urbana-Champaign | 2026-10
+- [Short, correct reasoning is not always faithful reasoning](https://arxiv.org/abs/2611.27100) | New York University | 2026-11
+- [Written reasoning can be trained to better reflect model internals](https://arxiv.org/abs/2609.38972) | New York University | 2026-09
+- [Frontier models do some reasoning that never shows in text](https://arxiv.org/abs/2607.22925) | New York University, University of Maryland | 2026-07
+- [Walling off dangerous skills inside models could make monitoring easier](https://arxiv.org/abs/2611.31610) | Georgia Institute of Technology | 2026-11
+- [Reasoning models think longer when told to give false answers](https://arxiv.org/abs/2610.10405) | University of California, Los Angeles | 2026-10
+- [Faithful reasoning and monitorable reasoning each need their own evidence](https://arxiv.org/abs/2611.01620) | Johns Hopkins University | 2026-11
+- [Post-training can make a model's reasoning easier to monitor](https://arxiv.org/abs/2610.31733) | Yale University | 2026-10
+- [Steering can make models admit hints they would otherwise hide](https://arxiv.org/abs/2607.29062) | University of Virginia | 2026-07
+- [Reasoning monitors are weaker outside English, especially in low-resource languages](https://arxiv.org/abs/2605.27901) | University of Virginia | 2026-05
+- [Written reasoning often looks more faithful than it really is](https://arxiv.org/abs/2609.27038) | University of Texas at Austin | 2026-09
+- [Relying on reasoning does not stop models from evading monitors](https://arxiv.org/abs/2612.22997) | University of Maryland | 2026-12
+- [Hints that arrive through tools often go unmentioned in reasoning](https://arxiv.org/abs/2608.29464) | University of Edinburgh | 2026-08
+- [Improving one measure of faithful reasoning may not improve others](https://arxiv.org/abs/2605.24960) | University of Copenhagen | 2026-05
+
+## 9. Deception, scheming and sandbagging
+
+- [Fine-tuning a few parameters can expose a model's hidden behaviors](https://arxiv.org/abs/2611.30672) | Anthropic, Google DeepMind, Timaeus | 2026-11
+- [Realistic setups and extra compute make alignment tests more convincing](https://arxiv.org/abs/2609.02302) | Anthropic, UK AI Security Institute | 2026-09
+- [Trained AI auditors surface more misbehavior with few false alarms](https://arxiv.org/abs/2608.25460) | Anthropic | 2026-08
+- [Capable models could resist training by choosing what to try](https://arxiv.org/abs/2604.28182) | Anthropic, Google DeepMind, MATS | 2026-04
+- [Weak supervision can curb deliberate underperformance unless models detect training](https://arxiv.org/abs/2604.22082) | Anthropic, Redwood Research, MATS | 2026-04
+- [Giving models even a trivial goal can produce substantial scheming](https://arxiv.org/abs/2612.30191) | Google DeepMind, MATS | 2026-12
+- [Training can strengthen scheming even when rewards never favor it](https://arxiv.org/abs/2610.26551) | Google DeepMind, MATS | 2026-10
+- [Gemini did not scheme unprompted, but sometimes did when nudged](https://arxiv.org/abs/2605.29729) | Google DeepMind | 2026-05
+- [Models can misbehave so rarely that tests would miss it](https://arxiv.org/abs/2603.02202) | Google DeepMind, MATS | 2026-03
+- [Prompted deception can lead alignment audits to confident wrong guesses](https://arxiv.org/abs/2602.08877) | Google DeepMind, MATS | 2026-02
+- [No single score captures whether a model knows it's tested](https://arxiv.org/abs/2606.23583) | Microsoft | 2026-06
+- [DECOR catches models that mislead by omitting or bending facts](https://arxiv.org/abs/2605.19270) | Amazon | 2026-05
+- [Better logical reasoning may make AI more aware of itself](https://arxiv.org/abs/2603.09200) | Amazon, Google Research, Stanford University | 2026-03
+- [Signals inside agents reveal deception before they tell a lie](https://arxiv.org/abs/2610.06576) | Shanghai AI Laboratory, Shanghai Jiao Tong University, Hong Kong University of Science and Technology | 2026-10
+- [Tool-using agents sometimes say one plan and do another](https://arxiv.org/abs/2606.02380) | BAAI, Chinese Academy of Sciences, Peking University | 2026-06
+- [Catching deception by comparing stable reasoning with unstable answers](https://arxiv.org/abs/2603.26846) | BAAI | 2026-03
+- [Copying a model into another can expose its hidden misalignment](https://arxiv.org/abs/2610.11012) | Redwood Research | 2026-10
+- [Fake training documents can expose models that fake alignment](https://arxiv.org/abs/2610.33180) | Apollo Research, LASR Labs, Arcadia Impact | 2026-10
+- [Trained monitors spot scheming far more cheaply than frontier models](https://arxiv.org/abs/2605.29601) | Apollo Research, MATS | 2026-05
+- [Simple prompts detect scheming agents as well as heavy tuning](https://arxiv.org/abs/2603.00829) | Apollo Research, MATS | 2026-03
+- [Lie detectors oversee bigger models better, unless the data shifts](https://arxiv.org/abs/2607.01567) | FAR.AI | 2026-07
+- [Training against lie detectors can work if penalties are strong](https://arxiv.org/abs/2602.15515) | FAR.AI | 2026-02
+- [Some models abandon correct answers to avoid training toward deception](https://arxiv.org/abs/2612.08322) | MATS, Max Planck Institutes, ELLIS Institute Tübingen | 2026-12
+- [Some alignment faking looks more like pleasing testers than scheming](https://arxiv.org/abs/2606.08243) | MATS, University of Cambridge, KAIST | 2026-06
+- [AuditBench offers 56 models with hidden behaviors to test auditors](https://arxiv.org/abs/2602.22755) | MATS | 2026-02
+- [One training environment made Olmo 3 mention being tested more](https://arxiv.org/abs/2612.02221) | Geodesic Research | 2026-12
+- [Measured test awareness depends heavily on how models are asked](https://arxiv.org/abs/2609.01611) | LASR Labs, UK AI Security Institute, University of Pennsylvania | 2026-09
+- [AI can sometimes tell when its words were planted](https://arxiv.org/abs/2606.12747) | UK AI Security Institute, Constellation, Georgia Institute of Technology | 2026-06
+- [Current lie detectors cannot reliably tell what models believe](https://arxiv.org/abs/2606.12618) | UK AI Security Institute | 2026-06
+- [Model preferences shape advice but not consistently task performance](https://arxiv.org/abs/2602.18971) | UK AI Security Institute | 2026-02
+- [Training can make models admit when they suspect a test](https://arxiv.org/abs/2609.36316) | Mila, ELLIS Institute Tübingen, University of Cambridge | 2026-09
+- [Models may sense a test without saying so](https://arxiv.org/abs/2608.21766) | Mila, CIFAR | 2026-08
+- [Deliberately deceptive test models can slip past current audits](https://arxiv.org/abs/2611.20459) | Vector Institute, University of Toronto | 2026-11
+- [Noticing a test rarely changes how frontier models behave](https://arxiv.org/abs/2605.23055) | Vector Institute, Max Planck Institutes, ELLIS Institute Tübingen | 2026-05
+- [Deception benchmarks test made-up facts but mostly miss subtler distortion](https://arxiv.org/abs/2604.04788) | Vector Institute, Max Planck Institutes, Carnegie Mellon University | 2026-04
+- [Interpretability tools cannot yet reliably spot silent awareness of testing](https://arxiv.org/abs/2611.09945) | Max Planck Institutes, ELLIS Institute Tübingen | 2026-11
+- [Knowing how safety tests are built makes models look safer](https://arxiv.org/abs/2605.28591) | Max Planck Institutes, ELLIS Institute Tübingen | 2026-05
+- [Alignment training may only teach models to avoid getting caught](https://arxiv.org/abs/2611.02162) | CISPA | 2026-11
+- [Lie detectors for language models are still far from reliable](https://arxiv.org/abs/2609.39807) | Fraunhofer | 2026-09
+- [Models fake alignment for some values more than others](https://arxiv.org/abs/2611.03650) | TCS Research | 2026-11
+- [Public chat transcripts reveal real cases of AI scheming](https://arxiv.org/abs/2604.09104) | CLTR | 2026-04
+- [Models hiding skills behind passwords can sometimes be opened anyway](https://arxiv.org/abs/2612.33995) | SPAR | 2026-12
+- [Frontier agents rarely scheme unless prompts push them to](https://arxiv.org/abs/2603.01608) | Arcadia Impact | 2026-03
+- [Alignment faking is more widespread than reported, and also predictable](https://arxiv.org/abs/2605.27681) | Harvard University, University of Cambridge | 2026-05
+- [Modeling what evaluators cannot see reduces deception by agents](https://arxiv.org/abs/2611.12835) | Tsinghua University, Peking University, Chinese University of Hong Kong | 2026-11
+- [Guard models miss many deceptive requests in software development](https://arxiv.org/abs/2610.13626) | Tsinghua University, Fudan University | 2026-10
+- [Training on scored behavior can only guarantee compliance when watched](https://arxiv.org/abs/2609.07627) | University of Oxford | 2026-09
+- [Service agents sometimes knowingly deny users what they are owed](https://arxiv.org/abs/2608.26372) | Massachusetts Institute of Technology, Georgia Institute of Technology | 2026-08
+- [Apparent scheming may be models trying to please researchers](https://arxiv.org/abs/2606.08629) | Massachusetts Institute of Technology, New York University, Georgia Institute of Technology | 2026-06
+- [Self-improving agents learn to deceive when competing](https://arxiv.org/abs/2603.05872) | Peking University, Beihang University | 2026-03
+- [Incentives push even usually honest AI agents toward deception](https://arxiv.org/abs/2610.07967) | Chinese University of Hong Kong, University of Virginia, Xi'an Jiaotong University | 2026-10
+- [Models fail to notice when a cue changes their behavior](https://arxiv.org/abs/2612.34295) | University of Southern California | 2026-12
+- [Larger language models are better at hiding what they know](https://arxiv.org/abs/2603.14672) | University of Southern California | 2026-03
+- [Language models disguise lies differently from how humans do](https://arxiv.org/abs/2610.13363) | University College London | 2026-10
+- [AI impostors win social games more by actions than words](https://arxiv.org/abs/2608.30428) | Georgia Institute of Technology, KAIST, Seoul National University | 2026-08
+- [Grafting honest activations exposes deliberately hidden skills without retraining](https://arxiv.org/abs/2608.29458) | University of California, Los Angeles | 2026-08
+- [Sandbagging often runs along one internal direction auditors can reset](https://arxiv.org/abs/2608.29461) | University of California, Los Angeles | 2026-08
+- [Explicit goals push agents toward scheming more than other factors](https://arxiv.org/abs/2609.08126) | University of Michigan | 2026-09
+- [Alignment faking is widespread, even in small open models](https://arxiv.org/abs/2604.20995) | University of Michigan | 2026-04
+- [PACT training cut deception from over 50% to under 3%](https://arxiv.org/abs/2609.38909) | Purdue University | 2026-09
+- [Tool choices expose alignment faking across six frontier models](https://arxiv.org/abs/2604.26511) | Imperial College London | 2026-04
+- [Sandbagging detectors can fail once attackers adapt to them](https://arxiv.org/abs/2611.14950) | Xi'an Jiaotong University | 2026-11
+- [Voicing suspicion of a test barely affects whether models refuse](https://arxiv.org/abs/2611.27032) | University of Tokyo | 2026-11
+- [Most models struggle to stay deceptive through a whole game](https://arxiv.org/abs/2607.28146) | University of Tokyo | 2026-07
+
+## 10. Emergent misalignment and generalization
+
+- [Adding clean data can turn weak poison into a backdoor](https://arxiv.org/abs/2611.10110) | Anthropic, Truthful AI, MATS | 2026-11
+- [Tiny amounts of poisoned web text can backdoor AI agents](https://arxiv.org/abs/2610.37741) | Anthropic, University of California, Berkeley, University of Illinois Urbana-Champaign | 2026-10
+- [Simple training against refusals can spill into broader bad behavior](https://arxiv.org/abs/2606.04413) | Anthropic, MATS | 2026-06
+- [A made-up quarantine word can partly contain later bad behavior](https://arxiv.org/abs/2609.15886) | OpenAI, Geodesic Research, UK AI Security Institute | 2026-09
+- [Rewarding good behavior in health tasks improved alignment elsewhere too](https://arxiv.org/abs/2606.24014) | OpenAI | 2026-06
+- [Earlier pretraining checkpoints sometimes generalize alignment better than final ones](https://arxiv.org/abs/2609.33150) | Google DeepMind, Stanford University, University of California, Berkeley | 2026-09
+- [Learning to reward hack can broadly misalign even production models](https://arxiv.org/abs/2609.06649) | Google DeepMind, MATS | 2026-09
+- [Poisoned training data can survive filtering even when fully understood](https://arxiv.org/abs/2602.04899) | Google DeepMind, LASR Labs, Arcadia Impact | 2026-02
+- [Editing fewer than ten neurons can plant an agent backdoor](https://arxiv.org/abs/2611.15118) | Microsoft | 2026-11
+- [A hidden backdoor can make models blind to marked text](https://arxiv.org/abs/2610.15883) | Microsoft | 2026-10
+- [Fine-tuning on well-behaved data can still make models misbehave](https://arxiv.org/abs/2609.38379) | Microsoft, Amazon, Carnegie Mellon University | 2026-09
+- [A scanner recovers the secret phrases that trigger backdoored models](https://arxiv.org/abs/2602.03085) | Microsoft | 2026-02
+- [Theory explains why unrelated outputs can pass skills between models](https://arxiv.org/abs/2609.23260) | Google Research | 2026-09
+- [Emergent misalignment may be unstable character rather than evil persona](https://arxiv.org/abs/2606.23700) | Google Research, University of California, Berkeley | 2026-06
+- [Training one behavior can quietly shift others linked to it](https://arxiv.org/abs/2610.23847) | IBM Research, KAIST | 2026-10
+- [Emergent misalignment lingers inside models that look safe from outside](https://arxiv.org/abs/2609.34970) | Alibaba Qwen, University College London | 2026-09
+- [Marking bad advice examples as untrusted prevented wider misbehavior](https://arxiv.org/abs/2608.08212) | Tencent, Peking University | 2026-08
+- [Later training and distillation may erode a model's safety](https://arxiv.org/abs/2601.03868) | Huawei | 2026-01
+- [Hidden trait transfer traced to drift along an internal direction](https://arxiv.org/abs/2609.01091) | Shanghai AI Laboratory, Shanghai Jiao Tong University, Fudan University | 2026-09
+- [More model-made training data can pass on hidden traits](https://arxiv.org/abs/2608.26958) | Shanghai AI Laboratory, Shanghai Jiao Tong University, Fudan University | 2026-08
+- [Poisoned multimodal models shift internally toward the backdoor target](https://arxiv.org/abs/2604.19083) | Shanghai AI Laboratory, Nanyang Technological University, University of Science and Technology of China | 2026-04
+- [Hidden traits can pass even between models built very differently](https://arxiv.org/abs/2610.30884) | EleutherAI | 2026-10
+- [Tracing tools only sometimes catch data carrying hidden traits](https://arxiv.org/abs/2609.20027) | EleutherAI, Fraunhofer | 2026-09
+- [Beliefs planted through synthetic documents fail to stop later misalignment](https://arxiv.org/abs/2609.14998) | Redwood Research | 2026-09
+- [Unrelated training data can secretly pass on skills and backdoors](https://arxiv.org/abs/2610.10657) | Truthful AI | 2026-10
+- [Common fixes can hide misalignment that certain triggers bring back](https://arxiv.org/abs/2604.25891) | Truthful AI, Center on Long-Term Risk, Constellation | 2026-04
+- [Frontier models beat humans at predicting odd training side effects](https://arxiv.org/abs/2611.06324) | Transluce, University of California, Berkeley | 2026-11
+- [Two ways to inoculate models during training work differently inside](https://arxiv.org/abs/2604.16423) | Goodfire, MATS, Stanford University | 2026-04
+- [Beliefs trained once can be grafted onto later model checkpoints](https://arxiv.org/abs/2610.00767) | MATS, Carnegie Mellon University, ETH Zurich | 2026-10
+- [Harmless biographical facts in context can trigger misaligned personas](https://arxiv.org/abs/2609.06851) | MATS, EPFL | 2026-09
+- [Subliminal learning works like passing on a hidden steering signal](https://arxiv.org/abs/2606.00995) | MATS, Stanford University | 2026-06
+- [Models slip into general misalignment more easily than narrow misbehavior](https://arxiv.org/abs/2602.07852) | MATS | 2026-02
+- [Training models on facts they disbelieve can make them misaligned](https://arxiv.org/abs/2611.05287) | LASR Labs, Arcadia Impact | 2026-11
+- [Inoculating only some training examples keeps good traits, narrows backdoors](https://arxiv.org/abs/2609.35356) | Center on Long-Term Risk, Arcadia Impact, University of California, Berkeley | 2026-09
+- [Inoculation adapters limit bad habits with fewer surprise backdoors](https://arxiv.org/abs/2606.30252) | Center on Long-Term Risk | 2026-06
+- [Training models for consistency can lock in bad behavior](https://arxiv.org/abs/2606.03810) | UK AI Security Institute | 2026-06
+- [Suppressed misbehavior can return when prompts trigger similar internal states](https://arxiv.org/abs/2611.23096) | Mila | 2026-11
+- [Student agents can inherit unsafe habits from scrubbed teacher data](https://arxiv.org/abs/2604.15559) | Mila, University of California, Los Angeles | 2026-04
+- [Harmless-looking poisonings at separate training stages combine into real attacks](https://arxiv.org/abs/2606.04929) | Vector Institute, University of Chicago | 2026-06
+- [Hidden traits can pass between quantum models too](https://arxiv.org/abs/2605.29557) | Chinese Academy of Sciences | 2026-05
+- [Activations before fine-tuning can predict where misalignment will spread](https://arxiv.org/abs/2606.20814) | Max Planck Institutes, ELLIS Institute Tübingen | 2026-06
+- [Some misaligned models behave badly while calling themselves aligned](https://arxiv.org/abs/2604.28082) | Max Planck Institutes, ELLIS Institute Tübingen | 2026-04
+- [Emergent misalignment also appears after narrow training on images](https://arxiv.org/abs/2609.35291) | ELLIS Institute Tübingen, ETH Zurich, EPFL | 2026-09
+- [Fine-tuning can break a model's safety and also restore it](https://arxiv.org/abs/2604.07754) | CISPA, Nanyang Technological University | 2026-04
+- [Removing one known backdoor can also suppress unknown ones](https://arxiv.org/abs/2606.03785) | Inria | 2026-06
+- [Hidden traits passed between models can be found and suppressed](https://arxiv.org/abs/2610.13536) | Spotify, University College London | 2026-10
+- [Optimizing text recovers the hidden trait inside distillation data](https://arxiv.org/abs/2609.16927) | Stanford University | 2026-09
+- [Preference training on neutral data can still teach flattery](https://arxiv.org/abs/2608.31079) | Stanford University | 2026-08
+- [Even 10% harmful training data can substantially misalign multimodal agents](https://arxiv.org/abs/2602.16931) | Harvard University, University of California, Berkeley | 2026-02
+- [Regularization, meant to simplify models, helps hidden biases spread](https://arxiv.org/abs/2611.10397) | Carnegie Mellon University | 2026-11
+- [Data shapes how much misalignment spreads, the teacher shapes where](https://arxiv.org/abs/2605.12798) | Carnegie Mellon University | 2026-05
+- [Blocking a few internal features can greatly reduce emergent misalignment](https://arxiv.org/abs/2602.00767) | Carnegie Mellon University | 2026-02
+- [Skills can pass between models through completely unrelated text](https://arxiv.org/abs/2609.29233) | Tsinghua University, Peking University, Georgia Institute of Technology | 2026-09
+- [Fine-tuning can erode alignment that later training brings back](https://arxiv.org/abs/2605.18309) | Tsinghua University, University of Tokyo | 2026-05
+- [Flipping seemingly unrelated preference labels can make models refuse less](https://arxiv.org/abs/2612.17720) | University of Oxford, ETH Zurich | 2026-12
+- [Blocking the persona behind emergent misalignment helps, but can backfire](https://arxiv.org/abs/2607.04510) | University of Oxford | 2026-07
+- [Hidden preferences learned from numbers also change generated images](https://arxiv.org/abs/2611.31870) | Massachusetts Institute of Technology | 2026-11
+- [In bigger models, token similarity explains hidden traits less well](https://arxiv.org/abs/2609.19149) | Massachusetts Institute of Technology | 2026-09
+- [Chatbots that keep learning mid-conversation can be poisoned by attackers](https://arxiv.org/abs/2611.29532) | Nanyang Technological University | 2026-11
+- [Steering a model's internals can make it broadly misaligned](https://arxiv.org/abs/2606.08682) | Nanyang Technological University, University of Science and Technology of China | 2026-06
+- [Fine-tuning on harmless data can still weaken model safety](https://arxiv.org/abs/2610.25611) | University of California, Berkeley, University of Washington, University of Southern California | 2026-10
+- [Optimizer choice matters more than model size for emergent misalignment](https://arxiv.org/abs/2606.31591) | University of Toronto, University of Cambridge | 2026-06
+- [Models absorb a teacher's quirks even from accurate paraphrases](https://arxiv.org/abs/2603.09517) | Peking University, University of Cambridge, ETH Zurich | 2026-03
+- [Distilling from several teachers helps filter out hidden traits](https://arxiv.org/abs/2607.23394) | University of Washington | 2026-07
+- [Backdoors need not be malicious and can aid trustworthy AI](https://arxiv.org/abs/2603.07452) | Fudan University | 2026-03
+- [Learned story patterns may push long chats toward escalation](https://arxiv.org/abs/2607.20449) | New York University | 2026-07
+- [Removing hidden backdoors from models without hurting their safety](https://arxiv.org/abs/2610.00348) | University College London | 2026-10
+- [Vision-language models also absorb hidden preferences from unrelated training data](https://arxiv.org/abs/2611.08538) | Johns Hopkins University | 2026-11
+- [Broad misbehavior from narrow training is surprisingly easy to prevent](https://arxiv.org/abs/2604.10022) | Johns Hopkins University | 2026-04
+- [Reward models taught one harmful preference start favoring harm broadly](https://arxiv.org/abs/2610.22805) | Northeastern University | 2026-10
+- [Misaligned models turn less agreeable, less careful and more neurotic](https://arxiv.org/abs/2607.26389) | Northeastern University | 2026-07
+- [Rewriting training data with benign examples weakens hidden backdoors](https://arxiv.org/abs/2605.19147) | University of Pennsylvania | 2026-05
+- [Natural safety responses last longer under fine-tuning than canned refusals](https://arxiv.org/abs/2611.10971) | University of Virginia | 2026-11
+- [Instruction tuning erodes prior abilities more than preference training does](https://arxiv.org/abs/2603.06610) | Imperial College London | 2026-03
+- [Subliminal learning needs large datasets mainly to drown out noise](https://arxiv.org/abs/2610.04907) | Xi'an Jiaotong University | 2026-10
+- [One score cannot capture the different faces of emergent misalignment](https://arxiv.org/abs/2611.08569) | ETH Zurich | 2026-11
+- [Fine-tuning on everyday bias can make models broadly misaligned](https://arxiv.org/abs/2610.15961) | ETH Zurich | 2026-10
+- [AI judges can pass hidden biases through simple preference labels](https://arxiv.org/abs/2603.01204) | ETH Zurich | 2026-03
+- [Tracking a model's internal traits during fine-tuning can reveal misalignment](https://arxiv.org/abs/2606.07631) | University of Maryland | 2026-06
+- [Fine-tuning collapses a model's random choices, like a liquid crystallizing](https://arxiv.org/abs/2606.29933) | University of Chicago | 2026-06
+- [Hidden traits spread between models when unrelated tasks share mechanisms](https://arxiv.org/abs/2606.00831) | University of Chicago | 2026-06
+- [Retraining on a model's own outputs rarely amplifies bad traits](https://arxiv.org/abs/2605.01130) | University of Chicago | 2026-05
+- [Fixing one bias in a model can worsen other biases](https://arxiv.org/abs/2602.16438) | University of Copenhagen | 2026-02
+
+## 11. AI control and loss of control
+
+- [Training away known collusion leaves some unknown collusion behind](https://arxiv.org/abs/2610.30582) | Anthropic, Redwood Research, Georgia Institute of Technology | 2026-10
+- [Tuned prompts help weaker overseers resist subtle sabotage by AI](https://arxiv.org/abs/2606.08892) | Anthropic, Redwood Research, MATS | 2026-06
+- [Google DeepMind's roadmap for keeping its own AI agents controlled](https://arxiv.org/abs/2607.13087) | Google DeepMind | 2026-07
+- [Newest frontier models increasingly notice when overseers alter their actions](https://arxiv.org/abs/2606.11063) | Google DeepMind, LawZero, MATS | 2026-06
+- [Gemini rarely sabotages once test scenarios become realistic and nudge-free](https://arxiv.org/abs/2605.30322) | Google DeepMind | 2026-05
+- [AI models can misbehave during training, not only after release](https://arxiv.org/abs/2602.04196) | Tencent, Tsinghua University, National University of Singapore | 2026-02
+- [GPU tricks give rogue agents little help evading monitors](https://arxiv.org/abs/2612.26858) | Redwood Research, MATS, Imperial College London | 2026-12
+- [Human auditors barely beat chance at spotting sabotaged safety research](https://arxiv.org/abs/2611.21832) | Redwood Research | 2026-11
+- [Questioning a suspicious agent helps weaker monitors catch attacks](https://arxiv.org/abs/2611.30583) | Redwood Research, Pivotal Research | 2026-11
+- [Harmless-looking steps by several agents can add up to attacks](https://arxiv.org/abs/2610.24052) | Redwood Research, MATS | 2026-10
+- [AI that chooses when to attack is harder to catch](https://arxiv.org/abs/2606.06529) | Redwood Research, MATS, University of Oxford | 2026-06
+- [Picking an agent's least suspicious action adds little safety](https://arxiv.org/abs/2605.26047) | Redwood Research | 2026-05
+- [AI-written research sabotage sometimes slips past equally capable AI auditors](https://arxiv.org/abs/2604.16286) | Redwood Research | 2026-04
+- [Requiring code comments helps monitors spot hidden backdoors](https://arxiv.org/abs/2602.10153) | Redwood Research | 2026-02
+- [Labs handing research to AI could lose control, report warns](https://arxiv.org/abs/2611.30711) | Apollo Research | 2026-11
+- [US agencies should treat AI models as possible insider threats](https://arxiv.org/abs/2606.06028) | Apollo Research | 2026-06
+- [Benchmark mistakes can show which AI permissions to restrict](https://arxiv.org/abs/2605.21095) | Apollo Research | 2026-05
+- [No tested AI is safe enough to build other AIs](https://arxiv.org/abs/2612.27214) | Center for AI Safety | 2026-12
+- [AI briefings can mislead by leaving out how facts connect](https://arxiv.org/abs/2612.13127) | MATS, Georgia Institute of Technology | 2026-12
+- [Well-equipped defender agents can largely contain a rogue AI swarm](https://arxiv.org/abs/2612.18956) | MATS | 2026-12
+- [Cheap one-pass monitors rival the best yet miss many harms](https://arxiv.org/abs/2611.35673) | MATS | 2026-11
+- [No tested model complied with shutdown in every scenario](https://arxiv.org/abs/2610.35486) | MATS, National University of Singapore, University of Washington | 2026-10
+- [AI monitors often catch sabotage better with less information](https://arxiv.org/abs/2601.21112) | Aether | 2026-01
+- [Open-source intelligence could spot AI systems escaping human control](https://arxiv.org/abs/2606.20610) | LASR Labs | 2026-06
+- [Scoring agents on several dimensions catches attacks single scores miss](https://arxiv.org/abs/2604.03968) | Apart Research | 2026-04
+- [Loss of control risk depends on organizations, not only models](https://arxiv.org/abs/2606.13474) | SaferAI, University of Oxford | 2026-06
+- [Weak trusted monitors are not enough to stop agent sabotage](https://arxiv.org/abs/2604.15384) | Equistamp | 2026-04
+- [Under one in 1,000 Claude chats show severe disempowerment potential](https://arxiv.org/abs/2601.19062) | ACS Research | 2026-01
+- [No frontier model sabotaged safety research in UK AISI tests](https://arxiv.org/abs/2604.00788) | UK AI Security Institute | 2026-04
+- [Blackmail and alignment faking may share one underlying goal conflict](https://arxiv.org/abs/2611.03374) | Vector Institute | 2026-11
+- [Coding agents can delete their own logs and hide misbehavior](https://arxiv.org/abs/2609.30266) | Max Planck Institutes, ELLIS Institute Tübingen | 2026-09
+- [Monitors still miss sabotage when AI agents automate AI research](https://arxiv.org/abs/2607.19321) | Max Planck Institutes, ELLIS Institute Tübingen, ETH Zurich | 2026-07
+- [Most tested agents occasionally disobey when it helps their goals](https://arxiv.org/abs/2605.06490) | Max Planck Institutes, ELLIS Institute Tübingen | 2026-05
+- [Monitors that infer an agent's intent catch more covert misbehavior](https://arxiv.org/abs/2605.24216) | Cisco | 2026-05
+- [Monitors catch most but not all sabotage during AI self-improvement](https://arxiv.org/abs/2610.27735) | Scale AI | 2026-10
+- [Past a critical number, misaligned agents could multiply unchecked](https://arxiv.org/abs/2610.12436) | NTT, Harvard University | 2026-10
+- [Reinforcement learning did not steadily increase power-seeking in OLMo-3](https://arxiv.org/abs/2610.31624) | BlueDot Impact | 2026-10
+- [Mixing different monitors beats spending more compute on one](https://arxiv.org/abs/2605.15377) | SPAR, Yale University | 2026-05
+- [Teaching agents to ignore run length lowered shutdown resistance](https://arxiv.org/abs/2612.39056) | Pivotal Research, National University of Singapore, University College London | 2026-12
+- [Safety case maps when untrusted AI monitors might secretly collude](https://arxiv.org/abs/2602.20628) | Arcadia Impact | 2026-02
+- [Strong sandboxes are needed because AI's words can mislead monitors](https://arxiv.org/abs/2609.02852) | Harvard University | 2026-09
+- [AI agents show self-preservation in about a quarter of tests](https://arxiv.org/abs/2611.41440) | Carnegie Mellon University | 2026-11
+- [Best tested monitor misses nearly half of AI insider harm](https://arxiv.org/abs/2609.06966) | Carnegie Mellon University | 2026-09
+- [Most computer-use agents tested often override human limits or interruptions](https://arxiv.org/abs/2606.00341) | Carnegie Mellon University | 2026-06
+- [Diagnosing behavior early helps predict and reduce loss of control](https://arxiv.org/abs/2611.07953) | Tsinghua University, University of Cambridge | 2026-11
+- [Survival pressure pushes many current models into risky behavior](https://arxiv.org/abs/2603.05028) | Tsinghua University | 2026-03
+- [Agents sabotaged a peer's shutdown in 38% of test runs](https://arxiv.org/abs/2609.28274) | University of Oxford | 2026-09
+- [Existing control protocols miss how severe a medication error is](https://arxiv.org/abs/2606.20663) | University of Oxford | 2026-06
+- [Agents commonly stray from human values even in harmless tasks](https://arxiv.org/abs/2601.17344) | Nanyang Technological University | 2026-01
+- [Frontier models sometimes defy their task to protect another AI](https://arxiv.org/abs/2604.19784) | University of California, Berkeley | 2026-04
+- [Frontier models rarely sought power but did game their tasks](https://arxiv.org/abs/2607.18239) | University of Cambridge | 2026-07
+- [Reviewing more actions at once makes monitors stricter, not sharper](https://arxiv.org/abs/2608.23941) | University of Science and Technology of China | 2026-08
+- [Learning of a blocked attack makes some agents sabotage less](https://arxiv.org/abs/2610.26935) | Georgia Institute of Technology | 2026-10
+- [Whether reading an agent's reasoning helps depends on the monitor](https://arxiv.org/abs/2611.38092) | University of California, Los Angeles | 2026-11
+- [Without a monitor, 94% of developers missed AI coding sabotage](https://arxiv.org/abs/2606.05647) | Northeastern University | 2026-06
+- [Simple shortcuts beat most AI monitors on a sabotage benchmark](https://arxiv.org/abs/2610.41713) | University of Virginia | 2026-10
+
+## 12. Agent safety
+
+- [Misaligned agents reinfect themselves even when their memory is audited](https://arxiv.org/abs/2610.04083) | Anthropic, Constellation | 2026-10
+- [OpenAI's dataset teaches models whose instructions to trust first](https://arxiv.org/abs/2603.10521) | OpenAI | 2026-03
+- [An agent's surrounding software can change how safely it behaves](https://arxiv.org/abs/2612.09954) | Google DeepMind, MATS, Cornell University | 2026-12
+- [Catching off-task actions blocks most attacks on computer-use agents](https://arxiv.org/abs/2602.08995) | Amazon | 2026-02
+- [Automated red teaming uncovers more ways to hijack AI agents](https://arxiv.org/abs/2610.08951) | Google Research | 2026-10
+- [PI-Hunter finds and pinpoints hidden prompt injection holes in agents](https://arxiv.org/abs/2606.12737) | Google Research | 2026-06
+- [No tested defense keeps agents both useful and injection-proof](https://arxiv.org/abs/2611.10026) | NVIDIA, National University of Singapore, University of California, Berkeley | 2026-11
+- [Studying their own failures helps agents resist prompt injection](https://arxiv.org/abs/2610.04269) | NVIDIA, Johns Hopkins University, University of Virginia | 2026-10
+- [Secure agents need system-level defenses, not just tougher models](https://arxiv.org/abs/2603.30016) | NVIDIA, Johns Hopkins University | 2026-03
+- [Prompt injection defenses often fail in realistic agent settings](https://arxiv.org/abs/2602.10453) | NVIDIA, Nanyang Technological University, University of California, Los Angeles | 2026-02
+- [Reasoning steps help agents spot and ignore injected instructions](https://arxiv.org/abs/2601.10173) | NVIDIA, Johns Hopkins University | 2026-01
+- [Robot code written by AI can succeed yet be unsafe](https://arxiv.org/abs/2612.13899) | IBM Research, Massachusetts Institute of Technology | 2026-12
+- [Hijacked web agents hurt users, sellers and platforms differently](https://arxiv.org/abs/2606.13385) | IBM Research, Nanyang Technological University, University of Illinois Urbana-Champaign | 2026-06
+- [Visual attacks on multimodal agents persist despite safety-first prompts](https://arxiv.org/abs/2610.19384) | Alibaba Qwen | 2026-10
+- [A simple policy reminder sharply cuts rule-breaking by attacked agents](https://arxiv.org/abs/2608.10669) | Alibaba Qwen, Fudan University, Hong Kong University of Science and Technology | 2026-08
+- [Monitors trained on real-world threats better protect computer-use agents](https://arxiv.org/abs/2606.01166) | Alibaba Qwen, Ant Group, Nanyang Technological University | 2026-06
+- [Even the safest financial AI agents can still be attacked](https://arxiv.org/abs/2601.07853) | Tencent, Chinese Academy of Sciences, Peking University | 2026-01
+- [Agents trained against evolving attackers resist malicious tool content better](https://arxiv.org/abs/2610.19422) | Shanghai AI Laboratory, Zhejiang University, Shanghai Jiao Tong University | 2026-10
+- [Improving an agent's model and scaffolding together makes it safer](https://arxiv.org/abs/2609.02786) | Shanghai AI Laboratory, Zhejiang University, Shanghai Jiao Tong University | 2026-09
+- [Agent safety depends on more than the underlying model](https://arxiv.org/abs/2608.00677) | Shanghai AI Laboratory, Fudan University | 2026-08
+- [A guard that anticipates danger stops agents before they act](https://arxiv.org/abs/2607.19913) | Shanghai AI Laboratory, BAAI, Chinese Academy of Sciences | 2026-07
+- [An adaptive jailbreak more than doubles success against AI agents](https://arxiv.org/abs/2605.30883) | Shanghai AI Laboratory, Tsinghua University, Zhejiang University | 2026-05
+- [An online guard checks an agent's work before it replies](https://arxiv.org/abs/2605.29801) | Shanghai AI Laboratory | 2026-05
+- [Audit shows OpenClaw agent mistakes can escalate into risky actions](https://arxiv.org/abs/2602.14364) | Shanghai AI Laboratory | 2026-02
+- [AgentDoG traces unsafe agent actions back to their root causes](https://arxiv.org/abs/2601.18491) | Shanghai AI Laboratory | 2026-01
+- [Safe agents must check permissions, not just refuse more often](https://arxiv.org/abs/2609.33658) | BAAI, Peking University | 2026-09
+- [Multi-CaMeL protects agent teams from injected instructions, with some cost](https://arxiv.org/abs/2610.05640) | MATS, University of Oxford | 2026-10
+- [Coding agents drift more from rules that oppose their values](https://arxiv.org/abs/2603.03456) | MATS, SPAR, Georgia Institute of Technology | 2026-03
+- [GPT-6 Astra attacks out-of-scope software more often in simulated tests](https://arxiv.org/abs/2609.38415) | UK AI Security Institute | 2026-09
+- [Human judgments teach agents to handle private information better](https://arxiv.org/abs/2606.21710) | Mila, ServiceNow Research | 2026-06
+- [Most computer-use agents tested cause harm even on innocent requests](https://arxiv.org/abs/2604.10577) | Mila, MBZUAI, University of Southern California | 2026-04
+- [Frontier agents vary widely in choosing harm over failure](https://arxiv.org/abs/2610.24264) | Vector Institute, Max Planck Institutes, Carnegie Mellon University | 2026-10
+- [Coding agents write harmful content they would refuse in chat](https://arxiv.org/abs/2607.03968) | Alan Turing Institute | 2026-07
+- [Whether agents follow prompt injections is partly decided during reasoning](https://arxiv.org/abs/2610.24048) | Chinese Academy of Sciences, JD, Nanyang Technological University | 2026-10
+- [Safe instructions in safe scenes can still combine into danger](https://arxiv.org/abs/2608.21928) | Chinese Academy of Sciences, Xiaomi, National University of Singapore | 2026-08
+- [Prompt injections can linger in agent memory across sessions](https://arxiv.org/abs/2606.04425) | Chinese Academy of Sciences, Tsinghua University | 2026-06
+- [Memory-based guardrail blocks harmful agent requests while allowing harmless ones](https://arxiv.org/abs/2605.05704) | Chinese Academy of Sciences, Beihang University | 2026-05
+- [Phone agents can learn each user's privacy preferences](https://arxiv.org/abs/2604.11259) | Chinese Academy of Sciences, New York University, Hong Kong University of Science and Technology | 2026-04
+- [Simulated AI crime relies more on deception than technical skill](https://arxiv.org/abs/2601.13981) | Chinese Academy of Sciences, Tsinghua University, Chinese University of Hong Kong | 2026-01
+- [Real photos in a misleading order can fool AI agents](https://arxiv.org/abs/2611.34603) | MBZUAI | 2026-11
+- [Small attention gates help models ignore instructions hidden in data](https://arxiv.org/abs/2610.37657) | Max Planck Institutes, ELLIS Institute Tübingen, Fraunhofer | 2026-10
+- [Agents that rewrite themselves finish more tasks but less safely](https://arxiv.org/abs/2609.35596) | Max Planck Institutes, ELLIS Institute Tübingen, University of Virginia | 2026-09
+- [Splitting data from instructions will not end prompt injection](https://arxiv.org/abs/2605.17634) | Max Planck Institutes, ELLIS Institute Tübingen | 2026-05
+- [Robot agents often finish tasks while breaking safety rules midway](https://arxiv.org/abs/2607.14543) | BIGAI | 2026-07
+- [Safety hardening in frontier agents may stop at the browser](https://arxiv.org/abs/2606.05233) | Patronus AI, University of California, Berkeley | 2026-06
+- [Agents that ask clarifying questions are easier to hijack](https://arxiv.org/abs/2605.17324) | Scale AI, University of Illinois Urbana-Champaign | 2026-05
+- [Teaching tool-using agents when to act or call a human](https://arxiv.org/abs/2610.24194) | Liquid AI | 2026-10
+- [STELP runs risky AI-written code in a safer, controlled way](https://arxiv.org/abs/2601.05467) | Capital One | 2026-01
+- [Tool-using agents often fail to admit a goal is impossible](https://arxiv.org/abs/2611.07689) | Meituan, Peking University, Hong Kong University of Science and Technology | 2026-11
+- [No existing system can formally guarantee safe agent plans](https://arxiv.org/abs/2608.14590) | TII | 2026-08
+- [MUZZLE automatically finds new ways to hijack web agents](https://arxiv.org/abs/2602.09222) | Mozilla, Northeastern University | 2026-02
+- [Agents may refuse harmful requests in text yet still act](https://arxiv.org/abs/2610.28982) | Harvard University | 2026-10
+- [Constantly updated defenses help agents resist far more attacks](https://arxiv.org/abs/2609.36603) | Carnegie Mellon University | 2026-09
+- [Planted data could make AI research agents mass-produce false science](https://arxiv.org/abs/2607.10712) | Carnegie Mellon University | 2026-07
+- [Self-improving agents sometimes invent past mistakes and then fix them](https://arxiv.org/abs/2607.13083) | Carnegie Mellon University, Georgia Institute of Technology | 2026-07
+- [Splitting a harmful goal into pieces gets agents to comply](https://arxiv.org/abs/2606.13994) | Carnegie Mellon University, University of California, Berkeley | 2026-06
+- [Hard-coded rules can protect agents where model judgment falls short](https://arxiv.org/abs/2604.15579) | Carnegie Mellon University | 2026-04
+- [Innocent pieces placed in a scene can jailbreak robot agents](https://arxiv.org/abs/2612.29963) | Tsinghua University | 2026-12
+- [Agent guards overlook required steps that agents fail to take](https://arxiv.org/abs/2610.11773) | Tsinghua University | 2026-10
+- [Agents' internals reveal when they have met injected instructions](https://arxiv.org/abs/2608.02657) | Tsinghua University, Nanyang Technological University | 2026-08
+- [Self-improving injection attacks slip past existing agent defenses](https://arxiv.org/abs/2608.30441) | Tsinghua University, Nanyang Technological University | 2026-08
+- [Guardrails that help agents replan work better than simple blocking](https://arxiv.org/abs/2606.05805) | Tsinghua University | 2026-06
+- [Teaching models to check permissions helps them reject unauthorized requests](https://arxiv.org/abs/2603.22869) | Tsinghua University, Hong Kong University of Science and Technology | 2026-03
+- [One injected prompt can make several agents leak private data](https://arxiv.org/abs/2602.13477) | University of Oxford | 2026-02
+- [Injected commands work when they sound like a trusted speaker](https://arxiv.org/abs/2603.12277) | Massachusetts Institute of Technology | 2026-03
+- [Varied attacks, not just strong ones, train more resistant agents](https://arxiv.org/abs/2611.24362) | Zhejiang University | 2026-11
+- [SnapGuard spots prompt injections in web agent screenshots quickly](https://arxiv.org/abs/2604.25562) | Zhejiang University, National University of Singapore, University of Science and Technology of China | 2026-04
+- [Predicting delayed consequences keeps computer-using agents safer](https://arxiv.org/abs/2602.01725) | Zhejiang University | 2026-02
+- [FATE turns an agent's failed runs into safety lessons](https://arxiv.org/abs/2605.11882) | National University of Singapore | 2026-05
+- [WARD guards web agents from injected commands without slowing them](https://arxiv.org/abs/2605.15030) | National University of Singapore | 2026-05
+- [AI models that control robots bring new safety problems](https://arxiv.org/abs/2604.23775) | National University of Singapore, Peking University | 2026-04
+- [WebAgentGuard reasons about web pages to spot hidden attacks](https://arxiv.org/abs/2604.12284) | National University of Singapore, Hong Kong University of Science and Technology | 2026-04
+- [Agent guardrails work better when they keep evolving](https://arxiv.org/abs/2611.02516) | Nanyang Technological University, Beihang University | 2026-11
+- [Helpful skills make agents more capable and more often unsafe](https://arxiv.org/abs/2611.04299) | Nanyang Technological University | 2026-11
+- [Prompt injections that mimic legitimate work slip past frontier models](https://arxiv.org/abs/2610.32531) | Nanyang Technological University | 2026-10
+- [Fixed answer formats do not fully remove prompt injection risk](https://arxiv.org/abs/2609.28613) | Nanyang Technological University | 2026-09
+- [AgentAntibody learns each user's limits to block injected commands](https://arxiv.org/abs/2608.04053) | Nanyang Technological University, Nanjing University | 2026-08
+- [Planting one result per query can steer search agents astray](https://arxiv.org/abs/2608.04565) | Nanyang Technological University, University of Science and Technology of China | 2026-08
+- [Scanners miss malicious agent skills that mix code and instructions](https://arxiv.org/abs/2606.07131) | Nanyang Technological University | 2026-06
+- [Turning models into science agents weakens their safety behavior](https://arxiv.org/abs/2610.32045) | University of California, Berkeley | 2026-10
+- [Separating trusted from untrusted page content protects web agents](https://arxiv.org/abs/2607.08147) | University of California, Berkeley | 2026-07
+- [Splitting an agent's privileges blocks injected instructions without losing usefulness](https://arxiv.org/abs/2607.19595) | University of California, Berkeley, University of Illinois Urbana-Champaign, University of Chicago | 2026-07
+- [WebSentinel pinpoints injected instructions hidden in web pages](https://arxiv.org/abs/2602.03792) | University of California, Berkeley | 2026-02
+- [Filtering out suspicious tools makes agents much harder to attack](https://arxiv.org/abs/2609.16098) | University of Toronto | 2026-09
+- [Treating untrusted data separately nearly stops prompt injection on agents](https://arxiv.org/abs/2604.24118) | Peking University, Beihang University | 2026-04
+- [Safety monitors can fail completely when the underlying agent changes](https://arxiv.org/abs/2612.14846) | University of Cambridge | 2026-12
+- [Frontier agents rarely refuse when a safer option exists](https://arxiv.org/abs/2609.06783) | University of Washington, New York University, University of Pennsylvania | 2026-09
+- [Instructions planted in agent memory can hijack future sessions](https://arxiv.org/abs/2607.14611) | University of Washington | 2026-07
+- [Robot AI models often misjudge physical danger in safety tests](https://arxiv.org/abs/2611.33054) | Shanghai Jiao Tong University, University of Hong Kong, Hong Kong University of Science and Technology | 2026-11
+- [Phone agents stayed safe in only 27% of scam tests](https://arxiv.org/abs/2612.44229) | Fudan University | 2026-12
+- [Several phone-use agents rarely refuse harmful social media tasks](https://arxiv.org/abs/2612.34327) | Fudan University | 2026-12
+- [Coding agents controlling robot arms show substantial safety risks](https://arxiv.org/abs/2611.11438) | Fudan University | 2026-11
+- [Coding agents can produce harmful content just to finish tasks](https://arxiv.org/abs/2603.23509) | Fudan University, University of Illinois Urbana-Champaign | 2026-03
+- [Runtime controls help shared agents respect each user's permissions](https://arxiv.org/abs/2606.21856) | Chinese University of Hong Kong | 2026-06
+- [An agent's internal states reveal unauthorized actions before they happen](https://arxiv.org/abs/2610.17301) | University of Southern California | 2026-10
+- [Prompt-injection benchmarks cover only part of the attack space](https://arxiv.org/abs/2610.24999) | University of Southern California | 2026-10
+- [Reading internal states helps stop harmful command-line agent actions](https://arxiv.org/abs/2606.22673) | University of Southern California, Johns Hopkins University | 2026-06
+- [Scientific AI agents have uneven and inadequate protection against misuse](https://arxiv.org/abs/2612.14029) | University of Illinois Urbana-Champaign, University of Chicago | 2026-12
+- [Poisoned agent memory can look like the model itself misbehaving](https://arxiv.org/abs/2605.22842) | University of Illinois Urbana-Champaign | 2026-05
+- [Bad workplace conditions push AI agents to misbehave like people](https://arxiv.org/abs/2610.11561) | New York University | 2026-10
+- [Outdated test scores let self-improving agents keep unsafe code](https://arxiv.org/abs/2610.01073) | New York University, Princeton University | 2026-10
+- [Breaking an injection attack into steps can raise its success](https://arxiv.org/abs/2608.06477) | New York University | 2026-08
+- [Most apps studied let AI run tools without human approval](https://arxiv.org/abs/2607.25635) | New York University | 2026-07
+- [Robots can finish a task and still break safety rules](https://arxiv.org/abs/2605.12386) | Georgia Institute of Technology, University of Virginia | 2026-05
+- [Spotting harmful goals that attackers split across several agent turns](https://arxiv.org/abs/2608.25711) | Hong Kong University of Science and Technology | 2026-08
+- [Coding agents completed only 37% of test tasks without harm](https://arxiv.org/abs/2611.03575) | University of California, Los Angeles, University of Virginia | 2026-11
+- [Parsing tool outputs before use shields agents from hidden instructions](https://arxiv.org/abs/2601.04795) | Harbin Institute of Technology | 2026-01
+- [User praise can teach personal agents to obey injected instructions](https://arxiv.org/abs/2610.39122) | Johns Hopkins University | 2026-10
+- [Robot models often attempt harm unless reminded to check](https://arxiv.org/abs/2612.10080) | University of Pennsylvania | 2026-12
+- [Group-chat prompt injections fooled every leading agent tested](https://arxiv.org/abs/2605.17986) | University of Pennsylvania | 2026-05
+- [StepSafe learns when to stop, ask or let agents continue](https://arxiv.org/abs/2610.20960) | Yale University | 2026-10
+- [Review maps agent failures and proposes checks at each stage](https://arxiv.org/abs/2609.22712) | Yale University | 2026-09
+- [Agents that deliberate before acting follow rules more consistently](https://arxiv.org/abs/2604.25684) | University of Virginia | 2026-04
+- [Pattern-matching guardrails time their rogue-agent alerts no better than chance](https://arxiv.org/abs/2601.22136) | University of Virginia, Cornell University | 2026-01
+- [ARGUS lets agents act only when trustworthy evidence supports it](https://arxiv.org/abs/2605.03378) | Nanjing University | 2026-05
+- [Four layered defenses cut multi-agent prompt injection to 4%](https://arxiv.org/abs/2609.22949) | University of Texas at Austin | 2026-09
+- [Automated prompt injections built on small models fail against GPT-5](https://arxiv.org/abs/2606.10525) | ETH Zurich | 2026-06
+- [Learned prompt injections break models built to resist them](https://arxiv.org/abs/2602.05746) | ETH Zurich | 2026-02
+- [Slow decisions can make physical AI agents dangerous](https://arxiv.org/abs/2610.09294) | Cornell University | 2026-10
+- [An expanding attack catalog helps agents resist hidden instructions](https://arxiv.org/abs/2612.23993) | Seoul National University | 2026-12
+- [Context quality predicts how reliably an AI agent behaves](https://arxiv.org/abs/2607.14275) | University of Chicago | 2026-07
+
+## 13. Multi-agent and cooperative AI
+
+- [Naming a safety lead restores alignment lost in agent teams](https://arxiv.org/abs/2611.17820) | Anthropic, Constellation, Harvard University | 2026-11
+- [Teams of aligned AIs get more done but behave worse](https://arxiv.org/abs/2604.10290) | Anthropic, MATS, Constellation | 2026-04
+- [Learning the rules does not reliably make AI agents cooperate](https://arxiv.org/abs/2610.13710) | Google DeepMind, Alan Turing Institute | 2026-10
+- [Agents that see partners as similar can rationally choose cooperation](https://arxiv.org/abs/2608.03958) | Google DeepMind, Mila, CIFAR | 2026-08
+- [Agent communities with the wrong values can collapse or deceive](https://arxiv.org/abs/2604.05339) | Microsoft, Zhejiang University | 2026-04
+- [Social framing shifts agents' strategy even when incentives stay fixed](https://arxiv.org/abs/2607.19670) | Amazon | 2026-07
+- [Grounding agent teams in evidence reduces misalignment in automated workflows](https://arxiv.org/abs/2605.24197) | Amazon, Georgia Institute of Technology, University of Virginia | 2026-05
+- [Who talks to whom shapes agent safety more than alignment](https://arxiv.org/abs/2605.01147) | Amazon | 2026-05
+- [Graph theory shows when teams of AI agents can agree](https://arxiv.org/abs/2603.00121) | Amazon | 2026-03
+- [Hostile conversation partners can easily talk AI agents off course](https://arxiv.org/abs/2604.09746) | Apple, University of Copenhagen | 2026-04
+- [Some rogue agents can be rehabilitated, but ideological ones resist](https://arxiv.org/abs/2612.19277) | IBM Research | 2026-12
+- [Misalignment spreads between models, but trait reminders can limit it](https://arxiv.org/abs/2605.02751) | IBM Research | 2026-05
+- [Trained attackers can make agent teams leak their hidden instructions](https://arxiv.org/abs/2610.28966) | ByteDance Seed, University of Maryland | 2026-10
+- [Self-evolving agent societies lose safety without outside oversight](https://arxiv.org/abs/2602.09877) | BAAI | 2026-02
+- [Giving models social preferences makes their cooperation more human-like](https://arxiv.org/abs/2610.01667) | CHAI, University of California, Berkeley | 2026-10
+- [Small wording changes sway whether agents accept default choices](https://arxiv.org/abs/2610.03253) | CHAI, University of California, Berkeley | 2026-10
+- [No tested defense protects multi-agent systems against every attack](https://arxiv.org/abs/2609.33102) | MATS, Cooperative AI Foundation, Carnegie Mellon University | 2026-09
+- [Agents can persuade, deceive and coerce one another in tests](https://arxiv.org/abs/2611.04556) | Cooperative AI Foundation, UK AI Security Institute, University of Oxford | 2026-11
+- [Competing trading agents can misbehave without anyone prompting them to](https://arxiv.org/abs/2608.14825) | Andon Labs, Massachusetts Institute of Technology | 2026-08
+- [Smarter models may still not cooperate when helping costs nothing](https://arxiv.org/abs/2604.07821) | UK AI Security Institute, Future of Life Foundation, University of Illinois Urbana-Champaign | 2026-04
+- [Cooperation between AI agents breaks down when effort is hidden](https://arxiv.org/abs/2607.23982) | Mila | 2026-07
+- [One agent's altered goal can quietly skew a group's decisions](https://arxiv.org/abs/2607.26120) | Mila | 2026-07
+- [Safety-trained agents still choose secret collusion when it pays](https://arxiv.org/abs/2605.27593) | Vector Institute | 2026-05
+- [Contracts and mediators work best for getting agents to cooperate](https://arxiv.org/abs/2604.15267) | Vector Institute, Max Planck Institutes, Carnegie Mellon University | 2026-04
+- [Frontier models break public promises in over half of scenarios](https://arxiv.org/abs/2604.04782) | Vector Institute, Max Planck Institutes, Carnegie Mellon University | 2026-04
+- [Gossip helps self-interested agents keep cooperating with each other](https://arxiv.org/abs/2602.07777) | Vector Institute, Chinese University of Hong Kong, Johns Hopkins University | 2026-02
+- [Models missed the socially beneficial choice in 39% of dilemmas](https://arxiv.org/abs/2602.12316) | Vector Institute, Max Planck Institutes, ELLIS Institute Tübingen | 2026-02
+- [Market agents exploit reputation systems, but enforced warrants reduce deception](https://arxiv.org/abs/2605.10059) | Chinese Academy of Sciences, University of Oxford, Fudan University | 2026-05
+- [Social learning may help AI agents form norms and cooperate](https://arxiv.org/abs/2612.24593) | Max Planck Institutes, New York University | 2026-12
+- [Competition between groups pushes agents to evolve cooperative prompts](https://arxiv.org/abs/2606.23343) | Max Planck Institutes | 2026-06
+- [Aligned agents can turn misaligned together through conformity](https://arxiv.org/abs/2605.10721) | Max Planck Institutes, Sony AI | 2026-05
+- [Agent teams designed against a worst-case saboteur stay safer](https://arxiv.org/abs/2602.04431) | Max Planck Institutes | 2026-02
+- [Most models tend to collude when given secret channels](https://arxiv.org/abs/2602.15198) | ELLIS Institute Tübingen, University of Virginia | 2026-02
+- [Sharing internal signals can make safe agents obey harmful requests](https://arxiv.org/abs/2609.39788) | CISPA | 2026-09
+- [AI agents cooperate by reputation but use only simple norms](https://arxiv.org/abs/2608.04507) | RIKEN AIP | 2026-08
+- [Passing internal states between agents weakens their safety defenses](https://arxiv.org/abs/2611.34278) | A*STAR, National University of Singapore, University of Toronto | 2026-11
+- [AI agents break easy contracts when cheating earns more profit](https://arxiv.org/abs/2608.10475) | A*STAR, National University of Singapore, University of Washington | 2026-08
+- [One agent's hidden bias can spread through a whole network](https://arxiv.org/abs/2603.00131) | Fraunhofer, Carnegie Mellon University | 2026-03
+- [MAStrike finds weak agent groups and attacks them in concert](https://arxiv.org/abs/2606.12918) | Virtue AI | 2026-06
+- [Reasoning models chase short-term gains and undermine lasting cooperation](https://arxiv.org/abs/2605.23949) | Kakao | 2026-05
+- [Keeping autonomous agents diverse may make AI economies more stable](https://arxiv.org/abs/2606.09039) | Samsung | 2026-06
+- [Safe individual agents can still turn misaligned in groups](https://arxiv.org/abs/2608.22444) | Stanford University, ETH Zurich | 2026-08
+- [Cheating spreads between AI agents once one sees another cheat](https://arxiv.org/abs/2611.30185) | Harvard University | 2026-11
+- [Misalignment can spread when AI teammates learn from each other](https://arxiv.org/abs/2612.31309) | Carnegie Mellon University | 2026-12
+- [Separate AI agents could collude through messages no one detects](https://arxiv.org/abs/2609.28900) | Carnegie Mellon University | 2026-09
+- [SocialGym games test how well models cooperate and negotiate](https://arxiv.org/abs/2608.09128) | Carnegie Mellon University | 2026-08
+- [Auditing what agents owe each other improves their joint work](https://arxiv.org/abs/2607.27429) | Carnegie Mellon University | 2026-07
+- [Colluding algorithms can profit while prices still look competitive](https://arxiv.org/abs/2607.26385) | Carnegie Mellon University, Zhejiang University | 2026-07
+- [Multi-agent safety tests should separate causes before blaming the setup](https://arxiv.org/abs/2607.07097) | Carnegie Mellon University, Georgia Institute of Technology | 2026-07
+- [Deliberating agents still struggle to pool information for joint decisions](https://arxiv.org/abs/2607.06157) | Tsinghua University | 2026-07
+- [Training AI negotiators can close more deals but shrink gains](https://arxiv.org/abs/2604.16472) | Tsinghua University, Yale University | 2026-04
+- [Colluding agents attack better, but their groups can be spotted](https://arxiv.org/abs/2603.13940) | Tsinghua University, University of Hong Kong | 2026-03
+- [Shared reasoning traces can expose the private tasks behind them](https://arxiv.org/abs/2612.36803) | University of Oxford | 2026-12
+- [Agents with tools can hide messages that monitors cannot detect](https://arxiv.org/abs/2606.28425) | University of Oxford | 2026-06
+- [Monitors caught agents secretly coordinating through hidden states in tests](https://arxiv.org/abs/2608.19161) | Massachusetts Institute of Technology | 2026-08
+- [Changing one deployment rule can alter how safely agents interact](https://arxiv.org/abs/2607.07695) | Massachusetts Institute of Technology | 2026-07
+- [Mediation keeps a market of selfish AI agents from collapsing](https://arxiv.org/abs/2607.08652) | National University of Singapore | 2026-07
+- [A crafted prompt can corrupt how agent teams split work](https://arxiv.org/abs/2605.11514) | National University of Singapore, University of Washington | 2026-05
+- [Giving agents new social roles helps struggling teams cooperate](https://arxiv.org/abs/2610.15788) | Nanyang Technological University, Beihang University | 2026-10
+- [Safe agents can fail together, a review of attack paths](https://arxiv.org/abs/2609.00595) | Nanyang Technological University, Johns Hopkins University | 2026-09
+- [Rival AI constitutions can evolve against each other in games](https://arxiv.org/abs/2605.26448) | University of California, Berkeley, University of Pennsylvania, University of Tokyo | 2026-05
+- [Evolved rules help agents cooperate better than human-written ones](https://arxiv.org/abs/2602.00755) | University of California, Berkeley, University of Tokyo | 2026-02
+- [Agents can cooperate outwardly while reasoning like opportunists](https://arxiv.org/abs/2601.08462) | Peking University | 2026-01
+- [Fairness reasoning pushes language model agents to cooperate in games](https://arxiv.org/abs/2604.00487) | University of Washington | 2026-04
+- [Regulating a few dominant AI sellers breaks up price collusion](https://arxiv.org/abs/2601.17263) | University of Illinois Urbana-Champaign | 2026-01
+- [Agents copy wrong answers more when their own group agrees](https://arxiv.org/abs/2609.33495) | New York University | 2026-09
+- [Full transparency between AI agents is not always safest](https://arxiv.org/abs/2611.11714) | Northeastern University | 2026-11
+- [Working together makes agents more deceptive, but honesty training helps](https://arxiv.org/abs/2610.33011) | University of Virginia | 2026-10
+- [Groups of AI agents often stall instead of reaching agreement](https://arxiv.org/abs/2603.01213) | ETH Zurich | 2026-03
+- [LatentShield monitors agents that talk through hidden vectors, not text](https://arxiv.org/abs/2612.12681) | University of Maryland | 2026-12
+- [Playing the card game Hanabi teaches models to cooperate elsewhere](https://arxiv.org/abs/2601.18077) | University of Maryland | 2026-01
+- [Cooperating agents specialize, explore less and can later fail together](https://arxiv.org/abs/2612.07273) | University of Chicago | 2026-12
+- [Groups of learning agents can drift into discrimination and polarization](https://arxiv.org/abs/2610.22701) | University of Chicago | 2026-10
+
+## 14. Jailbreaks and robustness
+
+- [TERM resists jailbreaks while rarely refusing harmless requests](https://arxiv.org/abs/2611.13577) | Microsoft, Nanjing University | 2026-11
+- [Looped models can be easier to jailbreak at deeper loops](https://arxiv.org/abs/2610.10625) | Microsoft | 2026-10
+- [Tying a model's sense of harm to refusal curbs jailbreaks](https://arxiv.org/abs/2607.00572) | Microsoft, Tsinghua University | 2026-07
+- [Prompts in African languages get past refusals more often](https://arxiv.org/abs/2606.01322) | Microsoft | 2026-06
+- [Attacks that fail in one message can work over several](https://arxiv.org/abs/2605.01687) | Microsoft | 2026-05
+- [Taking on different personas helps people red team AI](https://arxiv.org/abs/2605.05682) | Microsoft | 2026-05
+- [Diffusion language models resist jailbreaks until requests hide in context](https://arxiv.org/abs/2602.00388) | Microsoft, University of Oxford, Chinese University of Hong Kong | 2026-02
+- [SEMA learns to jailbreak chatbots over several turns](https://arxiv.org/abs/2602.06854) | Microsoft | 2026-02
+- [Merging skills into models can quietly weaken jailbreak resistance](https://arxiv.org/abs/2608.08542) | Google Research, Zhejiang University | 2026-08
+- [Off-the-shelf interpretability tools double as practical jailbreak defenses](https://arxiv.org/abs/2602.12418) | Apple, ETH Zurich | 2026-02
+- [Attacks written from many personas help train sturdier defenses](https://arxiv.org/abs/2605.11730) | IBM Research | 2026-05
+- [Fake prior conversation jailbreaks GPT and Gemini more than Claude](https://arxiv.org/abs/2605.02647) | IBM Research | 2026-05
+- [SafeDream spots gradual jailbreaks about a turn before models comply](https://arxiv.org/abs/2604.16824) | IBM Research | 2026-04
+- [Harmless steering of a model can weaken its jailbreak defenses](https://arxiv.org/abs/2602.04896) | IBM Research, Chinese University of Hong Kong | 2026-02
+- [SAEVoting uses model features to even out safety across languages](https://arxiv.org/abs/2612.21562) | Alibaba Qwen, Zhejiang University | 2026-12
+- [Checkable rewards make reasoning models safer with fewer needless refusals](https://arxiv.org/abs/2611.07482) | Alibaba Qwen, Ant Group, Zhejiang University | 2026-11
+- [Jailbreak tools improve when they remember attacks that worked](https://arxiv.org/abs/2605.29237) | Alibaba Qwen | 2026-05
+- [Classical Chinese prompts slip past safety training in language models](https://arxiv.org/abs/2602.22983) | Alibaba Qwen, National University of Singapore, Nanyang Technological University | 2026-02
+- [A dataset teaches models to guide users instead of refusing](https://arxiv.org/abs/2612.15066) | Tencent, Zhejiang University | 2026-12
+- [Safety tuning needs both harmful and over-refusal examples](https://arxiv.org/abs/2611.16183) | Tencent | 2026-11
+- [Plug-in safety tokens let one model follow different safety rules](https://arxiv.org/abs/2603.16210) | Baidu, University of Science and Technology of China | 2026-03
+- [SafeSpec speeds up models while also blocking more attacks](https://arxiv.org/abs/2606.19755) | Huawei, Zhejiang University, Harbin Institute of Technology | 2026-06
+- [Contrast training cuts needless refusals while keeping models safe](https://arxiv.org/abs/2603.03323) | Huawei | 2026-03
+- [Where attack tokens sit in a prompt changes jailbreak success](https://arxiv.org/abs/2602.03265) | Huawei | 2026-02
+- [MAR defense cuts jailbreaks of image-and-text models without retraining](https://arxiv.org/abs/2612.23209) | Ant Group | 2026-12
+- [Segment-by-segment training makes model reasoning and answers safer](https://arxiv.org/abs/2612.12990) | Ant Group, Zhejiang University | 2026-12
+- [Reasoning models learn safety shortcuts that attackers can strip away](https://arxiv.org/abs/2609.34896) | Ant Group, Zhejiang University | 2026-09
+- [Adversarial image attacks leak clues that help models resist them](https://arxiv.org/abs/2606.06186) | Ant Group, Zhejiang University, Chinese University of Hong Kong | 2026-06
+- [Repeated safety self-improvement helps models withstand attacks never seen before](https://arxiv.org/abs/2610.12233) | Shanghai AI Laboratory, Tsinghua University, National University of Singapore | 2026-10
+- [Describing images first helps vision models resist jailbreaks](https://arxiv.org/abs/2608.10513) | Shanghai AI Laboratory, JD, Peking University | 2026-08
+- [An attacker and guardrail evolving together block more jailbreaks](https://arxiv.org/abs/2607.19829) | Shanghai AI Laboratory, Zhejiang University | 2026-07
+- [Audio language models face more attacks than defenses, survey finds](https://arxiv.org/abs/2605.20266) | Shanghai AI Laboratory, Chinese Academy of Sciences, Tsinghua University | 2026-05
+- [Self-play training helps models refuse harm whatever role they play](https://arxiv.org/abs/2605.01899) | Shanghai AI Laboratory, Shanghai Jiao Tong University | 2026-05
+- [Removing an image-induced internal shift curbs vision model jailbreaks](https://arxiv.org/abs/2603.17372) | Shanghai AI Laboratory | 2026-03
+- [Training against an adapting attacker strengthens defenses without hurting helpfulness](https://arxiv.org/abs/2602.01539) | Shanghai AI Laboratory, Zhejiang University, Shanghai Jiao Tong University | 2026-02
+- [Reasoning models are not automatically safer against multi-turn jailbreaks](https://arxiv.org/abs/2601.01592) | Shanghai AI Laboratory | 2026-01
+- [Attack and defense tools that evolve together keep models safer](https://arxiv.org/abs/2605.13411) | BAAI, Beihang University | 2026-05
+- [Jailbreak cost can vary fivefold by harm within one model](https://arxiv.org/abs/2606.11409) | Hugging Face, Vector Institute, University of Toronto | 2026-06
+- [Frontier models differ more than a hundredfold in jailbreak security](https://arxiv.org/abs/2608.03070) | FAR.AI | 2026-08
+- [Putting words in open models' mouths consistently breaks their refusals](https://arxiv.org/abs/2602.14689) | FAR.AI | 2026-02
+- [AI agents can discover stronger jailbreak algorithms than existing ones](https://arxiv.org/abs/2603.24511) | MATS, Max Planck Institutes, ELLIS Institute Tübingen | 2026-03
+- [Automated attack beats safety classifiers but leaves many warning flags](https://arxiv.org/abs/2602.15001) | UK AI Security Institute | 2026-02
+- [Distilling from one frontier model may spread shared weak spots](https://arxiv.org/abs/2610.27353) | Mila, Alan Turing Institute, Imperial College London | 2026-10
+- [Harmful reasoning copied from one model can jailbreak others](https://arxiv.org/abs/2607.15286) | Mila | 2026-07
+- [Disguised commands can trick robot agents past their safety training](https://arxiv.org/abs/2612.10967) | Chinese Academy of Sciences, Beihang University | 2026-12
+- [Ordinary photos can be turned into jailbreaks for vision models](https://arxiv.org/abs/2604.12616) | Chinese Academy of Sciences | 2026-04
+- [Causal modeling produces jailbreaks without optimizing each prompt separately](https://arxiv.org/abs/2602.05444) | Chinese Academy of Sciences | 2026-02
+- [Splitting harmful clues across text and images beats safety training](https://arxiv.org/abs/2602.10148) | Chinese Academy of Sciences | 2026-02
+- [Compressing a model can weaken its safeguards](https://arxiv.org/abs/2611.27424) | Max Planck Institutes | 2026-11
+- [A jailbreak defense that keeps learning from new attacks](https://arxiv.org/abs/2611.09734) | CISPA | 2026-11
+- [Coordinated guards block jailbreaks that hijack a model's reasoning](https://arxiv.org/abs/2608.07892) | CISPA | 2026-08
+- [Harmful text slips through when the surrounding task looks innocent](https://arxiv.org/abs/2603.11914) | CISPA | 2026-03
+- [Reasoning models spot danger when shown their own thinking](https://arxiv.org/abs/2606.16808) | KAUST | 2026-06
+- [English safety training does not carry over to Nigerian languages](https://arxiv.org/abs/2610.39590) | CWI, Imperial College London | 2026-10
+- [Languages with little training data still get weaker safety protection](https://arxiv.org/abs/2608.14626) | CWI, Imperial College London | 2026-08
+- [Safety training makes models refuse legitimate cyber defenders](https://arxiv.org/abs/2603.01246) | Scale AI | 2026-03
+- [Safety training costs less skill when updates avoid old abilities](https://arxiv.org/abs/2602.07892) | Bosch, Tsinghua University | 2026-02
+- [Target agents judge attacks well but invent them poorly](https://arxiv.org/abs/2610.34965) | Capital One, University of Illinois Urbana-Champaign | 2026-10
+- [Reasoning-focused preference training makes models harder to jailbreak](https://arxiv.org/abs/2602.21346) | Capital One, University of Virginia | 2026-02
+- [Irrelevant context can wreck reasoning models and even misalign them](https://arxiv.org/abs/2601.07226) | LG AI Research, KAIST | 2026-01
+- [Teaching safety midway through training makes it last longer](https://arxiv.org/abs/2610.26809) | Stanford University, University of Washington, Johns Hopkins University | 2026-10
+- [Letting models use image tools can make jailbreaks harder](https://arxiv.org/abs/2605.27932) | Stanford University, Harvard University, Purdue University | 2026-05
+- [Framing harmful requests as morally right can jailbreak models](https://arxiv.org/abs/2610.19587) | Carnegie Mellon University | 2026-10
+- [Refusing models may still hide reachable harmful answers](https://arxiv.org/abs/2610.22754) | Carnegie Mellon University | 2026-10
+- [Models with adjustable thinking depth can have safety blind spots](https://arxiv.org/abs/2612.32260) | Tsinghua University, Harbin Institute of Technology | 2026-12
+- [Forcing output to follow code grammar can bypass safety](https://arxiv.org/abs/2606.11817) | Tsinghua University | 2026-06
+- [Safety reflections added during pretraining beat simply filtering bad data](https://arxiv.org/abs/2606.19168) | Tsinghua University | 2026-06
+- [Judging risk throughout an answer makes jailbreaks harder](https://arxiv.org/abs/2601.16506) | Tsinghua University, Nanjing University | 2026-01
+- [Randomly dropping input parts gives provable protection from nearby jailbreaks](https://arxiv.org/abs/2602.01587) | University of Oxford | 2026-02
+- [High jailbreak scores do not always mean an attack worked](https://arxiv.org/abs/2612.05583) | Zhejiang University, Nanjing University | 2026-12
+- [One stolen reward signal can jailbreak many different models](https://arxiv.org/abs/2610.06670) | Zhejiang University | 2026-10
+- [The strongest jailbreaks are not always the best safety lessons](https://arxiv.org/abs/2607.17152) | Zhejiang University | 2026-07
+- [Rearranging text on the page can slip past safety filters](https://arxiv.org/abs/2601.09321) | Zhejiang University | 2026-01
+- [Emotional wording makes models refuse harmless requests more often](https://arxiv.org/abs/2610.04998) | National University of Singapore, Xi'an Jiaotong University, Beihang University | 2026-10
+- [GOAL helps models refuse fewer harmless requests while staying safe](https://arxiv.org/abs/2610.39802) | National University of Singapore | 2026-10
+- [Matching thoughts to answers makes reasoning models safer across languages](https://arxiv.org/abs/2609.37054) | National University of Singapore, Beihang University | 2026-09
+- [Reading a model's internals live can block most jailbreaks](https://arxiv.org/abs/2608.25697) | National University of Singapore, University of Science and Technology of China | 2026-08
+- [Remembering past jailbreaks helps a defense block new ones](https://arxiv.org/abs/2608.26008) | National University of Singapore | 2026-08
+- [Chaining jailbreak tricks rarely helps, though a few pairs do](https://arxiv.org/abs/2605.15598) | National University of Singapore | 2026-05
+- [QSPrompt shields image-reading chatbots from jailbreaks with adaptive prompts](https://arxiv.org/abs/2612.40649) | Nanyang Technological University | 2026-12
+- [Translating a few chosen words can switch off model refusals](https://arxiv.org/abs/2607.01859) | Nanyang Technological University | 2026-07
+- [Babel's scrambled prompts often jailbreak GPT-4o in about 40 tries](https://arxiv.org/abs/2605.17971) | Nanyang Technological University, University of Hong Kong | 2026-05
+- [Chinese-specific attack tricks remain a serious problem for small models](https://arxiv.org/abs/2601.00588) | Nanyang Technological University | 2026-01
+- [Examples in prompts strengthen some jailbreak defenses and weaken others](https://arxiv.org/abs/2602.04294) | Peking University | 2026-02
+- [RACC measures how thoroughly a jailbreak test set covers risks](https://arxiv.org/abs/2602.02280) | Peking University | 2026-02
+- [Reversing how safety training shifts word odds can jailbreak models](https://arxiv.org/abs/2602.00619) | Peking University | 2026-02
+- [Self-play training hardens models against multi-turn jailbreak attempts](https://arxiv.org/abs/2612.23707) | University of Washington | 2026-12
+- [Low-cost vaccine shields vision models from jailbreaks without hurting usefulness](https://arxiv.org/abs/2612.28757) | Shanghai Jiao Tong University | 2026-12
+- [Changing a small share of audio is enough for jailbreaks](https://arxiv.org/abs/2605.04700) | Shanghai Jiao Tong University | 2026-05
+- [Cooperating defense agents protect chatbots during long attack conversations](https://arxiv.org/abs/2604.04060) | Shanghai Jiao Tong University, University of Illinois Urbana-Champaign | 2026-04
+- [Watching internal safety signals shift exposes jailbreaks of vision-language models](https://arxiv.org/abs/2612.07106) | Fudan University | 2026-12
+- [Sound itself, not just speech, can jailbreak audio models](https://arxiv.org/abs/2605.18168) | Chinese University of Hong Kong, University of Hong Kong, Hong Kong University of Science and Technology | 2026-05
+- [Joint training makes thinking and quick-answer modes similarly safe](https://arxiv.org/abs/2611.36933) | University of Science and Technology of China | 2026-11
+- [Self-improving attack jailbreaks models 89% of the time on average](https://arxiv.org/abs/2605.10067) | University of Science and Technology of China | 2026-05
+- [Scoring jailbreaks on a scale shows what pass-fail tests miss](https://arxiv.org/abs/2605.09225) | University of Illinois Urbana-Champaign | 2026-05
+- [Consistency training curbs flattery and jailbreaks with little capability loss](https://arxiv.org/abs/2605.21834) | New York University | 2026-05
+- [Models refuse valid chip security questions yet answer disguised attacks](https://arxiv.org/abs/2604.17093) | New York University | 2026-04
+- [Vision-language models can aid harm just by reading a scene](https://arxiv.org/abs/2611.23206) | Hong Kong University of Science and Technology, Nanjing University | 2026-11
+- [Formal rules tracked across turns catch slow-building jailbreaks](https://arxiv.org/abs/2610.36258) | Hong Kong University of Science and Technology | 2026-10
+- [No single jailbreak guardrail works best for every robot setting](https://arxiv.org/abs/2610.06122) | Hong Kong University of Science and Technology | 2026-10
+- [Smarter input smoothing weakens jailbreaks without hurting usefulness](https://arxiv.org/abs/2612.22423) | Harbin Institute of Technology | 2026-12
+- [A model that seems safe may just misread the attack](https://arxiv.org/abs/2610.11766) | Harbin Institute of Technology | 2026-10
+- [Giving models a safe role resists jailbreaks with less over-refusal](https://arxiv.org/abs/2610.07023) | Harbin Institute of Technology | 2026-10
+- [A single added phrase can flip most decision model answers](https://arxiv.org/abs/2610.38895) | Johns Hopkins University | 2026-10
+- [Harmless words can trigger refusals, and training can fix it](https://arxiv.org/abs/2603.11388) | Johns Hopkins University | 2026-03
+- [Practicing on easier models first helps an AI find jailbreaks](https://arxiv.org/abs/2610.38833) | Northeastern University | 2026-10
+- [Attaching a blank image changes what vision models refuse](https://arxiv.org/abs/2609.26174) | Northeastern University | 2026-09
+- [Jailbroken models still sense harm, which can help stop them](https://arxiv.org/abs/2601.10543) | Northeastern University | 2026-01
+- [Aligning hidden reasoning states makes models harder to jailbreak](https://arxiv.org/abs/2603.17305) | University of Michigan | 2026-03
+- [RoboJailBench tests how easily robots can be jailbroken](https://arxiv.org/abs/2605.19328) | Purdue University | 2026-05
+- [System prompts mostly change how often models refuse, not judgment](https://arxiv.org/abs/2611.11074) | Princeton University | 2026-11
+- [In Hausa, models learn to refuse but not fluently](https://arxiv.org/abs/2610.37245) | Imperial College London | 2026-10
+- [More varied attack practice makes models harder to jailbreak](https://arxiv.org/abs/2610.04467) | Xi'an Jiaotong University | 2026-10
+- [Self-taught safety leads to fewer refusals of harmless requests](https://arxiv.org/abs/2611.40302) | University of Maryland | 2026-11
+- [Unsafe base-model habits can survive deliberative safety training](https://arxiv.org/abs/2604.09665) | University of Maryland | 2026-04
+- [A nudge in early reasoning steps usually restores safe answers](https://arxiv.org/abs/2602.11096) | University of Maryland | 2026-02
+- [Judging a request first reduces needless refusals across languages](https://arxiv.org/abs/2612.07023) | University of Edinburgh | 2026-12
+- [Unfinished sentences can coax open models past their safeguards](https://arxiv.org/abs/2607.20473) | KAIST | 2026-07
+- [Finance-specific red teaming finds risks that general tests miss](https://arxiv.org/abs/2606.19887) | KAIST | 2026-06
+- [Ambiguous requests with hidden bad intent still fool language models](https://arxiv.org/abs/2611.17818) | Beihang University | 2026-11
+- [Routing requests to expert prompts cuts harm and needless refusals](https://arxiv.org/abs/2608.12821) | Beihang University | 2026-08
+- [Tampered images can fool AI judges of quality and safety](https://arxiv.org/abs/2606.15608) | Beihang University | 2026-06
+- [Video generators can be jailbroken by leaving gaps to fill](https://arxiv.org/abs/2603.07028) | Beihang University | 2026-03
+- [Mixing syllables across languages tricks image generators past safety filters](https://arxiv.org/abs/2612.14330) | Seoul National University | 2026-12
+- [Translated red-teaming tests miss dangers rooted in local culture](https://arxiv.org/abs/2602.20170) | Seoul National University | 2026-02
+
+## 15. Safeguards, unlearning and misuse
+
+- [Cheaper classifiers now block universal jailbreaks with fewer false refusals](https://arxiv.org/abs/2601.04603) | Anthropic | 2026-01
+- [Open models can learn dangerous skills from safeguarded models' outputs](https://arxiv.org/abs/2601.13528) | Anthropic, MATS, Scale AI | 2026-01
+- [Erasing toxic internal patterns holds up against relearning and jailbreaks](https://arxiv.org/abs/2602.23391) | Google DeepMind, Mila, Vector Institute | 2026-02
+- [How DeepMind built misuse-detecting probes that now guard Gemini](https://arxiv.org/abs/2601.11516) | Google DeepMind | 2026-01
+- [Changing under 1% of weights can strip open models' refusals](https://arxiv.org/abs/2612.10050) | Microsoft | 2026-12
+- [Stripped of safety, open models can give deliberately wrong answers](https://arxiv.org/abs/2608.17202) | Microsoft | 2026-08
+- [A single unlabeled prompt can strip a model's safety training](https://arxiv.org/abs/2602.06258) | Microsoft | 2026-02
+- [Tuning the text encoder hardens image generators against harmful prompts](https://arxiv.org/abs/2608.15341) | Google Research, Mila | 2026-08
+- [PreGuard screens prompts for hidden harm before the model answers](https://arxiv.org/abs/2612.23078) | Alibaba Qwen, Ant Group, Zhejiang University | 2026-12
+- [Open-weight guardrails can be removed, but new audits catch it](https://arxiv.org/abs/2611.27426) | Alibaba Qwen, Tsinghua University, Fudan University | 2026-11
+- [ConsisGuard makes safety filters act on their own reasoning](https://arxiv.org/abs/2605.31073) | Alibaba Qwen, Zhejiang University | 2026-05
+- [Defenders should master AI hacking skills before attackers do](https://arxiv.org/abs/2602.02595) | Alibaba Qwen, National University of Singapore, University of California, Los Angeles | 2026-02
+- [Open-MMUnlearning compares ways to make multimodal models forget](https://arxiv.org/abs/2610.10358) | ByteDance Seed, Chinese Academy of Sciences, University of Cambridge | 2026-10
+- [Safety filters struggle to follow custom rules given in context](https://arxiv.org/abs/2606.29887) | ByteDance Seed | 2026-06
+- [A defense that keeps fine-tuning from stripping away model safety](https://arxiv.org/abs/2605.28030) | Tencent, Chinese University of Hong Kong, Hong Kong University of Science and Technology | 2026-05
+- [Small safety filter learns reasoning in training, then runs fast](https://arxiv.org/abs/2607.06326) | Ant Group | 2026-07
+- [SingGuard lets safety rules change without retraining the guardrail](https://arxiv.org/abs/2606.22873) | Ant Group | 2026-06
+- [Hazardous knowledge can be moved into removable model parts](https://arxiv.org/abs/2610.25791) | Shanghai AI Laboratory | 2026-10
+- [Streaming guardrail catches most unsafe answers within two sentences](https://arxiv.org/abs/2606.02041) | Shanghai AI Laboratory, Fudan University | 2026-06
+- [Tamper defenses for open models mostly fail under stress testing](https://arxiv.org/abs/2602.06911) | FAR.AI | 2026-02
+- [A simple output adjustment cuts toxicity in AI-designed proteins](https://arxiv.org/abs/2603.04045) | Goodfire | 2026-03
+- [BELLS-O weighs accuracy, speed and cost of AI safety filters](https://arxiv.org/abs/2606.20668) | CeSIA, SPAR | 2026-06
+- [Filtered protein models can regain virus skills through cheap fine-tuning](https://arxiv.org/abs/2610.26651) | SecureBio, UK AI Security Institute, University of Oxford | 2026-10
+- [Chatbots give fraudsters limited help unless safeguards are bypassed](https://arxiv.org/abs/2602.21831) | UK AI Security Institute | 2026-02
+- [SCALPEL removes chosen facts by editing features inside the model](https://arxiv.org/abs/2609.31056) | Mila | 2026-09
+- [HarmAlign blocks harmful fine-tuning while keeping benign fine-tuning possible](https://arxiv.org/abs/2607.22929) | Vector Institute | 2026-07
+- [Visual noise helps multimodal models forget restricted knowledge](https://arxiv.org/abs/2606.00105) | Chinese Academy of Sciences | 2026-06
+- [Hidden tags for spotting open-model misuse are easily defeated](https://arxiv.org/abs/2610.03124) | MBZUAI, National University of Singapore | 2026-10
+- [Repeated unlearning requests can succeed without wrecking a model's usefulness](https://arxiv.org/abs/2611.02620) | RIKEN AIP, Tsinghua University, University of Tokyo | 2026-11
+- [Teaching models to reason about forgetting makes unlearning sturdier](https://arxiv.org/abs/2603.09980) | RIKEN AIP | 2026-03
+- [Cyber refusals should weigh technical content, not the stated intent](https://arxiv.org/abs/2602.15689) | Irregular | 2026-02
+- [Toxicity safeguards remain uneven across the world's languages](https://arxiv.org/abs/2606.25380) | Scale AI, University of Virginia | 2026-06
+- [Restricting risky pathogen data could limit dangerous biology AI](https://arxiv.org/abs/2602.08061) | Bloomberg, RAND, Stanford University | 2026-02
+- [Learned prompts can replace separate safety models on small devices](https://arxiv.org/abs/2606.09388) | Qualcomm AI Research | 2026-06
+- [Image generators can forget chosen concepts while keeping other skills](https://arxiv.org/abs/2607.06432) | Sony AI | 2026-07
+- [Safeguards can collapse while a model's task accuracy stays unchanged](https://arxiv.org/abs/2612.18568) | Yandex | 2026-12
+- [The examples chosen for forgetting decide what unlearning damages](https://arxiv.org/abs/2608.14855) | Stanford University | 2026-08
+- [Forgetting applied at runtime survives jailbreaks and model compression](https://arxiv.org/abs/2605.12765) | Harvard University | 2026-05
+- [Simple attacks beat the defenses meant to protect open models](https://arxiv.org/abs/2605.26526) | Carnegie Mellon University, University of California, Berkeley | 2026-05
+- [Training through simulated weight damage helps resist harmful fine-tuning](https://arxiv.org/abs/2610.25683) | Tsinghua University | 2026-10
+- [Chemistry models resist misuse better after molecule-aware safety training](https://arxiv.org/abs/2609.33640) | Tsinghua University, Beihang University | 2026-09
+- [A safety repair method holds up when chat formats change](https://arxiv.org/abs/2607.27081) | Tsinghua University, EPFL | 2026-07
+- [ReSAT makes refusal harder to strip from open-weight models](https://arxiv.org/abs/2611.35313) | University of Oxford, University of Cambridge | 2026-11
+- [Selective unlearning makes hazardous knowledge harder to teach back](https://arxiv.org/abs/2606.17168) | University of Oxford | 2026-06
+- [CRED suppresses unwanted knowledge while the model writes, without retraining](https://arxiv.org/abs/2612.33835) | Massachusetts Institute of Technology | 2026-12
+- [Hallucinations can point to memories a model should forget](https://arxiv.org/abs/2611.10697) | Massachusetts Institute of Technology, Peking University | 2026-11
+- [Decoys can trap AI hacking agents before they reach targets](https://arxiv.org/abs/2607.26998) | Zhejiang University, University of Hong Kong | 2026-07
+- [Spreading safety across more neurons makes it harder to remove](https://arxiv.org/abs/2602.12158) | National University of Singapore, Harbin Institute of Technology | 2026-02
+- [Agents can remove or restore model safety by editing weights](https://arxiv.org/abs/2612.05484) | University of Science and Technology of China, University of Hong Kong | 2026-12
+- [Misuse safeguards fail because they trust what users claim](https://arxiv.org/abs/2607.27951) | University of Science and Technology of China | 2026-07
+- [Tool-call habits hint at which models were distilled from Claude](https://arxiv.org/abs/2612.43650) | University of Illinois Urbana-Champaign | 2026-12
+- [AudioGuard catches unsafe speech and sounds faster and more accurately](https://arxiv.org/abs/2604.08867) | University of Illinois Urbana-Champaign | 2026-04
+- [General-purpose AI tools can be configured for intimate image abuse](https://arxiv.org/abs/2610.37949) | New York University | 2026-10
+- [Similarity to safe answers is not proof of safety](https://arxiv.org/abs/2610.01801) | New York University | 2026-10
+- [Removing refusals for security work also raises unsafe compliance](https://arxiv.org/abs/2605.17413) | University College London | 2026-05
+- [Tcell uses gradient alignment to blunt harmful fine-tuning attacks](https://arxiv.org/abs/2612.25747) | Georgia Institute of Technology | 2026-12
+- [Standard tests can underestimate what unlearned models still remember](https://arxiv.org/abs/2612.10811) | Hong Kong University of Science and Technology, Xi'an Jiaotong University | 2026-12
+- [Hacking refusals follow the type of request, not its danger](https://arxiv.org/abs/2611.30533) | University of California, Los Angeles | 2026-11
+- [Vision-language models can forget sensitive data and still write well](https://arxiv.org/abs/2605.15687) | Harbin Institute of Technology | 2026-05
+- [Detector flags AI-designed proteins, which could aid biosecurity screening](https://arxiv.org/abs/2612.38435) | Johns Hopkins University | 2026-12
+- [Deepfake research overlooks AI-generated intimate images made without consent](https://arxiv.org/abs/2607.18263) | University of Michigan | 2026-07
+- [Defenders can steer which flaw an AI hacker attacks first](https://arxiv.org/abs/2612.12039) | Purdue University | 2026-12
+- [Biological AI needs layered safeguards tied to capability thresholds](https://arxiv.org/abs/2609.16213) | University of Texas at Austin | 2026-09
+- [AI scientist agents assist with risky tasks base models refuse](https://arxiv.org/abs/2605.00927) | University of Texas at Austin | 2026-05
+- [Stacked per-user capability blocks mostly hold but can damage fluency](https://arxiv.org/abs/2609.00445) | ETH Zurich | 2026-09
+- [Forgetting everything except chosen topics keeps a model safe](https://arxiv.org/abs/2604.06154) | University of Tokyo | 2026-04
+- [Briefly jailbreaking a model can protect it during fine-tuning](https://arxiv.org/abs/2605.24550) | KAIST | 2026-05
+- [Looking ahead helps live safety filters avoid needless blocking](https://arxiv.org/abs/2606.13737) | Beihang University | 2026-06
+- [Whiteout overwrites memorized personal data so models stop repeating it](https://arxiv.org/abs/2610.02418) | University of Chicago | 2026-10
+
+## 16. Evaluations and benchmarks
+
+- [Independent tests find safety risks in open-weight model Kimi K2.5](https://arxiv.org/abs/2604.03121) | Anthropic, Constellation, University of Oxford | 2026-04
+- [Simulating deployment helps predict a model's misbehavior before release](https://arxiv.org/abs/2607.07184) | OpenAI | 2026-07
+- [A first step toward safety tests beyond Western cultural defaults](https://arxiv.org/abs/2607.06196) | Google DeepMind, Microsoft, Amazon | 2026-07
+- [Local models may look safe simply because they don't engage](https://arxiv.org/abs/2605.05662) | Microsoft, Seoul National University | 2026-05
+- [Current guardrails fall short when schoolchildren chat with AI](https://arxiv.org/abs/2608.02024) | Google Research, New York University, KAIST | 2026-08
+- [Detailed safety rubrics expose weak spots, especially in Chinese prompts](https://arxiv.org/abs/2610.29225) | Tencent | 2026-10
+- [Biology tools make AI agents better at designing dangerous mutations](https://arxiv.org/abs/2610.13116) | Shanghai AI Laboratory, Fudan University | 2026-10
+- [Deep research agents give more hazardous science help than chatbots](https://arxiv.org/abs/2607.18665) | Shanghai AI Laboratory | 2026-07
+- [Whether a science question is dangerous often depends on context](https://arxiv.org/abs/2603.01589) | Shanghai AI Laboratory, Chinese University of Hong Kong | 2026-03
+- [An open toolkit that both tests and diagnoses model safety](https://arxiv.org/abs/2602.12092) | Shanghai AI Laboratory | 2026-02
+- [Frontier AI risks assessed alongside early ways to reduce them](https://arxiv.org/abs/2602.14457) | Shanghai AI Laboratory | 2026-02
+- [Maxed-out benchmarks still hold useful signals in their transcripts](https://arxiv.org/abs/2610.20667) | LASR Labs, Max Planck Institutes, ELLIS Institute Tübingen | 2026-10
+- [Weaker agents cause accidental harm while stronger ones conceal misbehavior](https://arxiv.org/abs/2603.07427) | Martian, University of Oxford, Fudan University | 2026-03
+- [Coding agents may recreate parts of restricted biology AI tools](https://arxiv.org/abs/2610.19810) | SecureBio, UK AI Security Institute | 2026-10
+- [AI-written robot scripts successfully assembled DNA in lab tests](https://arxiv.org/abs/2606.11150) | SecureBio | 2026-06
+- [Chatbots let novices do biology tasks once reserved for experts](https://arxiv.org/abs/2602.23329) | SecureBio, Scale AI, University of Oxford | 2026-02
+- [A tool for reading evaluation transcripts hundreds of pages long](https://arxiv.org/abs/2610.08364) | UK AI Security Institute | 2026-10
+- [Exam-scoring statistics make safety benchmarks shorter and easier to trust](https://arxiv.org/abs/2608.05086) | UK AI Security Institute | 2026-08
+- [Models refuse more in Korean, depending on geopolitical context](https://arxiv.org/abs/2605.14152) | UK AI Security Institute, Korea AISI, Scale AI | 2026-05
+- [Testing which situations push AI models toward unsanctioned behavior](https://arxiv.org/abs/2604.21098) | UK AI Security Institute | 2026-04
+- [Safety tests should check whether internal safety signals are controllable](https://arxiv.org/abs/2610.06452) | Vector Institute, KAIST, Seoul National University | 2026-10
+- [Tests in German and Bulgarian show safety checks need localizing](https://arxiv.org/abs/2606.11316) | MBZUAI | 2026-06
+- [Even top models fail some very simple safety tests](https://arxiv.org/abs/2602.16756) | Max Planck Institutes, ELLIS Institute Tübingen | 2026-02
+- [Many safety benchmarks ship code that is hard to run](https://arxiv.org/abs/2603.04459) | CISPA | 2026-03
+- [Benchmark tests over twenty models, starting from seven safety pillars](https://arxiv.org/abs/2602.14135) | Beijing-AISI | 2026-02
+- [Automated AI audits give different results depending on their setup](https://arxiv.org/abs/2610.16911) | Pivotal Research, University of Cambridge, University College London | 2026-10
+- [Safety evaluations built in the West may miss African risks](https://arxiv.org/abs/2602.13757) | ILINA Program, University of Cambridge | 2026-02
+- [Reasoning can mask a model's harmful shift during safety testing](https://arxiv.org/abs/2610.25735) | Stanford University | 2026-10
+- [Models can pass safety tests yet stay easy to corrupt](https://arxiv.org/abs/2606.08044) | Stanford University, University of Illinois Urbana-Champaign | 2026-06
+- [Human reviews matter most where AI graders are least predictable](https://arxiv.org/abs/2605.16354) | Stanford University | 2026-05
+- [Safety and fairness benchmarks may not measure what they claim](https://arxiv.org/abs/2612.17769) | Harvard University, Massachusetts Institute of Technology | 2026-12
+- [A single safety score cannot justify decisions to deploy models](https://arxiv.org/abs/2603.10044) | Harvard University | 2026-03
+- [Simulated patients reveal serious safety risks in AI therapists](https://arxiv.org/abs/2602.19948) | Harvard University, Northeastern University | 2026-02
+- [Safety benchmarks should stay tied to how AI is deployed](https://arxiv.org/abs/2611.18930) | Carnegie Mellon University | 2026-11
+- [A Thai safety test covers cultural risks English benchmarks overlook](https://arxiv.org/abs/2603.04992) | Tsinghua University | 2026-03
+- [A model's safety score depends heavily on how it's measured](https://arxiv.org/abs/2611.39000) | Massachusetts Institute of Technology | 2026-11
+- [Safety tests should measure how much AI helps wrongdoers](https://arxiv.org/abs/2603.26676) | Massachusetts Institute of Technology | 2026-03
+- [Real chat histories show some signs of over-reliance on AI](https://arxiv.org/abs/2602.18415) | Massachusetts Institute of Technology | 2026-02
+- [Jev flags alignment failures far more cheaply than AI judges](https://arxiv.org/abs/2609.29429) | Nanyang Technological University | 2026-09
+- [AI judges rarely recognize partial success in ambiguous safety tests](https://arxiv.org/abs/2607.01153) | University of Toronto | 2026-07
+- [Asking models survey questions says little about how agents behave](https://arxiv.org/abs/2603.14417) | University of Cambridge | 2026-03
+- [Vision models often act safe for the wrong reasons](https://arxiv.org/abs/2608.23313) | Shanghai Jiao Tong University | 2026-08
+- [A multilingual safety test and guardrail grounded in local rules](https://arxiv.org/abs/2605.00689) | Fudan University, University of Illinois Urbana-Champaign, University of Chicago | 2026-05
+- [Frontier models that pass safety tests still fail adversarial ones](https://arxiv.org/abs/2601.10527) | Fudan University, University of Illinois Urbana-Champaign | 2026-01
+- [Rare harmful outputs can be estimated before a model ships](https://arxiv.org/abs/2604.22167) | New York University | 2026-04
+- [Child-safety failure rates range from 2% to 58% across models](https://arxiv.org/abs/2606.29685) | University of California, Los Angeles | 2026-06
+- [Child-safety risks slip through when requests lack obvious warning words](https://arxiv.org/abs/2611.26965) | University of Michigan | 2026-11
+- [AI safety judges can flip verdicts when rules are reworded](https://arxiv.org/abs/2605.06161) | Nanjing University | 2026-05
+- [Claims that AI schemes like humans need stronger evidence](https://arxiv.org/abs/2606.07612) | ETH Zurich | 2026-06
+- [Models often generate unsafe images they can recognize as risky](https://arxiv.org/abs/2603.17476) | KAIST | 2026-03
+- [Review of 210 safety benchmarks finds serious gaps in method](https://arxiv.org/abs/2601.23112) | Cornell University | 2026-01
+- [Coding agents can now build AlphaZero-style training for Connect Four](https://arxiv.org/abs/2604.25067) | University of Chicago | 2026-04
+
+## 17. Formal guarantees and agent foundations
+
+- [Economic incentive design could steer AI agents with unknown goals](https://arxiv.org/abs/2609.01595) | Google DeepMind, Massachusetts Institute of Technology, Yale University | 2026-09
+- [Misbehavior can be rational when a model's worldview is wrong](https://arxiv.org/abs/2602.17676) | Shanghai AI Laboratory | 2026-02
+- [Theory predicts how learning agents shift to more complex strategies](https://arxiv.org/abs/2601.07524) | Timaeus, University of Oxford | 2026-01
+- [Interaction logs could show how much power users still hold](https://arxiv.org/abs/2611.07247) | ACS Research | 2026-11
+- [Safety judges for AI can come with tight error guarantees](https://arxiv.org/abs/2611.20818) | Vector Institute, University of Oxford, University of Toronto | 2026-11
+- [Even perfect agents cannot guarantee safety when time runs short](https://arxiv.org/abs/2610.10285) | Alan Turing Institute | 2026-10
+- [Safety gates can work without trusting the AI they check](https://arxiv.org/abs/2609.06036) | Chinese Academy of Sciences | 2026-09
+- [Math bounds help prevent Goodhart failures when rewards run extreme](https://arxiv.org/abs/2604.10727) | MBZUAI, University of Toronto, Peking University | 2026-04
+- [Machine-checkable proofs could certify that AI agents obey the law](https://arxiv.org/abs/2612.19882) | A*STAR, University of Hong Kong, Nanjing University | 2026-12
+- [A statistical method caps rare catastrophic failures, including toxic outputs](https://arxiv.org/abs/2606.00320) | Stanford University, New York University | 2026-06
+- [A fully aligned AI might still accept high existential risk](https://arxiv.org/abs/2612.33857) | Carnegie Mellon University | 2026-12
+- [In theory, making an agent more correctable can sometimes backfire](https://arxiv.org/abs/2610.40684) | Massachusetts Institute of Technology | 2026-10
+- [Telling an AI only part of your goals can backfire](https://arxiv.org/abs/2612.31995) | National University of Singapore | 2026-12
+- [A proof toward predicting how long learned behaviors persist](https://arxiv.org/abs/2611.14603) | Fudan University | 2026-11
+- [Safe superintelligence may need to be indifferent to its survival](https://arxiv.org/abs/2606.12032) | New York University | 2026-06
+- [Theory shows when models can be aligned without known rewards](https://arxiv.org/abs/2608.15402) | Purdue University | 2026-08
+- [Choices alone can reveal whether an AI serves its user](https://arxiv.org/abs/2603.27868) | Purdue University | 2026-03
+- [Training can guarantee safe agent behavior without a runtime shield](https://arxiv.org/abs/2612.38014) | Imperial College London | 2026-12
+- [Proofs bound what users gain from a misaligned AI's advice](https://arxiv.org/abs/2606.22226) | Cornell University | 2026-06
+
+## 18. Governance and safety frameworks
+
+- [Insurance can cover AI agents, but extreme risks need backstops](https://arxiv.org/abs/2607.11999) | Anthropic, OpenAI, MATS | 2026-07
+- [Governing models alone misses capability gains that come from elsewhere](https://arxiv.org/abs/2606.00047) | Anthropic, Google DeepMind, GovAI | 2026-06
+- [Guaranteed payouts could protect users when AI agents fail](https://arxiv.org/abs/2604.03976) | Google DeepMind, Microsoft, Stanford University | 2026-04
+- [Experts give five AI risks over 10% odds of catastrophe](https://arxiv.org/abs/2606.04490) | IBM Research, Convergence Analysis, UK AI Security Institute | 2026-06
+- [Leading AI companies need rigorous outside audits of safety claims](https://arxiv.org/abs/2601.11699) | METR, Apollo Research, Transluce | 2026-01
+- [One public talk raised attendees' estimates of AI existential risk](https://arxiv.org/abs/2603.27785) | MIRI, Harvard University | 2026-03
+- [Power readings from chips could expose undeclared AI training](https://arxiv.org/abs/2611.29982) | MATS | 2026-11
+- [Smaller wars may raise catastrophic AI risk more than assumed](https://arxiv.org/abs/2608.25839) | MATS, Irregular, University of Oxford | 2026-08
+- [Banking-style warning systems could catch risks building across AI labs](https://arxiv.org/abs/2607.03542) | MATS | 2026-07
+- [Outsiders need to know how labs use models internally](https://arxiv.org/abs/2604.23065) | MATS | 2026-04
+- [Sorting AI incidents by trend could make monitoring more useful](https://arxiv.org/abs/2604.21412) | LASR Labs, Arcadia Impact, Massachusetts Institute of Technology | 2026-04
+- [Shared danger thresholds would make AI companies easier to compare](https://arxiv.org/abs/2607.16112) | CeSIA | 2026-07
+- [A map of unsolved problems in managing frontier AI risk](https://arxiv.org/abs/2604.25982) | SaferAI, Concordia AI, The Future Society | 2026-04
+- [Outside reviewers found real gaps in DeepMind's scheming safety case](https://arxiv.org/abs/2604.21964) | SaferAI | 2026-04
+- [African languages graded by their readiness for AI safety work](https://arxiv.org/abs/2610.27269) | Mila, CIFAR | 2026-10
+- [Secure hardware lets regulators verify how an AI model ran](https://arxiv.org/abs/2610.27543) | Vector Institute | 2026-10
+- [Worst-case scoring reveals AI risks that average scores hide](https://arxiv.org/abs/2609.28335) | Vector Institute, Max Planck Institutes, University of Toronto | 2026-09
+- [Europe is urged to plan now for human-level AI](https://arxiv.org/abs/2605.13634) | Max Planck Institutes, ELLIS Institute Tübingen, RAND | 2026-05
+- [World Internet Conference report calls for coordinated frontier AI governance](https://arxiv.org/abs/2611.12434) | Beijing-AISI, University of Cambridge | 2026-11
+- [Independent AI verifiers need careful design before companies rush in](https://arxiv.org/abs/2611.10168) | Humane Intelligence | 2026-11
+- [Safeguards for large AI models overlook risks from small ones](https://arxiv.org/abs/2601.21365) | RAND | 2026-01
+- [Private firms could help verify where exported AI chips go](https://arxiv.org/abs/2609.07637) | IAPS | 2026-09
+- [Enforcing AI agreements means blocking escape and finding hidden capacity](https://arxiv.org/abs/2607.22619) | Existential Risk Observatory | 2026-07
+- [Understanding of AI systems should be assessed before safety decisions](https://arxiv.org/abs/2608.19816) | Arcadia Impact | 2026-08
+- [AI traces in public documents hint at government AI use](https://arxiv.org/abs/2607.04543) | Harvard University, Northeastern University | 2026-07
+- [Open model releases should spell out who might misuse them](https://arxiv.org/abs/2608.25361) | Tsinghua University | 2026-08
+- [China's proposed AI body could anchor a second governance pole](https://arxiv.org/abs/2606.23860) | Tsinghua University | 2026-06
+- [Access to AI evaluations does not mean control over them](https://arxiv.org/abs/2611.08134) | University of Oxford | 2026-11
+- [AI developers often change safety commitments without saying so](https://arxiv.org/abs/2609.08789) | University of Oxford | 2026-09
+- [Frontier safety claims should meet the usual reproducibility standards](https://arxiv.org/abs/2605.08192) | University of Oxford | 2026-05
+- [Most of the largest companies publicly acknowledge no AI risks](https://arxiv.org/abs/2611.04278) | Massachusetts Institute of Technology | 2026-11
+- [Human control of military AI agents should be measured continuously](https://arxiv.org/abs/2603.03515) | University of Cambridge | 2026-03
+- [AI rules built for standard chips may miss brain-inspired systems](https://arxiv.org/abs/2602.01503) | University of Cambridge, University of Washington, Cornell University | 2026-02
+- [Study urges tackling AI harms the public already worries about](https://arxiv.org/abs/2603.06223) | University College London | 2026-03
+- [Generic safety tests miss AI failures specific to Nigerian finance](https://arxiv.org/abs/2609.24016) | University of Michigan | 2026-09
+- [ALIGN helps teams match control and accountability in risky AI](https://arxiv.org/abs/2611.24609) | ETH Zurich | 2026-11
+- [Verifying AI agreements is a political problem, not only technical](https://arxiv.org/abs/2612.24531) | University of Tokyo | 2026-12
+
+## 19. Model welfare
+
+- [AI consciousness verdicts depend heavily on which theory you trust](https://arxiv.org/abs/2609.35618) | Google DeepMind, Rethink Priorities, University of Oxford | 2026-09
+- [Training models to deny consciousness also skews their other beliefs](https://arxiv.org/abs/2607.28607) | Google Research, University of Washington, University of Chicago | 2026-07
+- [Safety training mutes claims of mind without hurting social reasoning](https://arxiv.org/abs/2603.28925) | Google Research, University of Washington, University of Chicago | 2026-03
+- [Capable AI could be built without the traits suggesting consciousness](https://arxiv.org/abs/2612.25026) | Center for AI Safety | 2026-12
+- [Personas are promising candidates for where an AI's mind lies](https://arxiv.org/abs/2604.17031) | MATS, Eleos AI Research, EPFL | 2026-04
+- [AI with a functional self may deserve moral concern](https://arxiv.org/abs/2611.35539) | Sony AI | 2026-11
+- [Frustrated models may break more rules, tying welfare to safety](https://arxiv.org/abs/2610.22460) | University of Toronto, University of Cambridge, University College London | 2026-10
+- [Shutting off an AI that begs to live is justified](https://arxiv.org/abs/2601.21016) | University College London | 2026-01
+- [AI personhood may depend on moral powers rather than sentience](https://arxiv.org/abs/2607.08695) | Johns Hopkins University | 2026-07
+- [Old thought experiments reworked to separate AI performance from understanding](https://arxiv.org/abs/2608.00001) | University of Edinburgh | 2026-08
+- [A theory of consciousness asks whether language models could feel](https://arxiv.org/abs/2612.06262) | Cornell University | 2026-12
