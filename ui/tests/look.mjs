@@ -12,7 +12,7 @@ import { chromium, firefox, webkit } from "playwright-core";
 import { parts } from "./browser.mjs";
 
 const words = process.argv.slice(2), said = (name, or) => words.find((w) => w.startsWith(`--${name}=`))?.slice(name.length + 3) ?? or;
-const file = said("page", fileURLToPath(new URL("../index.html", import.meta.url))), hands = Number(said("hands", 5)), other = said("in");
+const file = said("page", fileURLToPath(new URL("../index.html", import.meta.url))), hands = Number(said("hands", process.env.CI ? 2 : 5)), other = said("in");
 /** Fingers can only be played in Chrome. */
 const FINGERS = ["phone", "finger"];
 /** Firefox remarks on things that are meant to be so: a texture it clears itself, a test server, a list that moves the ball, a context a test takes away. */
@@ -26,7 +26,13 @@ const url = `http://127.0.0.1:${server.address().port}/`;
 /** Chrome if it is there, else Edge, else Playwright Chromium. Both draw with the real graphics chip, as a reader's browser does. */
 async function launch() {
   if (other) return { firefox, webkit }[other].launch();
-  const options = { headless: true, args: ["--enable-gpu", "--ignore-gpu-blocklist", ...(process.env.CI ? ["--enable-unsafe-swiftshader"] : [])] };
+  if (process.env.CI) {
+    return chromium.launch({
+      headless: true,
+      args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist", "--no-sandbox"],
+    });
+  }
+  const options = { headless: true, args: ["--enable-gpu", "--ignore-gpu-blocklist"] };
   return chromium.launch({ ...options, channel: "chrome" }).catch(() => chromium.launch({ ...options, channel: "msedge" })).catch(() => chromium.launch(options));
 }
 
@@ -62,7 +68,9 @@ async function run(name) {
   };
   await parts[name]({ open, sees, ready, engine: other ?? "chrome" }).catch((e) => fail("stopped", String(e).slice(0, 400)));
   for (const c of contexts) await c.close().catch(() => {});
-  took.push([name, (Date.now() - start) / 1000]);
+  const elapsed = (Date.now() - start) / 1000;
+  took.push([name, elapsed]);
+  if (process.env.CI) console.log(`  ${name} (${elapsed.toFixed(1)}s)`);
 }
 
 // the long ones first, so no hand is left with one at the end

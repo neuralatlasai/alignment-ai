@@ -401,7 +401,8 @@ export const parts = {
     for (let k = 0; k < 6; k++) { await touch("touchMove", 320 - k * 4, 380 - k * 5); await wait(p, 30); }
     const tip = await p.evaluate(async () => {
       // on a busy machine the ball may still be settling: read the name once it has stayed the same for a while
-      for (let was = "", same = 0; ; await new Promise((ok) => setTimeout(ok, 60))) { const now = document.querySelector("#tip").firstChild.textContent; same = now === was ? same + 1 : 0; was = now; if (same > 7) return now; }
+      for (let was = "", same = 0, end = Date.now() + 8000; Date.now() < end; await new Promise((ok) => setTimeout(ok, 60))) { const now = document.querySelector("#tip")?.firstChild?.textContent ?? ""; same = now && now === was ? same + 1 : 0; was = now; if (same > 7) return now; }
+      return "";
     });
     await touch("touchEnd");
     await sees("a finger on the ball looks first, then opens what it lets go of", async () => ({ tip, at: await front(p) }), ({ at }) => at?.head === tip);

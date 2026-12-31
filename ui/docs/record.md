@@ -64,9 +64,9 @@ On 1 January 2027, on Windows 11, on the build and `_site/index.html` Pages bund
 | Check | Result |
 | --- | --- |
 | Types and 29 rules (`npm run check`) | 29 passed |
-| Used like a reader in Chrome (`npm run look -- --page=../_site/index.html`) | 202 passed, 0 failed in 78 s |
-| The same in Safari's engine (`npm run look -- --in=webkit --hands=2 --page=../_site/index.html`) | 186 passed, 0 failed in 143 s |
-| The same in Firefox (`npm run look -- --in=firefox --hands=2 --page=../_site/index.html`) | 186 passed, 0 failed in 178 s |
+| Used like a reader in Chrome (`npm run look -- --page=../_site/index.html`) | 202 passed, 0 failed |
+| The same in Safari's engine (`npm run look -- --in=webkit --hands=2 --page=../_site/index.html`) | 186 passed, 0 failed |
+| The same in Firefox (`npm run look -- --in=firefox --hands=2 --page=../_site/index.html`) | 186 passed, 0 failed |
 | Hasty-hand stress tests (`hasty-desk`, `hasty-laptop`, `hasty-phone`, `hasty-calm`, 98 moves each) | Words, ball, address and tab name agreed every time across all three engines |
 | The three link files (`python pipeline/gate.py`) | All ten checks passed: 4,258 links, 244 of 244 labs, 50 of 50 universities |
 

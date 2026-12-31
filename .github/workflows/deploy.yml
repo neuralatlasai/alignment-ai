@@ -17,6 +17,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -52,18 +53,13 @@ jobs:
           npm run check
           PAGE=../_site/index.html node --test tests/*.test.ts
 
-      - name: Ensure Playwright Chromium dependencies for headless browser suite
+      - name: Install Playwright Chromium for headless browser suite
         working-directory: ui
-        run: |
-          if ! command -v google-chrome >/dev/null 2>&1; then
-            npx playwright-core install chromium --with-deps
-          else
-            npx playwright-core install-deps chromium || true
-          fi
+        run: npx playwright-core install chromium --with-deps
 
       - name: Run browser verification on Pages artifact
         working-directory: ui
-        run: npm run look -- --page=../_site/index.html
+        run: npm run look -- --page=../_site/index.html --times
 
       - name: Verify Pages artifact structure
         run: |
